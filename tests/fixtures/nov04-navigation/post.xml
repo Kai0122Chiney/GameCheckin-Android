@@ -1,0 +1,450 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node bounds="[0,0][1260,2772]">
+      <node bounds="[0,0][1260,2772]">
+        <node resource-id="com.mihoyo.hyperion:id/action_bar_root" bounds="[0,0][1260,2772]">
+          <node resource-id="android:id/content" bounds="[0,0][1260,2772]">
+            <node resource-id="com.mihoyo.hyperion:id/userDrawerRootView" bounds="[0,0][1260,2772]">
+              <node resource-id="com.mihoyo.hyperion:id/userDrawerViewPager" bounds="[0,0][1260,2772]">
+                <node resource-id="com.mihoyo.hyperion:id/mPostDetailRootView" bounds="[0,0][1260,2772]">
+                  <node bounds="[0,0][1260,2709]">
+                    <node resource-id="com.mihoyo.hyperion:id/statusBarView" bounds="[0,0][1260,144]" />
+                    <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBar" bounds="[0,144][1260,298]">
+                      <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarLlUser" bounds="[0,144][1260,298]">
+                        <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarIvBack2" bounds="[32,144][151,298]" clickable="true" />
+                        <node resource-id="com.mihoyo.hyperion:id/userInfoView" bounds="[151,159][1092,284]">
+                          <node bounds="[151,159][1092,284]">
+                            <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarIvAvatar" bounds="[151,166][263,278]" clickable="true">
+                              <node bounds="[163,178][251,266]">
+                                <node bounds="[163,178][251,266]" />
+                              </node>
+                              <node bounds="[151,166][263,278]" />
+                              <node bounds="[213,228][251,266]" />
+                            </node>
+                            <node resource-id="com.mihoyo.hyperion:id/userContentTv" bounds="[274,159][868,284]">
+                              <node bounds="[274,159][868,225]">
+                                <node text="绝区零" resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarTvName" bounds="[274,159][421,225]" clickable="true" />
+                                <node resource-id="com.mihoyo.hyperion:id/mPostDetailUserInfoTvLevel" bounds="[435,164][491,220]" />
+                              </node>
+                              <node resource-id="com.mihoyo.hyperion:id/userDescTv" bounds="[274,232][547,284]" clickable="true" />
+                            </node>
+                            <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarTvFollow" bounds="[924,176][1092,267]" clickable="true">
+                              <node text="示例内容" resource-id="com.mihoyo.hyperion:id/followBtnTextView" bounds="[966,197][1050,246]" />
+                            </node>
+                          </node>
+                        </node>
+                        <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarIvMore2" bounds="[1092,144][1246,298]" clickable="true" />
+                      </node>
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mPostDetailContentGroup" bounds="[0,298][1260,2548]">
+                      <node bounds="[0,298][1260,2548]">
+                        <node resource-id="com.mihoyo.hyperion:id/mPostDetailSwipeRefresh" bounds="[0,298][1260,2548]">
+                          <node bounds="[540,298][720,278]">
+                            <node bounds="[540,298][720,278]" />
+                          </node>
+                          <node resource-id="com.mihoyo.hyperion:id/postDetailScrollView" bounds="[0,298][1260,2548]">
+                            <node resource-id="com.mihoyo.hyperion:id/postDetailScrollContentView" bounds="[0,298][1260,2548]">
+                              <node resource-id="com.mihoyo.hyperion:id/postDetailContentFragment" bounds="[0,298][1260,2548]">
+                                <node resource-id="com.mihoyo.hyperion:id/mPostDetailRv" bounds="[0,298][1260,2548]">
+                                  <node bounds="[0,298][1260,439]">
+                                    <node resource-id="com.mihoyo.hyperion:id/mPostDetailTitleTv" bounds="[56,298][1190,439]" />
+                                  </node>
+                                  <node bounds="[0,439][1260,1017]" clickable="true">
+                                    <node bounds="[52,481][1208,1017]" />
+                                    <node bounds="[1198,1007][1208,1017]">
+                                      <node bounds="[1198,1007][1198,1007]" />
+                                    </node>
+                                  </node>
+                                  <node bounds="[0,1017][1260,1106]" />
+                                  <node bounds="[0,1106][1260,2548]" clickable="true">
+                                    <node bounds="[52,1148][1208,2548]" />
+                                    <node bounds="[1198,2679][1208,2548]">
+                                      <node bounds="[1198,2679][1198,2548]" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                              <node resource-id="com.mihoyo.hyperion:id/commentGroup" bounds="[0,2548][1260,2548]">
+                                <node resource-id="com.mihoyo.hyperion:id/postDetailCommentFragment" bounds="[0,2548][1260,2548]">
+                                  <node bounds="[0,2548][1260,2548]">
+                                    <node resource-id="com.mihoyo.hyperion:id/commentHeaderView" bounds="[0,2548][1260,2548]">
+                                      <node resource-id="com.mihoyo.hyperion:id/home_detail_reply_bar_ll" bounds="[0,2548][1260,2548]">
+                                        <node resource-id="com.mihoyo.hyperion:id/titleGroup" bounds="[56,2548][446,2548]" clickable="true">
+                                          <node resource-id="com.mihoyo.hyperion:id/commentTitle" bounds="[56,2548][390,2548]" />
+                                          <node resource-id="com.mihoyo.hyperion:id/commentTitleArrow" bounds="[390,2548][446,2548]" />
+                                        </node>
+                                        <node resource-id="com.mihoyo.hyperion:id/sortGroup" bounds="[1050,2548][1204,2548]" clickable="true">
+                                          <node resource-id="com.mihoyo.hyperion:id/commentSort" bounds="[1050,2548][1148,2548]" />
+                                          <node resource-id="com.mihoyo.hyperion:id/commentSortArrow" bounds="[1148,2548][1204,2548]" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                    <node resource-id="com.mihoyo.hyperion:id/mCommentListRv" bounds="[0,2706][1260,2548]">
+                                      <node bounds="[0,2706][1260,2548]">
+                                        <node resource-id="com.mihoyo.hyperion:id/topGroup" bounds="[0,2706][1260,2548]">
+                                          <node resource-id="com.mihoyo.hyperion:id/clickView" bounds="[0,2706][1260,2548]" clickable="true" />
+                                          <node resource-id="com.mihoyo.hyperion:id/commentAvatarIv" bounds="[56,2762][196,2548]" clickable="true">
+                                            <node bounds="[72,2778][180,2548]">
+                                              <node bounds="[72,2778][180,2548]" />
+                                            </node>
+                                            <node bounds="[56,2762][196,2548]" />
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/mCommentViewNameBar" bounds="[210,2762][945,2548]">
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentViewNameTv" bounds="[210,2762][630,2548]" clickable="true" />
+                                            <node bounds="[630,2762][700,2548]">
+                                              <node resource-id="com.mihoyo.hyperion:id/mCommentViewTvLevel" bounds="[644,2762][700,2548]" />
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/mCommentPopView" bounds="[693,2706][1260,2548]">
+                                            <node bounds="[693,2706][1260,2548]" clickable="true">
+                                              <node bounds="[693,2706][1197,2548]" />
+                                              <node resource-id="com.mihoyo.hyperion:id/popImageView" bounds="[857,2706][1260,2548]" />
+                                              <node bounds="[693,2804][1260,2548]" />
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/mCommentViewRichContentLL" bounds="[210,2847][1260,2548]">
+                                            <node bounds="[210,2847][1260,2548]" />
+                                            <node bounds="[210,2904][700,2548]" clickable="true">
+                                              <node bounds="[210,2932][700,2548]" />
+                                              <node bounds="[690,3297][700,2548]">
+                                                <node bounds="[690,3297][690,2548]" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/messageGroup" bounds="[210,3321][1260,2548]">
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentViewTimeTv" bounds="[210,3321][361,2548]" />
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentPoint" bounds="[375,3361][382,2548]" />
+                                            <node bounds="[396,3321][913,2548]">
+                                              <node resource-id="com.mihoyo.hyperion:id/mCommentViewFloorTv" bounds="[396,3321][480,2548]" />
+                                              <node resource-id="com.mihoyo.hyperion:id/mCommentViewCommentLl" bounds="[480,3321][620,2548]" clickable="true" />
+                                            </node>
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentViewLikeLl" bounds="[913,3321][1105,2548]" clickable="true">
+                                              <node bounds="[934,3326][1084,2548]">
+                                                <node bounds="[934,3326][1011,2548]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/imageView" bounds="[948,3340][997,2548]" />
+                                                </node>
+                                                <node resource-id="com.mihoyo.hyperion:id/textView" bounds="[1011,3336][1084,2548]" />
+                                              </node>
+                                            </node>
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentDislikeView" bounds="[1133,3321][1221,2548]" clickable="true">
+                                              <node bounds="[1133,3321][1221,2548]">
+                                                <node resource-id="com.mihoyo.hyperion:id/imageView" bounds="[1152,3340][1201,2548]" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/mCommentViewSecondCommentLl" bounds="[0,3423][1260,2548]">
+                                            <node bounds="[0,3423][1260,2548]">
+                                              <node resource-id="com.mihoyo.hyperion:id/content" bounds="[0,3423][1260,2548]" clickable="true">
+                                                <node resource-id="com.mihoyo.hyperion:id/topGroup" bounds="[0,3423][1260,2548]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/commentAvatarIv" bounds="[210,3437][294,2548]" clickable="true">
+                                                    <node bounds="[210,3437][294,2548]">
+                                                      <node bounds="[210,3437][294,2548]" />
+                                                    </node>
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/mCommentViewNameBar" bounds="[308,3437][1204,2548]">
+                                                    <node bounds="[308,3437][588,2548]">
+                                                      <node resource-id="com.mihoyo.hyperion:id/mUserCommentViewNameTv" bounds="[308,3437][518,2548]" clickable="true" />
+                                                      <node resource-id="com.mihoyo.hyperion:id/mCommentViewTvLevel" bounds="[532,3438][588,2548]" />
+                                                    </node>
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/mCommentViewRichContentLL" bounds="[308,3522][1260,2548]">
+                                                    <node bounds="[308,3522][1260,2548]" />
+                                                    <node bounds="[308,3579][524,2548]" clickable="true">
+                                                      <node bounds="[308,3607][524,2548]">
+                                                        <node bounds="[308,3607][524,2548]">
+                                                          <node resource-id="com.mihoyo.hyperion:id/emoticon" bounds="[308,3607][524,2548]" />
+                                                        </node>
+                                                        <node resource-id="com.mihoyo.hyperion:id/coverView" bounds="[308,3607][524,2548]" />
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                                <node bounds="[0,3837][1260,2548]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/messageGroup" bounds="[308,3837][1221,2548]">
+                                                    <node resource-id="com.mihoyo.hyperion:id/mCommentViewTimeTv" bounds="[308,3837][459,2548]" />
+                                                    <node resource-id="com.mihoyo.hyperion:id/mCommentPoint" bounds="[473,3877][480,2548]" />
+                                                    <node bounds="[494,3837][943,2548]">
+                                                      <node resource-id="com.mihoyo.hyperion:id/mCommentViewFloorTv" bounds="[494,3837][578,2548]" />
+                                                      <node resource-id="com.mihoyo.hyperion:id/mCommentViewCommentLl" bounds="[578,3837][718,2548]" clickable="true" />
+                                                    </node>
+                                                    <node resource-id="com.mihoyo.hyperion:id/mCommentViewLikeLl" bounds="[943,3837][1105,2548]" clickable="true">
+                                                      <node bounds="[964,3842][1084,2548]">
+                                                        <node bounds="[964,3842][1041,2548]">
+                                                          <node resource-id="com.mihoyo.hyperion:id/imageView" bounds="[978,3856][1027,2548]" />
+                                                        </node>
+                                                        <node resource-id="com.mihoyo.hyperion:id/textView" bounds="[1041,3852][1084,2548]" />
+                                                      </node>
+                                                    </node>
+                                                    <node resource-id="com.mihoyo.hyperion:id/mCommentDislikeView" bounds="[1133,3837][1221,2548]" clickable="true">
+                                                      <node bounds="[1133,3837][1221,2548]">
+                                                        <node resource-id="com.mihoyo.hyperion:id/imageView" bounds="[1152,3856][1201,2548]" />
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/showAllView" bounds="[0,3939][656,2548]" clickable="true">
+                                            <node bounds="[210,3984][294,2548]" />
+                                            <node resource-id="com.mihoyo.hyperion:id/subShowAllView" bounds="[294,3953][656,2548]">
+                                              <node resource-id="com.mihoyo.hyperion:id/replyCountTv" bounds="[308,3953][607,2548]" />
+                                              <node bounds="[614,3965][656,2548]" />
+                                            </node>
+                                          </node>
+                                          <node bounds="[0,4075][1260,2548]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[0,4076][1260,2548]">
+                                        <node resource-id="com.mihoyo.hyperion:id/topGroup" bounds="[0,4076][1260,2548]">
+                                          <node resource-id="com.mihoyo.hyperion:id/clickView" bounds="[0,4076][1260,2548]" clickable="true" />
+                                          <node resource-id="com.mihoyo.hyperion:id/commentAvatarIv" bounds="[56,4132][196,2548]" clickable="true">
+                                            <node bounds="[72,4148][180,2548]">
+                                              <node bounds="[72,4148][180,2548]" />
+                                            </node>
+                                            <node bounds="[56,4132][196,2548]" />
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/mCommentViewNameBar" bounds="[210,4132][945,2548]">
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentViewNameTv" bounds="[210,4132][469,2548]" clickable="true" />
+                                            <node bounds="[469,4132][539,2548]">
+                                              <node resource-id="com.mihoyo.hyperion:id/mCommentViewTvLevel" bounds="[483,4132][539,2548]" />
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/mCommentPopView" bounds="[693,4076][1260,2548]">
+                                            <node bounds="[693,4076][1260,2548]" clickable="true">
+                                              <node bounds="[693,4076][1197,2548]" />
+                                              <node resource-id="com.mihoyo.hyperion:id/popImageView" bounds="[857,4076][1260,2548]" />
+                                              <node bounds="[693,4174][1260,2548]" />
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/mCommentViewRichContentLL" bounds="[210,4217][1260,2548]">
+                                            <node bounds="[210,4217][1260,2548]" />
+                                            <node bounds="[210,4301][700,2548]" clickable="true">
+                                              <node bounds="[210,4329][700,2548]" />
+                                              <node bounds="[690,4639][700,2548]">
+                                                <node bounds="[690,4639][690,2548]" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/messageGroup" bounds="[210,4663][1260,2548]">
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentViewTimeTv" bounds="[210,4663][361,2548]" />
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentPoint" bounds="[375,4703][382,2548]" />
+                                            <node bounds="[396,4663][919,2548]">
+                                              <node resource-id="com.mihoyo.hyperion:id/mCommentViewFloorTv" bounds="[396,4663][480,2548]" />
+                                              <node resource-id="com.mihoyo.hyperion:id/mCommentViewCommentLl" bounds="[480,4663][620,2548]" clickable="true" />
+                                            </node>
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentViewLikeLl" bounds="[919,4663][1105,2548]" clickable="true">
+                                              <node bounds="[940,4668][1084,2548]">
+                                                <node bounds="[940,4668][1017,2548]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/imageView" bounds="[954,4682][1003,2548]" />
+                                                </node>
+                                                <node resource-id="com.mihoyo.hyperion:id/textView" bounds="[1017,4678][1084,2548]" />
+                                              </node>
+                                            </node>
+                                            <node resource-id="com.mihoyo.hyperion:id/mCommentDislikeView" bounds="[1133,4663][1221,2548]" clickable="true">
+                                              <node bounds="[1133,4663][1221,2548]">
+                                                <node resource-id="com.mihoyo.hyperion:id/imageView" bounds="[1152,4682][1201,2548]" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/mCommentViewSecondCommentLl" bounds="[0,4765][1260,2548]">
+                                            <node bounds="[0,4765][1260,2548]">
+                                              <node resource-id="com.mihoyo.hyperion:id/content" bounds="[0,4765][1260,2548]" clickable="true">
+                                                <node resource-id="com.mihoyo.hyperion:id/topGroup" bounds="[0,4765][1260,2548]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/commentAvatarIv" bounds="[210,4779][294,2548]" clickable="true">
+                                                    <node bounds="[210,4779][294,2548]">
+                                                      <node bounds="[210,4779][294,2548]" />
+                                                    </node>
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/mCommentViewNameBar" bounds="[308,4779][1204,2548]">
+                                                    <node bounds="[308,4779][637,2548]">
+                                                      <node resource-id="com.mihoyo.hyperion:id/mUserCommentViewNameTv" bounds="[308,4779][567,2548]" clickable="true" />
+                                                      <node resource-id="com.mihoyo.hyperion:id/mCommentViewTvLevel" bounds="[581,4780][637,2548]" />
+                                                    </node>
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/mCommentViewRichContentLL" bounds="[308,4864][1260,2548]">
+                                                    <node bounds="[308,4864][798,2548]" clickable="true">
+                                                      <node bounds="[308,4864][798,2548]">
+                                                        <node bounds="[308,4864][798,2548]">
+                                                          <node resource-id="com.mihoyo.hyperion:id/emoticon" bounds="[308,4864][798,2548]" />
+                                                        </node>
+                                                        <node resource-id="com.mihoyo.hyperion:id/coverView" bounds="[308,4864][798,2548]" />
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                                <node bounds="[0,5368][1260,2548]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/messageGroup" bounds="[308,5368][1221,2548]">
+                                                    <node resource-id="com.mihoyo.hyperion:id/mCommentViewTimeTv" bounds="[308,5368][459,2548]" />
+                                                    <node resource-id="com.mihoyo.hyperion:id/mCommentPoint" bounds="[473,5408][480,2548]" />
+                                                    <node bounds="[494,5368][937,2548]">
+                                                      <node resource-id="com.mihoyo.hyperion:id/mCommentViewFloorTv" bounds="[494,5368][578,2548]" />
+                                                      <node resource-id="com.mihoyo.hyperion:id/mCommentViewCommentLl" bounds="[578,5368][718,2548]" clickable="true" />
+                                                    </node>
+                                                    <node resource-id="com.mihoyo.hyperion:id/mCommentViewLikeLl" bounds="[937,5368][1105,2548]" clickable="true">
+                                                      <node bounds="[958,5373][1084,2548]">
+                                                        <node bounds="[958,5373][1035,2548]">
+                                                          <node resource-id="com.mihoyo.hyperion:id/imageView" bounds="[972,5387][1021,2548]" />
+                                                        </node>
+                                                        <node resource-id="com.mihoyo.hyperion:id/textView" bounds="[1035,5383][1084,2548]" />
+                                                      </node>
+                                                    </node>
+                                                    <node resource-id="com.mihoyo.hyperion:id/mCommentDislikeView" bounds="[1133,5368][1221,2548]" clickable="true">
+                                                      <node bounds="[1133,5368][1221,2548]">
+                                                        <node resource-id="com.mihoyo.hyperion:id/imageView" bounds="[1152,5387][1201,2548]" />
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node resource-id="com.mihoyo.hyperion:id/showAllView" bounds="[0,5470][651,2548]" clickable="true">
+                                            <node bounds="[210,5515][294,2548]" />
+                                            <node resource-id="com.mihoyo.hyperion:id/subShowAllView" bounds="[294,5484][651,2548]">
+                                              <node resource-id="com.mihoyo.hyperion:id/replyCountTv" bounds="[308,5484][602,2548]" />
+                                              <node bounds="[609,5496][651,2548]" />
+                                            </node>
+                                          </node>
+                                          <node bounds="[0,5606][1260,2548]" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mPostDetailBottomPanel" bounds="[0,2548][1260,2709]">
+                      <node bounds="[0,2548][1260,2709]">
+                        <node resource-id="com.mihoyo.hyperion:id/mPostDetailBottomActionBar" bounds="[0,2548][1260,2709]">
+                          <node resource-id="com.mihoyo.hyperion:id/home_detail_reply_ll" bounds="[0,2548][1260,2709]">
+                            <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarCommentTv" bounds="[56,2565][546,2691]" clickable="true" />
+                            <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarCommentLl" bounds="[616,2559][742,2697]">
+                              <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarCommentLlCommentNumberV3" bounds="[616,2559][742,2697]" clickable="true">
+                                <node bounds="[630,2559][728,2697]">
+                                  <node resource-id="com.mihoyo.hyperion:id/iconGroup" bounds="[630,2559][728,2657]">
+                                    <node resource-id="com.mihoyo.hyperion:id/icon" bounds="[644,2573][714,2643]" />
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/countTv" bounds="[647,2650][710,2697]" />
+                                </node>
+                              </node>
+                            </node>
+                            <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarLikeParentView" bounds="[770,2559][896,2697]">
+                              <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarLikeViewV2" bounds="[770,2559][896,2697]" clickable="true">
+                                <node bounds="[770,2559][896,2697]">
+                                  <node resource-id="com.mihoyo.hyperion:id/iconGroup" bounds="[784,2559][882,2657]">
+                                    <node resource-id="com.mihoyo.hyperion:id/iconView" bounds="[798,2573][868,2643]" />
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/numView" bounds="[796,2650][870,2697]" />
+                                </node>
+                              </node>
+                            </node>
+                            <node bounds="[924,2559][1050,2697]">
+                              <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarCollectViewV3" bounds="[924,2559][1050,2697]" clickable="true">
+                                <node bounds="[938,2559][1036,2697]">
+                                  <node resource-id="com.mihoyo.hyperion:id/iconGroup" bounds="[938,2559][1036,2657]">
+                                    <node resource-id="com.mihoyo.hyperion:id/icon" bounds="[952,2573][1022,2643]" />
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/countTv" bounds="[957,2650][1016,2697]" />
+                                </node>
+                              </node>
+                            </node>
+                            <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarForwardLayout" bounds="[1078,2559][1204,2697]">
+                              <node resource-id="com.mihoyo.hyperion:id/mPostDetailActionBarForwardView" bounds="[1078,2559][1204,2697]" clickable="true">
+                                <node bounds="[1092,2559][1190,2697]">
+                                  <node resource-id="com.mihoyo.hyperion:id/iconGroup" bounds="[1092,2559][1190,2657]">
+                                    <node resource-id="com.mihoyo.hyperion:id/icon" bounds="[1106,2573][1176,2643]" />
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/countTv" bounds="[1113,2650][1169,2697]" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node bounds="[1260,0][1260,2772]">
+                  <node resource-id="com.mihoyo.hyperion:id/refreshLayout" bounds="[1260,0][1260,2772]">
+                    <node bounds="[1260,0][1260,0]">
+                      <node bounds="[1834,0][1260,-42]" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/scrollView" bounds="[1260,0][1260,2772]">
+                      <node resource-id="com.mihoyo.hyperion:id/matchHeightLayout" bounds="[1260,0][1260,2772]">
+                        <node resource-id="com.mihoyo.hyperion:id/userProfileHeaderFragment" bounds="[1260,0][1260,907]">
+                          <node resource-id="com.mihoyo.hyperion:id/statusBarHolder" bounds="[1260,144][1260,145]" />
+                          <node resource-id="com.mihoyo.hyperion:id/userPortraitView" bounds="[1316,341][1260,593]" clickable="true">
+                            <node bounds="[1316,369][1260,565]">
+                              <node bounds="[1316,369][1260,565]" />
+                            </node>
+                          </node>
+                          <node bounds="[1603,421][1260,514]">
+                            <node resource-id="com.mihoyo.hyperion:id/nicknameBar" bounds="[1603,421][1260,514]">
+                              <node text="加载中" resource-id="com.mihoyo.hyperion:id/nickNameTextView" bounds="[1603,421][1260,514]" clickable="true" />
+                              <node bounds="[1813,467][1260,467]" />
+                            </node>
+                          </node>
+                          <node resource-id="com.mihoyo.hyperion:id/descriptiveTextView" bounds="[1316,635][1260,692]" />
+                          <node resource-id="com.mihoyo.hyperion:id/userFansBar" bounds="[1316,748][1260,823]">
+                            <node resource-id="com.mihoyo.hyperion:id/userFansNumberView" bounds="[1316,748][1260,823]" clickable="true" />
+                            <node resource-id="com.mihoyo.hyperion:id/userFansHintView" bounds="[1364,770][1260,817]" clickable="true" />
+                            <node resource-id="com.mihoyo.hyperion:id/userFollowNumberView" bounds="[1476,748][1260,823]" clickable="true" />
+                            <node text="示例内容" resource-id="com.mihoyo.hyperion:id/userFollowHintView" bounds="[1524,770][1260,817]" clickable="true" />
+                            <node resource-id="com.mihoyo.hyperion:id/userHarvestLikeNumberView" bounds="[1636,748][1260,823]" />
+                            <node resource-id="com.mihoyo.hyperion:id/userHarvestLikeHintView" bounds="[1684,770][1260,817]" />
+                          </node>
+                        </node>
+                        <node resource-id="com.mihoyo.hyperion:id/userProfileContentFragment" bounds="[1260,907][1260,2772]">
+                          <node resource-id="com.mihoyo.hyperion:id/clipLayout" bounds="[1260,907][1260,2772]">
+                            <node bounds="[1260,907][1260,2772]">
+                              <node bounds="[1260,907][1260,1061]">
+                                <node resource-id="com.mihoyo.hyperion:id/tabLayout" bounds="[1260,908][1260,1059]">
+                                  <node bounds="[1274,908][1260,1059]" clickable="true" selected="true" />
+                                  <node bounds="[1470,908][1260,1059]" clickable="true" />
+                                  <node bounds="[1666,908][1260,1059]" clickable="true" />
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/searchButton" bounds="[2338,907][1260,1061]" clickable="true" />
+                              </node>
+                              <node resource-id="com.mihoyo.hyperion:id/viewPager" bounds="[1260,1061][1260,2772]">
+                                <node bounds="[1260,1061][1260,2772]">
+                                  <node bounds="[1260,1061][1260,2772]">
+                                    <node bounds="[1260,1061][1260,2772]">
+                                      <node bounds="[1260,1061][1260,2772]">
+                                        <node resource-id="com.mihoyo.hyperion:id/filterTagsView" bounds="[1260,1061][1260,1208]">
+                                          <node bounds="[1260,1061][1260,1208]">
+                                            <node bounds="[1260,1061][1260,1208]" />
+                                          </node>
+                                        </node>
+                                        <node resource-id="com.mihoyo.hyperion:id/pageStatusView" bounds="[1260,1208][1260,2772]" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node resource-id="com.mihoyo.hyperion:id/backgroundView" bounds="[1260,0][1260,2030]" />
+                  <node resource-id="com.mihoyo.hyperion:id/actionBar" bounds="[1260,0][1260,298]" clickable="true">
+                    <node resource-id="com.mihoyo.hyperion:id/backButton" bounds="[1260,144][1260,298]" clickable="true" />
+                    <node resource-id="com.mihoyo.hyperion:id/optionButton" bounds="[2394,144][1260,298]" clickable="true" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,2709][1260,2772]" />
+  </node>
+</hierarchy>

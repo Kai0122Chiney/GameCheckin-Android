@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[88,144][249,333]" />
+    <node text="崩坏：星穹铁道" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[355,144][796,333]" />
+    <node text="绝区零" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[902,144][980,333]" />
+    <node text="原神·千星奇域" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[1197,144][980,333]" />
+    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[1713,144][980,333]" />
+    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[2008,144][980,333]" />
+    <node text="崩坏：因缘精灵" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[2429,144][980,333]" />
+    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[2976,144][980,333]" />
+    <node text="原神" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[3321,144][980,333]" />
+    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[3566,144][980,333]" />
+    <node resource-id="com.mihoyo.hyperion:id/mHomeChannelSetting" bounds="[983,172][1134,305]" clickable="true" />
+  </node>
+</hierarchy>

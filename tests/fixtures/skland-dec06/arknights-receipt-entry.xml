@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,593]">
+    <node bounds="[576,416][822,493]" clickable="true" />
+    <node bounds="[845,416][937,493]" clickable="true" />
+    <node bounds="[100,146][873,316]">
+      <node bounds="[100,254][873,316]" text="角色区服：官服" />
+    </node>
+  </node>
+  <node text="签到福利" bounds="[648,77][792,131]" />
+  <node text="本月已累计签到" bounds="[177,639][555,712]" />
+  <node text="第4天" bounds="[1054,970][1258,1016]" />
+</hierarchy>

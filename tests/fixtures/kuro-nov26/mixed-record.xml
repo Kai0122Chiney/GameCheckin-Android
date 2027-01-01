@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,3168]">
+    <node bounds="[0,0][1440,3096]">
+      <node bounds="[0,0][1440,3096]">
+        <node bounds="[0,0][1440,3096]">
+          <node bounds="[0,0][1440,3096]">
+            <node bounds="[0,0][1440,3096]">
+              <node bounds="[0,0][1440,3096]">
+                <node bounds="[0,0][1440,3096]">
+                  <node bounds="[0,0][1440,3096]">
+                    <node bounds="[0,0][1440,3096]">
+                      <node bounds="[0,0][1440,3096]">
+                        <node bounds="[0,0][1440,3096]">
+                          <node bounds="[0,0][1440,384]">
+                            <node bounds="[76,204][1364,340]">
+                              <node bounds="[416,236][1032,308]" text="《鸣潮》每日签到工具" />
+                            </node>
+                          </node>
+                          <node bounds="[0,0][1440,1712]">
+                            <node bounds="[56,384][1384,480]">
+                              <node bounds="[56,384][504,480]" text="LOCAL_TEST_ROLE" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node bounds="[0,0][1440,3096]">
+                        <node bounds="[0,0][1440,3096]">
+                          <node bounds="[28,600][1412,2496]">
+                            <node bounds="[580,792][860,876]" text="领取记录" />
+                            <node bounds="[180,1004][1260,2340]">
+                              <node bounds="[180,1008][1248,1168]" text="奖励内容发放状态" />
+                              <node bounds="[180,1164][1248,1360]">
+                                <node bounds="[404,1268][848,1324]" text="2026-11-26 00:22:36" />
+                                <node bounds="[1036,1232][1248,1288]" text="发送中" />
+                              </node>
+                              <node bounds="[180,1356][1248,1556]">
+                                <node bounds="[404,1460][848,1516]" text="2026-11-24 23:54:00" />
+                                <node bounds="[1036,1424][1248,1484]" text="已发放" />
+                              </node>
+                              <node bounds="[180,1552][1248,1748]">
+                                <node bounds="[404,1656][844,1712]" text="2026-11-23 23:38:03" />
+                                <node bounds="[1036,1620][1248,1676]" text="已发放" />
+                              </node>
+                              <node bounds="[180,1744][1248,1944]">
+                                <node bounds="[404,1848][840,1904]" text="2026-11-22 21:02:29" />
+                                <node bounds="[1036,1812][1248,1872]" text="已发放" />
+                              </node>
+                              <node bounds="[180,1940][1248,2136]">
+                                <node bounds="[404,2044][840,2100]" text="2026-11-22 21:02:26" />
+                                <node bounds="[1036,2008][1248,2064]" text="已发放" />
+                              </node>
+                              <node bounds="[180,2132][1248,2332]">
+                                <node bounds="[404,2236][840,2292]" text="2026-11-20 23:50:17" />
+                                <node bounds="[1036,2200][1248,2260]" text="已发放" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node bounds="[0,0][1260,2709]">
+      <node bounds="[0,0][1260,2709]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" bounds="[0,0][1260,2709]">
+          <node resource-id="android:id/content" bounds="[0,0][1260,2709]">
+            <node bounds="[0,0][1260,2709]">
+              <node resource-id="com.kurogame.kjq:id/drawerLayout" bounds="[0,0][1260,2709]">
+                <node resource-id="com.kurogame.kjq:id/content" bounds="[0,0][1260,2709]">
+                  <node resource-id="com.kurogame.kjq:id/frameLayout" bounds="[0,0][1260,2709]">
+                    <node bounds="[0,0][1260,2709]">
+                      <node resource-id="com.kurogame.kjq:id/viewPager" bounds="[0,0][1260,2709]">
+                        <node bounds="[0,0][1260,2709]">
+                          <node resource-id="com.kurogame.kjq:id/coordinator" bounds="[0,372][1260,2709]">
+                            <node resource-id="com.kurogame.kjq:id/wiki_view" bounds="[0,372][1260,577]">
+                              <node resource-id="com.kurogame.kjq:id/horizontal_wiki" bounds="[0,372][1260,577]">
+                                <node resource-id="com.kurogame.kjq:id/ll_wiki_tab" bounds="[0,372][1260,577]">
+                                  <node bounds="[34,372][236,577]" clickable="true">
+                                    <node text="示例内容" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[34,520][236,577]" />
+                                  </node>
+                                  <node bounds="[265,372][467,577]" clickable="true">
+                                    <node text="示例内容" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[265,520][467,577]" />
+                                  </node>
+                                  <node bounds="[496,372][698,577]" clickable="true">
+                                    <node text="签到奖励" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[496,520][698,577]" />
+                                  </node>
+                                  <node bounds="[727,372][929,577]" clickable="true">
+                                    <node text="养成计算器" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[727,520][929,577]" />
+                                  </node>
+                                  <node bounds="[958,372][1160,577]" clickable="true">
+                                    <node text="示例内容" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[958,520][1160,577]" />
+                                  </node>
+                                  <node bounds="[1189,372][1260,577]" clickable="true">
+                                    <node text="示例内容" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[1189,520][1260,577]" />
+                                  </node>
+                                  <node bounds="[1420,372][1260,577]" clickable="true">
+                                    <node text="示例内容" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[1420,520][1260,577]" />
+                                  </node>
+                                  <node bounds="[1651,372][1260,577]" clickable="true">
+                                    <node text="数据终端" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[1651,520][1260,577]" />
+                                  </node>
+                                  <node bounds="[1882,372][1260,577]" clickable="true">
+                                    <node text="示例内容" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[1882,520][1260,577]" />
+                                  </node>
+                                  <node bounds="[2113,372][1260,577]" clickable="true">
+                                    <node text="创作征集" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[2113,520][1260,577]" />
+                                  </node>
+                                  <node bounds="[2344,372][1260,577]" clickable="true">
+                                    <node text="认证申请" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[2344,520][1260,577]" />
+                                  </node>
+                                  <node bounds="[2575,372][1260,577]" clickable="true">
+                                    <node text="鸣潮周边" resource-id="com.kurogame.kjq:id/tv_wiki" bounds="[2575,520][1260,577]" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node resource-id="com.kurogame.kjq:id/main_top_v" bounds="[0,211][1260,345]">
+                        <node bounds="[0,211][1260,345]">
+                          <node resource-id="com.kurogame.kjq:id/recyclerView" bounds="[40,211][1260,345]">
+                            <node bounds="[40,211][384,345]" clickable="true">
+                              <node resource-id="com.kurogame.kjq:id/normal" bounds="[40,235][384,322]" />
+                            </node>
+                            <node bounds="[384,211][564,345]" clickable="true">
+                              <node resource-id="com.kurogame.kjq:id/normal" bounds="[384,235][564,322]" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node bounds="[0,0][1260,2709]">
+                    <node resource-id="com.kurogame.kjq:id/pager_bottom_tab_new" bounds="[0,2416][1260,2641]">
+                      <node bounds="[86,2416][294,2641]" clickable="true">
+                        <node text="首页" resource-id="com.kurogame.kjq:id/text" bounds="[160,2577][220,2621]" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

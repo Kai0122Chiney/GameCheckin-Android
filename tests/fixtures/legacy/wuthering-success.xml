@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node enabled="true" bounds="[0,0][900,1600]">
+    <node enabled="true" bounds="[0,0][900,1600]">
+      <node enabled="true" bounds="[0,0][900,1600]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" enabled="true" bounds="[0,0][900,1600]">
+          <node resource-id="android:id/content" enabled="true" bounds="[0,0][900,1600]">
+            <node enabled="true" bounds="[0,0][900,1600]">
+              <node resource-id="com.kurogame.kjq:id/top_frame" enabled="true" bounds="[0,0][900,1600]" />
+              <node enabled="true" bounds="[0,0][900,1600]">
+                <node enabled="true" bounds="[0,0][900,1600]">
+                  <node text="《鸣潮》每日签到工具" enabled="true" bounds="[0,0][900,1600]">
+                    <node resource-id="app" enabled="true" bounds="[0,0][900,1600]">
+                      <node enabled="true" bounds="[0,0][900,1600]">
+                        <node enabled="true" bounds="[0,0][900,1600]">
+                          <node enabled="true" bounds="[0,0][0,0]" />
+                          <node enabled="true" bounds="[0,0][900,1600]">
+                            <node enabled="true" bounds="[0,0][900,277]">
+                              <node enabled="true" bounds="[48,129][852,213]">
+                                <node clickable="true" enabled="true" bounds="[48,147][96,196]" />
+                                <node text="《鸣潮》每日签到工具" enabled="true" bounds="[259,148][645,195]" />
+                                <node clickable="true" enabled="true" bounds="[807,148][852,193]" />
+                              </node>
+                            </node>
+                            <node enabled="true" bounds="[0,0][900,117]">
+                              <node enabled="true" bounds="[0,0][0,0]">
+                                <node text="DEMO_WW" clickable="true" enabled="true" bounds="[0,0][0,0]" />
+                                <node clickable="true" enabled="true" bounds="[0,0][0,0]">
+                                  <node text="签到提醒" enabled="true" bounds="[0,0][0,0]" />
+                                  <node enabled="true" bounds="[0,0][0,0]">
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]">
+                                      <node enabled="true" bounds="[0,0][0,0]" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                              <node enabled="true" bounds="[549,0][858,63]">
+                                <node clickable="true" enabled="true" bounds="[549,0][774,63]" />
+                                <node clickable="true" enabled="true" bounds="[789,0][858,63]" />
+                              </node>
+                            </node>
+                            <node enabled="true" bounds="[36,154][864,558]">
+                              <node enabled="true" bounds="[36,154][864,243]">
+                                <node text="限时签到活动" enabled="true" bounds="[36,190][864,243]" />
+                              </node>
+                              <node text="09-30 11:00:00 ~ 10-14 23:59:59" enabled="true" bounds="[36,261][864,297]" />
+                              <node enabled="true" bounds="[60,324][840,558]">
+                                <node enabled="true" bounds="[60,324][207,558]">
+                                  <node clickable="true" enabled="true" bounds="[78,324][189,435]">
+                                    <node enabled="true" bounds="[78,405][189,435]" />
+                                    <node text="示例内容" enabled="true" bounds="[78,405][189,435]" />
+                                    <node enabled="true" bounds="[78,324][189,435]" />
+                                  </node>
+                                  <node enabled="true" bounds="[60,460][207,558]">
+                                    <node text="第1天" enabled="true" bounds="[99,493][168,525]" />
+                                    <node enabled="true" bounds="[60,436][207,486]" />
+                                  </node>
+                                </node>
+                                <node enabled="true" bounds="[204,324][351,558]">
+                                  <node clickable="true" enabled="true" bounds="[222,324][333,435]">
+                                    <node enabled="true" bounds="[222,405][333,435]" />
+                                    <node text="示例内容" enabled="true" bounds="[222,405][333,435]" />
+                                    <node enabled="true" bounds="[222,324][333,435]" />
+                                  </node>
+                                  <node enabled="true" bounds="[204,460][351,558]">
+                                    <node text="第2天" enabled="true" bounds="[243,493][312,525]" />
+                                    <node enabled="true" bounds="[204,436][351,486]" />
+                                  </node>
+                                </node>
+                                <node enabled="true" bounds="[348,324][495,558]">
+                                  <node clickable="true" enabled="true" bounds="[366,324][477,435]">
+                                    <node enabled="true" bounds="[366,405][477,435]" />
+                                    <node text="示例内容" enabled="true" bounds="[366,405][477,435]" />
+                                    <node enabled="true" bounds="[366,324][477,435]" />
+                                  </node>
+                                  <node enabled="true" bounds="[348,460][495,558]">
+                                    <node text="第3天" enabled="true" bounds="[387,493][456,525]" />
+                                    <node enabled="true" bounds="[348,436][495,486]" />
+                                  </node>
+                                </node>
+                                <node enabled="true" bounds="[492,324][639,558]">
+                                  <node clickable="true" enabled="true" bounds="[510,324][621,435]">
+                                    <node enabled="true" bounds="[510,405][621,435]" />
+                                    <node text="示例内容" enabled="true" bounds="[510,405][621,435]" />
+                                    <node enabled="true" bounds="[510,324][621,435]" />
+                                  </node>
+                                  <node enabled="true" bounds="[492,460][639,558]">
+                                    <node text="第4天" enabled="true" bounds="[531,493][600,525]" />
+                                    <node enabled="true" bounds="[492,436][639,486]" />
+                                  </node>
+                                </node>
+                                <node enabled="true" bounds="[636,324][783,558]">
+                                  <node clickable="true" enabled="true" bounds="[654,324][765,435]">
+                                    <node enabled="true" bounds="[654,405][765,435]" />
+                                    <node text="示例内容" enabled="true" bounds="[654,405][765,435]" />
+                                    <node enabled="true" bounds="[654,324][765,435]" />
+                                  </node>
+                                  <node enabled="true" bounds="[636,460][783,558]">
+                                    <node text="第5天" enabled="true" bounds="[675,493][744,525]" />
+                                    <node enabled="true" bounds="[636,436][783,486]" />
+                                  </node>
+                                </node>
+                                <node enabled="true" bounds="[780,324][900,558]">
+                                  <node clickable="true" enabled="true" bounds="[798,324][900,435]">
+                                    <node enabled="true" bounds="[798,405][900,435]" />
+                                    <node text="示例内容" enabled="true" bounds="[798,405][900,435]" />
+                                  </node>
+                                  <node enabled="true" bounds="[780,460][900,558]">
+                                    <node text="第6天" enabled="true" bounds="[819,493][888,525]" />
+                                    <node enabled="true" bounds="[780,436][900,486]" />
+                                  </node>
+                                </node>
+                                <node enabled="true" bounds="[0,0][0,0]">
+                                  <node clickable="true" enabled="true" bounds="[0,0][0,0]">
+                                    <node enabled="true" bounds="[0,0][0,0]" />
+                                    <node text="示例内容" enabled="true" bounds="[0,0][0,0]" />
+                                  </node>
+                                  <node enabled="true" bounds="[0,0][0,0]">
+                                    <node text="第7天" enabled="true" bounds="[0,0][0,0]" />
+                                    <node enabled="true" bounds="[0,0][0,0]" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node enabled="true" bounds="[36,601][864,1600]">
+                              <node enabled="true" bounds="[36,601][864,753]">
+                                <node text="10月累计签到 5 天" enabled="true" bounds="[84,651][400,699]" />
+                                <node clickable="true" enabled="true" bounds="[660,645][814,705]" />
+                                <node text="(漏签0天)" enabled="true" bounds="[84,726][228,768]" />
+                                <node text="补签仅可获得每日签到奖励" enabled="true" bounds="[495,730][814,763]" />
+                              </node>
+                              <node enabled="true" bounds="[36,690][864,1542]">
+                                <node enabled="true" bounds="[78,784][813,1542]">
+                                  <node clickable="true" enabled="true" bounds="[79,814][243,1038]">
+                                    <node enabled="true" bounds="[79,814][243,990]">
+                                      <node text="示例内容" enabled="true" bounds="[204,951][232,981]" />
+                                    </node>
+                                    <node text="第1天" enabled="true" bounds="[79,988][243,1038]" />
+                                    <node enabled="true" bounds="[79,814][243,1038]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[268,814][432,1038]">
+                                    <node enabled="true" bounds="[268,814][432,990]">
+                                      <node text="示例内容" enabled="true" bounds="[393,951][423,981]" />
+                                    </node>
+                                    <node text="第2天" enabled="true" bounds="[268,988][432,1038]" />
+                                    <node enabled="true" bounds="[268,814][432,1038]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[459,814][621,1038]">
+                                    <node enabled="true" bounds="[459,814][621,990]">
+                                      <node text="示例内容" enabled="true" bounds="[570,951][612,981]" />
+                                    </node>
+                                    <node text="第3天" enabled="true" bounds="[459,988][621,1038]" />
+                                    <node enabled="true" bounds="[459,814][621,1038]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[648,814][810,1038]">
+                                    <node enabled="true" bounds="[648,814][810,990]">
+                                      <node text="示例内容" enabled="true" bounds="[732,951][801,981]" />
+                                    </node>
+                                    <node text="第4天" enabled="true" bounds="[648,988][810,1038]" />
+                                    <node enabled="true" bounds="[648,814][810,1038]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[79,1066][243,1290]">
+                                    <node enabled="true" bounds="[79,1066][243,1242]">
+                                      <node text="示例内容" enabled="true" bounds="[204,1203][232,1233]" />
+                                    </node>
+                                    <node text="第5天" enabled="true" bounds="[79,1240][243,1290]" />
+                                    <node enabled="true" bounds="[79,1066][243,1290]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[268,1066][432,1290]">
+                                    <node enabled="true" bounds="[268,1066][432,1242]">
+                                      <node text="示例内容" enabled="true" bounds="[393,1203][423,1233]" />
+                                    </node>
+                                    <node text="第6天" enabled="true" bounds="[268,1240][432,1290]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[459,1066][621,1290]">
+                                    <node enabled="true" bounds="[459,1066][621,1242]">
+                                      <node text="示例内容" enabled="true" bounds="[570,1203][612,1233]" />
+                                    </node>
+                                    <node text="第7天" enabled="true" bounds="[459,1240][621,1290]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[648,1066][810,1290]">
+                                    <node enabled="true" bounds="[648,1066][810,1242]">
+                                      <node text="示例内容" enabled="true" bounds="[772,1203][801,1233]" />
+                                    </node>
+                                    <node text="第8天" enabled="true" bounds="[648,1240][810,1290]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[79,1318][243,1542]">
+                                    <node enabled="true" bounds="[79,1318][243,1494]">
+                                      <node text="示例内容" enabled="true" bounds="[162,1455][232,1485]" />
+                                    </node>
+                                    <node text="第9天" enabled="true" bounds="[79,1492][243,1542]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[268,1318][432,1542]">
+                                    <node enabled="true" bounds="[268,1318][432,1494]">
+                                      <node text="示例内容" enabled="true" bounds="[393,1455][423,1485]" />
+                                    </node>
+                                    <node text="第10天" enabled="true" bounds="[268,1492][432,1542]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[459,1318][621,1542]">
+                                    <node enabled="true" bounds="[459,1318][621,1494]">
+                                      <node text="示例内容" enabled="true" bounds="[583,1455][612,1485]" />
+                                    </node>
+                                    <node text="第11天" enabled="true" bounds="[459,1492][621,1542]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[648,1318][810,1542]">
+                                    <node enabled="true" bounds="[648,1318][810,1494]">
+                                      <node text="示例内容" enabled="true" bounds="[772,1455][801,1485]" />
+                                    </node>
+                                    <node text="第12天" enabled="true" bounds="[648,1492][810,1542]" />
+                                  </node>
+                                </node>
+                              </node>
+                              <node enabled="true" bounds="[36,1540][864,1600]">
+                                <node text="展开查看更多" clickable="true" enabled="true" bounds="[36,1540][864,1600]" />
+                              </node>
+                            </node>
+                            <node enabled="true" bounds="[0,0][0,0]">
+                              <node enabled="true" bounds="[0,0][0,0]" />
+                              <node enabled="true" bounds="[0,0][0,0]">
+                                <node enabled="true" bounds="[0,0][0,0]">
+                                  <node enabled="true" bounds="[0,0][0,0]">
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]" />
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]">
+                                      <node text="鸣潮" enabled="true" bounds="[0,0][0,0]" />
+                                      <node text="示例内容" enabled="true" bounds="[0,0][0,0]" />
+                                    </node>
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]" />
+                                  </node>
+                                  <node enabled="true" bounds="[0,0][0,0]">
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]" />
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]">
+                                      <node text="示例内容" enabled="true" bounds="[0,0][0,0]" />
+                                      <node text="示例内容" enabled="true" bounds="[0,0][0,0]" />
+                                    </node>
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]" />
+                                  </node>
+                                  <node enabled="true" bounds="[0,0][0,0]">
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]" />
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]">
+                                      <node text="示例内容" enabled="true" bounds="[0,0][0,0]" />
+                                      <node text="示例内容" enabled="true" bounds="[0,0][0,0]" />
+                                    </node>
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]" />
+                                  </node>
+                                  <node enabled="true" bounds="[0,0][0,0]">
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]" />
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]">
+                                      <node text="示例内容" enabled="true" bounds="[0,0][0,0]" />
+                                      <node text="示例内容" enabled="true" bounds="[0,0][0,0]" />
+                                    </node>
+                                    <node clickable="true" enabled="true" bounds="[0,0][0,0]" />
+                                  </node>
+                                </node>
+                              </node>
+                              <node enabled="true" bounds="[0,0][0,0]" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node enabled="true" bounds="[0,0][900,1600]">
+                        <node clickable="true" enabled="true" bounds="[0,0][900,1600]">
+                          <node enabled="true" bounds="[18,210][882,1392]">
+                            <node text="签到成功！" enabled="true" bounds="[357,330][574,381]" />
+                            <node enabled="true" bounds="[84,462][816,1294]">
+                              <node enabled="true" bounds="[234,513][429,706]">
+                                <node text="示例内容" enabled="true" bounds="[385,664][414,694]" />
+                              </node>
+                              <node enabled="true" bounds="[450,513][642,706]">
+                                <node text="示例内容" enabled="true" bounds="[546,664][628,694]" />
+                              </node>
+                              <node text="（签到奖励可能存在延迟，请前往游戏内邮箱领取奖励邮件）" enabled="true" bounds="[126,753][774,783]" />
+                              <node enabled="true" bounds="[285,975][615,1122]">
+                                <node enabled="true" bounds="[285,975][432,1122]">
+                                  <node text="示例内容" enabled="true" bounds="[388,1089][417,1119]" />
+                                </node>
+                                <node enabled="true" bounds="[450,975][594,1122]">
+                                  <node text="示例内容" enabled="true" bounds="[552,1089][580,1119]" />
+                                </node>
+                              </node>
+                              <node text="示例内容" clickable="true" enabled="true" bounds="[198,1177][702,1275]" />
+                            </node>
+                          </node>
+                          <node clickable="true" enabled="true" bounds="[402,1401][498,1498]" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,3096]">
+    <node bounds="[0,0][1440,3096]">
+      <node resource-id="android:id/content" bounds="[0,0][1440,3096]">
+        <node bounds="[0,0][1440,3096]" clickable="true">
+          <node bounds="[0,164][1440,3096]" clickable="true">
+            <node bounds="[0,164][1440,3096]">
+              <node bounds="[0,666][1440,2593]">
+                <node resource-id="com.kurogame.kjq:id/svga" bounds="[183,666][1258,1434]" />
+                <node resource-id="com.kurogame.kjq:id/cl_alert" bounds="[183,1050][1258,2386]">
+                  <node resource-id="com.kurogame.kjq:id/ll_coin_level_group" bounds="[183,1050][183,1050]" />
+                  <node text="签到成功" resource-id="com.kurogame.kjq:id/iv_success" bounds="[537,1434][905,1556]" />
+                  <node resource-id="com.kurogame.kjq:id/ll_coin_level" bounds="[252,1633][1189,2063]" />
+                  <node text="库洛币" resource-id="com.kurogame.kjq:id/kuro_tv" bounds="[629,1739][812,1820]" />
+                  <node resource-id="com.kurogame.kjq:id/iv_coin" bounds="[575,1866][667,1958]" />
+                  <node text="示例内容" resource-id="com.kurogame.kjq:id/tv_coin" bounds="[694,1851][866,1973]" />
+                  <node text="逛商城" resource-id="com.kurogame.kjq:id/rl_shop" bounds="[275,2140][1166,2294]" clickable="true" />
+                  <node bounds="[183,2294][187,2386]" />
+                </node>
+                <node resource-id="com.kurogame.kjq:id/bt_close" bounds="[651,2455][789,2593]" clickable="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

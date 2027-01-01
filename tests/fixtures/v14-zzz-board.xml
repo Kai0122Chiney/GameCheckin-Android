@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node text="攻略" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[24,524][96,573]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[144,524][216,573]" />
+  <node text="官方" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[264,524][336,573]" />
+  <node text="咖啡馆" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[384,524][492,573]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[540,524][648,573]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[696,524][765,573]" />
+  <node text="签到福利" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[109,313][217,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[364,313][472,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[619,313][727,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[874,313][982,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[1156,313][1210,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[1398,313][1440,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[41,54][146,175]" />
+  <node text="崩坏：星穹铁道" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[214,54][501,175]" />
+  <node text="绝区零" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[557,54][704,175]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[760,54][883,175]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[951,54][1156,175]" />
+  <node text="崩坏：因缘精灵" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[1224,54][1260,175]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[1579,54][1260,175]" />
+  <node text="原神" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[1811,54][1260,175]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[1961,54][1260,175]" />
+  <node resource-id="com.mihoyo.hyperion:id/mHomeChannelSetting" clickable="true" bounds="[1262,71][1359,157]" />
+</hierarchy>

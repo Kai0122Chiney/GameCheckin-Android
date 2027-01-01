@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node enabled="true" bounds="[0,0][1440,2560]">
+    <node enabled="true" bounds="[0,0][1440,2560]">
+      <node enabled="true" bounds="[0,0][1440,2560]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" enabled="true" bounds="[0,0][1440,2560]">
+          <node resource-id="android:id/content" enabled="true" bounds="[0,0][1440,2560]">
+            <node enabled="true" bounds="[0,0][1440,2560]">
+              <node resource-id="com.kurogame.kjq:id/drawerLayout" enabled="true" bounds="[0,0][1440,2560]">
+                <node resource-id="com.kurogame.kjq:id/content" enabled="true" bounds="[353,0][1440,2560]">
+                  <node resource-id="com.kurogame.kjq:id/top_fr" enabled="true" bounds="[353,0][1440,2560]" />
+                  <node resource-id="com.kurogame.kjq:id/frameLayout" enabled="true" bounds="[353,0][1440,2560]">
+                    <node enabled="true" bounds="[353,0][1440,2560]">
+                      <node resource-id="com.kurogame.kjq:id/viewPager" enabled="true" bounds="[353,0][1440,2560]">
+                        <node enabled="true" bounds="[353,0][1440,2560]">
+                          <node resource-id="com.kurogame.kjq:id/home_banner_bottom_shape_bg" enabled="true" bounds="[353,0][1440,1152]" />
+                          <node resource-id="com.kurogame.kjq:id/coordinator" enabled="true" bounds="[353,315][1440,2560]">
+                            <node enabled="true" bounds="[353,315][1440,2560]" />
+                            <node resource-id="com.kurogame.kjq:id/viewPager" enabled="true" bounds="[353,315][1440,2560]">
+                              <node enabled="true" bounds="[353,315][1440,2560]">
+                                <node enabled="true" bounds="[353,315][1440,2560]">
+                                  <node resource-id="com.kurogame.kjq:id/smart_refresh_layout" enabled="true" bounds="[353,315][1440,2560]">
+                                    <node enabled="true" bounds="[353,315][1440,2560]" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                      <node resource-id="com.kurogame.kjq:id/main_top_v" enabled="true" bounds="[353,131][1440,285]">
+                        <node enabled="true" bounds="[353,131][1440,285]">
+                          <node resource-id="com.kurogame.kjq:id/second_area" clickable="true" enabled="true" bounds="[353,131][1440,285]" />
+                          <node resource-id="com.kurogame.kjq:id/game_icon" clickable="true" enabled="true" bounds="[399,151][514,266]" />
+                          <node resource-id="com.kurogame.kjq:id/plate_tabs" enabled="true" bounds="[575,170][1440,266]">
+                            <node enabled="true" bounds="[575,170][1440,266]">
+                              <node clickable="true" enabled="true" bounds="[575,170][697,266]">
+                                <node text="示例内容" resource-id="com.kurogame.kjq:id/select_txt" enabled="true" bounds="[575,170][697,236]" />
+                                <node resource-id="com.kurogame.kjq:id/text_area" enabled="true" bounds="[575,170][579,228]" />
+                                <node resource-id="com.kurogame.kjq:id/select_img" enabled="true" bounds="[575,228][697,266]" />
+                              </node>
+                              <node clickable="true" enabled="true" bounds="[750,170][994,266]">
+                                <node resource-id="com.kurogame.kjq:id/text_area" enabled="true" bounds="[750,170][754,228]" />
+                                <node text="示例内容" resource-id="com.kurogame.kjq:id/normal_txt" enabled="true" bounds="[766,170][978,239]" />
+                              </node>
+                              <node clickable="true" enabled="true" bounds="[1047,170][1291,266]">
+                                <node resource-id="com.kurogame.kjq:id/text_area" enabled="true" bounds="[1047,170][1051,228]" />
+                                <node text="示例内容" resource-id="com.kurogame.kjq:id/normal_txt" enabled="true" bounds="[1063,170][1275,239]" />
+                              </node>
+                              <node clickable="true" enabled="true" bounds="[1344,170][1440,266]">
+                                <node resource-id="com.kurogame.kjq:id/text_area" enabled="true" bounds="[1344,170][1348,228]" />
+                                <node text="攻略" resource-id="com.kurogame.kjq:id/normal_txt" enabled="true" bounds="[1352,170][1440,239]" />
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node enabled="true" bounds="[353,0][1440,2560]">
+                    <node resource-id="com.kurogame.kjq:id/bottom_bg" enabled="true" bounds="[353,2176][1440,2560]" />
+                    <node resource-id="com.kurogame.kjq:id/bottom_top_padding" enabled="true" bounds="[353,2176][1440,2225]" />
+                    <node resource-id="com.kurogame.kjq:id/tab_click_area" clickable="true" enabled="true" bounds="[353,2225][1440,2560]" />
+                    <node resource-id="com.kurogame.kjq:id/pager_bottom_tab_new" enabled="true" bounds="[353,2225][1440,2482]">
+                      <node clickable="true" enabled="true" bounds="[451,2225][689,2482]">
+                        <node resource-id="com.kurogame.kjq:id/top_padding" enabled="true" bounds="[509,2225][631,2286]" />
+                        <node resource-id="com.kurogame.kjq:id/special_top_img" enabled="true" bounds="[509,2286][631,2409]" />
+                        <node text="回到顶部" resource-id="com.kurogame.kjq:id/text" enabled="true" bounds="[500,2409][640,2459]" />
+                      </node>
+                      <node clickable="true" enabled="true" bounds="[689,2225][927,2482]">
+                        <node resource-id="com.kurogame.kjq:id/top_padding" enabled="true" bounds="[747,2225][869,2286]" />
+                        <node resource-id="com.kurogame.kjq:id/image" enabled="true" bounds="[747,2286][869,2409]" />
+                        <node text="示例内容" resource-id="com.kurogame.kjq:id/text" enabled="true" bounds="[773,2409][843,2459]" />
+                      </node>
+                      <node enabled="true" bounds="[927,2225][1218,2482]">
+                        <node resource-id="com.kurogame.kjq:id/top_padding" enabled="true" bounds="[981,2225][1164,2252]" />
+                        <node resource-id="com.kurogame.kjq:id/special_publish_image" clickable="true" enabled="true" bounds="[981,2252][1164,2436]" />
+                      </node>
+                      <node clickable="true" enabled="true" bounds="[1218,2225][1440,2482]">
+                        <node resource-id="com.kurogame.kjq:id/top_padding" enabled="true" bounds="[1276,2225][1398,2286]" />
+                        <node resource-id="com.kurogame.kjq:id/image" enabled="true" bounds="[1276,2286][1398,2409]" />
+                        <node text="示例内容" resource-id="com.kurogame.kjq:id/text" enabled="true" bounds="[1302,2409][1372,2459]" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+                <node resource-id="com.kurogame.kjq:id/left" enabled="true" bounds="[0,0][353,2560]">
+                  <node resource-id="com.kurogame.kjq:id/drawer_recycler" enabled="true" bounds="[0,0][353,1962]">
+                    <node clickable="true" enabled="true" bounds="[0,292][353,661]">
+                      <node resource-id="com.kurogame.kjq:id/game_icon_select" enabled="true" bounds="[104,296][250,442]" />
+                      <node resource-id="com.kurogame.kjq:id/game_icon" enabled="true" bounds="[108,300][246,438]" />
+                      <node text="战双帕弥什" resource-id="com.kurogame.kjq:id/name" enabled="true" bounds="[52,469][302,546]" />
+                      <node enabled="true" bounds="[0,546][353,661]" />
+                    </node>
+                    <node clickable="true" enabled="true" bounds="[0,661][353,1030]">
+                      <node resource-id="com.kurogame.kjq:id/game_icon" enabled="true" bounds="[108,669][246,807]" />
+                      <node text="鸣潮" resource-id="com.kurogame.kjq:id/name" enabled="true" bounds="[127,838][227,915]" />
+                      <node enabled="true" bounds="[0,915][353,1030]" />
+                    </node>
+                  </node>
+                  <node resource-id="com.kurogame.kjq:id/item_scan" clickable="true" enabled="true" bounds="[100,1962][253,2116]" />
+                  <node resource-id="com.kurogame.kjq:id/item_setting" clickable="true" enabled="true" bounds="[100,2177][253,2330]" />
+                </node>
+              </node>
+              <node clickable="true" enabled="true" bounds="[0,0][1440,2560]">
+                <node clickable="true" enabled="true" bounds="[0,0][1440,2560]">
+                  <node resource-id="com.kurogame.kjq:id/guild_drawer_recycler" enabled="true" bounds="[23,211][330,987]">
+                    <node clickable="true" enabled="true" bounds="[23,292][330,661]">
+                      <node resource-id="com.kurogame.kjq:id/game_icon_select" enabled="true" bounds="[104,296][250,442]" />
+                      <node resource-id="com.kurogame.kjq:id/game_icon" enabled="true" bounds="[108,300][246,438]" />
+                      <node text="战双帕弥什" resource-id="com.kurogame.kjq:id/name" enabled="true" bounds="[52,469][302,546]" />
+                      <node enabled="true" bounds="[23,546][330,661]" />
+                    </node>
+                    <node clickable="true" enabled="true" bounds="[23,661][330,987]">
+                      <node resource-id="com.kurogame.kjq:id/game_icon" enabled="true" bounds="[108,669][246,807]" />
+                      <node text="鸣潮" resource-id="com.kurogame.kjq:id/name" enabled="true" bounds="[127,838][227,915]" />
+                      <node enabled="true" bounds="[23,915][330,987]" />
+                    </node>
+                  </node>
+                  <node resource-id="com.kurogame.kjq:id/img" enabled="true" bounds="[273,0][1390,865]" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

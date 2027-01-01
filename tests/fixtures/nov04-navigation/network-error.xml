@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node bounds="[0,0][1260,2772]">
+      <node bounds="[0,0][1260,2772]">
+        <node resource-id="com.mihoyo.hyperion:id/action_bar_root" bounds="[0,0][1260,2772]">
+          <node resource-id="android:id/content" bounds="[0,0][1260,2772]">
+            <node resource-id="com.mihoyo.hyperion:id/rootLayout" bounds="[0,0][1260,2772]">
+              <node resource-id="com.mihoyo.hyperion:id/webViewContainer" bounds="[0,0][1260,2709]">
+                <node bounds="[0,0][1260,2709]">
+                  <node bounds="[0,0][1261,2710]">
+                    <node bounds="[28,0][206,94]" />
+                    <node text="网页无法打开" bounds="[28,105][1235,210]" />
+                    <node bounds="[28,273][1235,542]">
+                      <node bounds="[28,273][140,346]" />
+                      <node bounds="[28,339][1261,476]" />
+                      <node bounds="[28,472][647,542]" />
+                    </node>
+                    <node text="示例内容" bounds="[28,595][1235,665]" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,2709][1260,2772]" />
+  </node>
+</hierarchy>

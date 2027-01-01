@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,3067]">
+    <node bounds="[0,0][1440,3067]">
+      <node resource-id="android:id/content" bounds="[0,0][1440,3067]">
+        <node bounds="[0,0][1440,3067]" clickable="true">
+          <node bounds="[0,951][1440,3067]" clickable="true">
+            <node bounds="[0,951][1440,3067]">
+              <node bounds="[0,951][1440,3067]">
+                <node resource-id="com.kurogame.kjq:id/rl_title" bounds="[0,951][1440,1197]">
+                  <node text="选择角色" resource-id="com.kurogame.kjq:id/tv_text" bounds="[588,1028][852,1120]" />
+                  <node resource-id="com.kurogame.kjq:id/btn_close" bounds="[1287,989][1379,1158]" clickable="true" />
+                </node>
+                <node resource-id="com.kurogame.kjq:id/center" bounds="[0,1197][1440,2888]">
+                  <node resource-id="com.kurogame.kjq:id/recycle" bounds="[0,1197][1440,2888]">
+                    <node bounds="[0,1197][1440,1454]" clickable="true">
+                      <node bounds="[61,1245][478,1406]">
+                        <node text="SAMSUNG_TEST" resource-id="com.kurogame.kjq:id/tv_server_name" bounds="[61,1245][351,1329]" />
+                        <node text="鸣潮" resource-id="com.kurogame.kjq:id/desc" bounds="[61,1329][149,1406]" />
+                      </node>
+                      <node resource-id="com.kurogame.kjq:id/check_box" bounds="[1318,1295][1379,1356]" />
+                    </node>
+                  </node>
+                </node>
+                <node resource-id="com.kurogame.kjq:id/divider" bounds="[0,2888][1440,2890]" />
+                <node resource-id="com.kurogame.kjq:id/go_bind" bounds="[0,2890][1440,3067]" clickable="true">
+                  <node bounds="[0,2976][575,2980]" />
+                  <node text="示例内容" bounds="[575,2947][795,3009]" />
+                  <node resource-id="com.kurogame.kjq:id/iv_choose_down" bounds="[810,2951][864,3005]" />
+                  <node bounds="[864,2976][1440,2980]" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

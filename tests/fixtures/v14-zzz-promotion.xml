@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[377,811][1063,1802]">
+    <node bounds="[377,811][1063,1802]">
+      <node bounds="[377,811][1063,1802]">
+        <node resource-id="com.mihoyo.hyperion:id/action_bar_root" bounds="[377,811][1063,1802]">
+          <node resource-id="android:id/content" bounds="[377,811][1063,1802]">
+            <node resource-id="com.mihoyo.hyperion:id/popupLayout" bounds="[377,811][1063,1802]">
+              <node resource-id="com.mihoyo.hyperion:id/popupIvParent" bounds="[377,811][1063,1666]">
+                <node resource-id="com.mihoyo.hyperion:id/popupIv" clickable="true" bounds="[377,811][1063,1666]" />
+              </node>
+              <node resource-id="com.mihoyo.hyperion:id/closeIv" clickable="true" bounds="[686,1734][754,1802]" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

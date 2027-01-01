@@ -1,0 +1,122 @@
+{
+  "runtime": "Microsoft ONNX Runtime Android 1.25.1",
+  "model": "PaddlePaddle official PP-OCRv6 tiny det/rec ONNX",
+  "downloads": [
+    {
+      "file": "det-inference.onnx",
+      "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.onnx",
+      "sha256": "193bab7a04fca699a6c82e6abb5b81bdb28177f0abd4062552b04908dafb19f8",
+      "bytes": 1780590,
+      "upstream_lfs_sha256": "193bab7a04fca699a6c82e6abb5b81bdb28177f0abd4062552b04908dafb19f8"
+    },
+    {
+      "file": "det-inference.yml",
+      "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_det_onnx/resolve/main/inference.yml",
+      "sha256": "3ac018be6f97499a08faa3bbdeb33640968d9307f6736d152902747a9f259593",
+      "bytes": 883,
+      "upstream_lfs_sha256": null
+    },
+    {
+      "file": "rec-inference.onnx",
+      "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_rec_onnx/resolve/main/inference.onnx",
+      "sha256": "9ef676d6ed3c88256a2d92c640c44f25b0c40947e111b14b8be8f594091563e6",
+      "bytes": 4462639,
+      "upstream_lfs_sha256": "9ef676d6ed3c88256a2d92c640c44f25b0c40947e111b14b8be8f594091563e6"
+    },
+    {
+      "file": "rec-inference.yml",
+      "url": "https://huggingface.co/PaddlePaddle/PP-OCRv6_tiny_rec_onnx/resolve/main/inference.yml",
+      "sha256": "66170210bad538e83fff3c4a3867e547d6bf20b50d64b20347c4b913f3034ea1",
+      "bytes": 55571,
+      "upstream_lfs_sha256": null
+    },
+    {
+      "file": "onnxruntime-android-1.25.1.aar",
+      "url": "https://repo.maven.apache.org/maven2/com/microsoft/onnxruntime/onnxruntime-android/1.25.1/onnxruntime-android-1.25.1.aar",
+      "sha256": "08ccb60c93bd027843e8227743ddcb0275a00ee706cb0df4bae91cc1a21a55f5",
+      "bytes": 43116617,
+      "upstream_sha1": "7184c6e7f8b1b07f052b5cfed52a3fa20bf51e2e"
+    },
+    {
+      "file": "onnxruntime-LICENSE",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.23.2/LICENSE",
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+      "bytes": 1073,
+      "upstream_lfs_sha256": null
+    }
+  ],
+  "sha256": {
+    "app/src/main/assets/scene-ocr/characters.json": "fb8ae793546672bc8abd04b11d19e1c381b1ca2be4fe6ef070d7ace97b19ca7d",
+    "app/src/main/assets/scene-ocr/det.onnx": "193bab7a04fca699a6c82e6abb5b81bdb28177f0abd4062552b04908dafb19f8",
+    "app/src/main/assets/scene-ocr/rec.onnx": "9ef676d6ed3c88256a2d92c640c44f25b0c40947e111b14b8be8f594091563e6",
+    "third_party/scene-ocr/onnxruntime-android-1.25.1.aar": "08ccb60c93bd027843e8227743ddcb0275a00ee706cb0df4bae91cc1a21a55f5"
+  },
+  "runtime_download": {
+    "url": "https://repo.maven.apache.org/maven2/com/microsoft/onnxruntime/onnxruntime-android/1.25.1/onnxruntime-android-1.25.1.aar",
+    "bytes": 43116617,
+    "sha256": "08ccb60c93bd027843e8227743ddcb0275a00ee706cb0df4bae91cc1a21a55f5",
+    "upstream_sha1": "7184c6e7f8b1b07f052b5cfed52a3fa20bf51e2e",
+    "libraries": [
+      [
+        "jni/arm64-v8a/libonnxruntime.so",
+        [
+          16384,
+          16384,
+          16384
+        ]
+      ],
+      [
+        "jni/arm64-v8a/libonnxruntime4j_jni.so",
+        [
+          16384,
+          16384
+        ]
+      ],
+      [
+        "jni/armeabi-v7a/libonnxruntime.so",
+        [
+          16384,
+          16384,
+          16384
+        ]
+      ],
+      [
+        "jni/armeabi-v7a/libonnxruntime4j_jni.so",
+        [
+          16384,
+          16384
+        ]
+      ],
+      [
+        "jni/x86/libonnxruntime.so",
+        [
+          16384,
+          16384,
+          16384
+        ]
+      ],
+      [
+        "jni/x86/libonnxruntime4j_jni.so",
+        [
+          16384,
+          16384
+        ]
+      ],
+      [
+        "jni/x86_64/libonnxruntime.so",
+        [
+          16384,
+          16384,
+          16384
+        ]
+      ],
+      [
+        "jni/x86_64/libonnxruntime4j_jni.so",
+        [
+          16384,
+          16384
+        ]
+      ]
+    ]
+  }
+}

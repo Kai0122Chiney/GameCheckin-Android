@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[242,0][1682,3168]">
+    <node bounds="[242,0][1682,3096]">
+      <node bounds="[242,0][1682,3096]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" bounds="[242,0][1682,3096]">
+          <node resource-id="android:id/content" bounds="[242,0][1682,3096]">
+            <node bounds="[242,0][1682,3096]">
+              <node resource-id="com.kurogame.kjq:id/top_frame" bounds="[242,0][1682,3096]" />
+              <node resource-id="com.kurogame.kjq:id/rl_title" bounds="[242,169][1682,338]">
+                <node resource-id="com.kurogame.kjq:id/btn_close" bounds="[303,169][395,338]" clickable="true" />
+                <node resource-id="com.kurogame.kjq:id/btn_close_anyway" bounds="[472,169][564,338]" clickable="true" />
+                <node text="签到奖励" resource-id="com.kurogame.kjq:id/tv_text" bounds="[588,207][1336,299]" />
+              </node>
+              <node resource-id="com.kurogame.kjq:id/progress_bar" bounds="[242,338][1682,346]" />
+              <node bounds="[242,346][1682,3096]">
+                <node resource-id="com.kurogame.kjq:id/webView" bounds="[242,346][1682,3096]" clickable="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[242,3096][1682,3168]" />
+  </node>
+</hierarchy>

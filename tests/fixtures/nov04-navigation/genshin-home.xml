@@ -1,0 +1,670 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node bounds="[0,0][1260,2709]">
+      <node bounds="[0,0][1260,2709]">
+        <node resource-id="com.mihoyo.hyperion:id/action_bar_root" bounds="[0,0][1260,2709]">
+          <node resource-id="android:id/content" bounds="[0,0][1260,2709]">
+            <node resource-id="com.mihoyo.hyperion:id/mHomeAcRoot" bounds="[0,0][1260,2709]">
+              <node resource-id="com.mihoyo.hyperion:id/mHomeAcContent" bounds="[0,0][1260,2520]">
+                <node bounds="[0,0][1260,2520]">
+                  <node resource-id="com.mihoyo.hyperion:id/mHomePageContentLl" bounds="[0,0][1260,2520]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomePageViewPager" bounds="[0,0][1260,2520]">
+                      <node bounds="[0,0][1260,2520]">
+                        <node bounds="[0,0][1260,2520]">
+                          <node bounds="[0,0][1260,2520]">
+                            <node bounds="[0,0][1260,0]" />
+                            <node bounds="[0,0][1260,1050]" />
+                            <node bounds="[0,144][1260,2520]">
+                              <node bounds="[0,144][1260,2520]">
+                                <node resource-id="com.mihoyo.hyperion:id/mAppBar" bounds="[0,144][1260,984]">
+                                  <node resource-id="com.mihoyo.hyperion:id/mFreeAreaPlaceHolder" bounds="[0,144][1260,508]" />
+                                  <node resource-id="com.mihoyo.hyperion:id/mSnapLayout" bounds="[0,508][1260,669]" />
+                                  <node resource-id="com.mihoyo.hyperion:id/mTabLayoutHost" bounds="[0,830][1260,984]">
+                                    <node bounds="[0,837][1260,984]">
+                                      <node resource-id="com.mihoyo.hyperion:id/mTabLayout" bounds="[0,837][1260,984]">
+                                        <node bounds="[0,837][1260,984]">
+                                          <node bounds="[38,837][206,984]" clickable="true">
+                                            <node bounds="[38,837][206,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[38,848][206,973]">
+                                                <node bounds="[38,848][206,973]">
+                                                  <node text="观测枢" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[38,873][206,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[282,837][394,984]" clickable="true">
+                                            <node bounds="[282,837][394,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[282,848][394,973]">
+                                                <node bounds="[282,848][394,973]">
+                                                  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[282,873][394,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[470,837][582,984]" clickable="true">
+                                            <node bounds="[470,837][582,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[470,848][582,973]">
+                                                <node bounds="[470,848][582,973]">
+                                                  <node text="官方" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[470,873][582,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[658,837][770,984]" clickable="true">
+                                            <node bounds="[658,837][770,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[658,848][770,973]">
+                                                <node bounds="[658,848][770,973]">
+                                                  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[658,873][770,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[846,837][958,984]" clickable="true">
+                                            <node bounds="[846,837][958,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[846,848][958,973]">
+                                                <node bounds="[846,848][958,973]">
+                                                  <node text="攻略" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[846,873][958,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[1034,837][1202,984]" clickable="true">
+                                            <node bounds="[1034,837][1202,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[1034,848][1202,973]">
+                                                <node bounds="[1034,848][1202,973]">
+                                                  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[1034,873][1202,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[1278,837][1260,984]" clickable="true">
+                                            <node bounds="[1278,837][1260,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[1278,848][1260,973]">
+                                                <node bounds="[1278,848][1260,973]">
+                                                  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[1278,873][1260,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[1468,837][1260,984]" clickable="true">
+                                            <node bounds="[1468,837][1260,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[1468,848][1260,973]">
+                                                <node bounds="[1468,848][1260,973]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[1468,873][1260,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/mGoldenPart" bounds="[0,358][1260,639]">
+                                  <node bounds="[0,358][1260,639]">
+                                    <node bounds="[0,358][1260,639]">
+                                      <node bounds="[56,358][274,604]" clickable="true">
+                                        <node bounds="[56,358][274,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[88,358][242,512]" />
+                                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[81,547][249,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[274,358][492,604]" clickable="true">
+                                        <node bounds="[274,358][492,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[306,358][460,512]" />
+                                          <node text="签到福利" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[299,547][467,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[492,358][710,604]" clickable="true">
+                                        <node bounds="[492,358][710,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[524,358][678,512]" />
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemRedpoint" bounds="[629,358][657,386]" />
+                                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[517,547][685,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[710,358][928,604]" clickable="true">
+                                        <node bounds="[710,358][928,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[742,358][896,512]" />
+                                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[756,547][882,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[928,358][1146,604]" clickable="true">
+                                        <node bounds="[928,358][1146,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[960,358][1114,512]" />
+                                          <node text="养成计算器" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[932,547][1142,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[1146,358][1260,604]" clickable="true">
+                                        <node bounds="[1146,358][1260,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[1178,358][1260,512]" />
+                                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[1171,547][1260,604]" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/officialLayout" bounds="[56,669][1204,781]">
+                                  <node resource-id="com.mihoyo.hyperion:id/mOfficialMarqueeTv" bounds="[91,697][1049,754]">
+                                    <node bounds="[91,697][1049,754]">
+                                      <node resource-id="com.mihoyo.hyperion:id/viewFlipper" bounds="[91,697][1049,754]">
+                                        <node bounds="[91,697][1049,754]" clickable="true">
+                                          <node resource-id="com.mihoyo.hyperion:id/homeOfficialTv" bounds="[91,700][189,751]" />
+                                          <node resource-id="com.mihoyo.hyperion:id/tvHomeOfficialMarquee" bounds="[210,697][933,754]" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/officialAllTv" bounds="[1049,669][1169,781]" clickable="true" />
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/mSwipeRefresh" bounds="[0,984][1260,2520]">
+                                  <node bounds="[540,984][720,964]">
+                                    <node bounds="[540,984][720,964]" />
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/mDiscussVpScrollHost" bounds="[0,984][1260,2520]">
+                                    <node resource-id="com.mihoyo.hyperion:id/mViewPager" bounds="[0,984][1260,2520]">
+                                      <node bounds="[0,984][0,2520]" />
+                                      <node bounds="[0,984][1260,2520]">
+                                        <node bounds="[0,984][1260,2520]">
+                                          <node resource-id="com.mihoyo.hyperion:id/rootLayout" bounds="[0,984][1260,1152]">
+                                            <node resource-id="com.mihoyo.hyperion:id/loadingView" bounds="[0,984][1260,1152]">
+                                              <node bounds="[473,1040][529,1096]" />
+                                              <node resource-id="com.mihoyo.hyperion:id/loadingTv" bounds="[543,1039][786,1096]" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                      <node bounds="[1260,984][1260,2520]">
+                                        <node bounds="[1260,984][1260,2520]">
+                                          <node resource-id="com.mihoyo.hyperion:id/rootLayout" bounds="[1260,984][1260,984]">
+                                            <node resource-id="com.mihoyo.hyperion:id/spaceView" bounds="[1260,984][1260,984]" />
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node bounds="[1260,0][1260,2520]">
+                          <node bounds="[1260,0][1260,2520]">
+                            <node bounds="[1260,0][1260,0]" />
+                            <node bounds="[1260,0][1260,1050]" />
+                            <node bounds="[1260,144][1260,2520]">
+                              <node bounds="[1260,144][1260,2520]">
+                                <node resource-id="com.mihoyo.hyperion:id/mAppBar" bounds="[1260,144][1260,984]">
+                                  <node resource-id="com.mihoyo.hyperion:id/mFreeAreaPlaceHolder" bounds="[1260,144][1260,508]" />
+                                  <node resource-id="com.mihoyo.hyperion:id/mSnapLayout" bounds="[1260,508][1260,669]" />
+                                  <node resource-id="com.mihoyo.hyperion:id/mTabLayoutHost" bounds="[1260,830][1260,984]">
+                                    <node bounds="[1260,837][1260,984]">
+                                      <node resource-id="com.mihoyo.hyperion:id/mTabLayout" bounds="[1260,837][1260,984]">
+                                        <node bounds="[1260,837][1260,984]">
+                                          <node bounds="[1298,837][1260,984]" clickable="true">
+                                            <node bounds="[1298,837][1260,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[1298,848][1260,973]">
+                                                <node bounds="[1298,848][1260,973]">
+                                                  <node text="攻略" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[1298,873][1260,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[1486,837][1260,984]" clickable="true">
+                                            <node bounds="[1486,837][1260,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[1486,848][1260,973]">
+                                                <node bounds="[1486,848][1260,973]">
+                                                  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[1486,873][1260,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[1674,837][1260,984]" clickable="true">
+                                            <node bounds="[1674,837][1260,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[1674,848][1260,973]">
+                                                <node bounds="[1674,848][1260,973]">
+                                                  <node text="官方" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[1674,873][1260,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[1862,837][1260,984]" clickable="true">
+                                            <node bounds="[1862,837][1260,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[1862,848][1260,973]">
+                                                <node bounds="[1862,848][1260,973]">
+                                                  <node text="咖啡馆" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[1862,873][1260,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[2106,837][1260,984]" clickable="true">
+                                            <node bounds="[2106,837][1260,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[2106,848][1260,973]">
+                                                <node bounds="[2106,848][1260,973]">
+                                                  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[2106,873][1260,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[2350,837][1260,984]" clickable="true">
+                                            <node bounds="[2350,837][1260,984]">
+                                              <node resource-id="com.mihoyo.hyperion:id/indicatorRootLl" bounds="[2350,848][1260,973]">
+                                                <node bounds="[2350,848][1260,973]">
+                                                  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[2350,873][1260,948]" />
+                                                </node>
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/mGoldenPart" bounds="[1260,358][1260,639]">
+                                  <node bounds="[1260,358][1260,639]">
+                                    <node bounds="[1260,358][1260,639]">
+                                      <node bounds="[1316,358][1260,604]" clickable="true">
+                                        <node bounds="[1316,358][1260,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[1348,358][1260,512]" />
+                                          <node text="签到福利" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[1341,547][1260,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[1534,358][1260,604]" clickable="true">
+                                        <node bounds="[1534,358][1260,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[1566,358][1260,512]" />
+                                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[1559,547][1260,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[1752,358][1260,604]" clickable="true">
+                                        <node bounds="[1752,358][1260,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[1784,358][1260,512]" />
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemRedpoint" bounds="[1889,358][1260,386]" />
+                                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[1777,547][1260,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[1970,358][1260,604]" clickable="true">
+                                        <node bounds="[1970,358][1260,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[2002,358][1260,512]" />
+                                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[1995,547][1260,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[2188,358][1260,604]" clickable="true">
+                                        <node bounds="[2188,358][1260,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[2220,358][1260,512]" />
+                                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[2255,547][1260,604]" />
+                                        </node>
+                                      </node>
+                                      <node bounds="[2406,358][1260,604]" clickable="true">
+                                        <node bounds="[2406,358][1260,604]">
+                                          <node resource-id="com.mihoyo.hyperion:id/navigatorItemIv" bounds="[2438,358][1260,512]" />
+                                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[2452,547][1260,604]" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/officialLayout" bounds="[1316,669][1260,781]">
+                                  <node resource-id="com.mihoyo.hyperion:id/mOfficialMarqueeTv" bounds="[1351,697][1260,754]">
+                                    <node bounds="[1351,697][1260,754]">
+                                      <node resource-id="com.mihoyo.hyperion:id/viewFlipper" bounds="[1351,697][1260,754]">
+                                        <node bounds="[1351,697][1260,754]" clickable="true">
+                                          <node resource-id="com.mihoyo.hyperion:id/homeOfficialTv" bounds="[1351,700][1260,751]" />
+                                          <node resource-id="com.mihoyo.hyperion:id/tvHomeOfficialMarquee" bounds="[1470,697][1260,754]" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/officialAllTv" bounds="[2309,669][1260,781]" clickable="true" />
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/mSwipeRefresh" bounds="[1260,984][1260,2520]">
+                                  <node bounds="[1800,984][1260,964]">
+                                    <node bounds="[1800,984][1260,964]" />
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/mDiscussVpScrollHost" bounds="[1260,984][1260,2520]">
+                                    <node resource-id="com.mihoyo.hyperion:id/mViewPager" bounds="[1260,984][1260,2520]">
+                                      <node bounds="[1260,984][1260,2520]">
+                                        <node bounds="[1260,984][1260,2520]" />
+                                      </node>
+                                      <node bounds="[1260,984][1260,2520]">
+                                        <node bounds="[1260,984][1260,2520]">
+                                          <node bounds="[1260,984][1260,2191]" clickable="true">
+                                            <node bounds="[1260,984][1260,2191]">
+                                              <node resource-id="com.mihoyo.hyperion:id/mVideoPostCardHeader" bounds="[1260,984][1260,1124]">
+                                                <node bounds="[1260,984][1260,1124]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/mPostCard1TvAvatar" bounds="[1316,1012][1260,1110]" clickable="true">
+                                                    <node bounds="[1327,1023][1260,1099]">
+                                                      <node bounds="[1327,1023][1260,1099]" />
+                                                    </node>
+                                                    <node bounds="[1316,1012][1260,1110]" />
+                                                    <node bounds="[1372,1068][1260,1099]" />
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/nameLayout" bounds="[1428,1033][1260,1090]">
+                                                    <node text="绝区零" resource-id="com.mihoyo.hyperion:id/mPostCard1TvName" bounds="[1428,1033][1260,1090]" clickable="true" />
+                                                    <node resource-id="com.mihoyo.hyperion:id/mPostCard1TvLevel" bounds="[1568,1040][1260,1082]" clickable="true" />
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/mIvOptions" bounds="[2359,1012][1260,1110]" clickable="true" />
+                                                </node>
+                                              </node>
+                                              <node resource-id="com.mihoyo.hyperion:id/mVideoPostCardIvContent" bounds="[1260,1124][1260,2052]">
+                                                <node bounds="[1260,1124][1260,2052]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/mPostCardTvTitle" bounds="[1316,1124][1260,1195]" />
+                                                  <node resource-id="com.mihoyo.hyperion:id/mPostCardTvContent" bounds="[1316,1202][1260,1268]" />
+                                                  <node resource-id="com.mihoyo.hyperion:id/contentLayout" bounds="[1316,1296][1260,2052]">
+                                                    <node resource-id="com.mihoyo.hyperion:id/postCardVideoView" bounds="[1316,1296][1260,2052]">
+                                                      <node bounds="[1316,1296][1260,2052]" />
+                                                      <node resource-id="com.mihoyo.hyperion:id/listVideoLayout" bounds="[1316,1296][1260,2052]" clickable="true">
+                                                        <node bounds="[1316,1296][1260,2052]" />
+                                                        <node bounds="[1316,1296][1260,2052]">
+                                                          <node bounds="[1316,1296][1260,2052]">
+                                                            <node resource-id="com.mihoyo.hyperion:id/coverPlayerWidget" bounds="[1316,1296][1260,2052]" />
+                                                            <node resource-id="com.mihoyo.hyperion:id/playStateUiWidget" bounds="[1316,1296][1260,2052]">
+                                                              <node resource-id="com.mihoyo.hyperion:id/playIvV3" bounds="[1813,1310][1260,1366]" />
+                                                              <node resource-id="com.mihoyo.hyperion:id/playTv" bounds="[1565,1642][1260,1706]" clickable="true" />
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                              </node>
+                                              <node resource-id="com.mihoyo.hyperion:id/mVideoPostCardBottomView" bounds="[1260,2052][1260,2191]">
+                                                <node resource-id="com.mihoyo.hyperion:id/commentCountTv" bounds="[2054,2087][1260,2144]" clickable="true" />
+                                                <node resource-id="com.mihoyo.hyperion:id/likeBtn" bounds="[2267,2052][1260,2178]" clickable="true">
+                                                  <node bounds="[2281,2073][1260,2157]">
+                                                    <node resource-id="com.mihoyo.hyperion:id/iconGroup" bounds="[2281,2073][1260,2157]">
+                                                      <node resource-id="com.mihoyo.hyperion:id/iconView" bounds="[2295,2087][1260,2143]" />
+                                                    </node>
+                                                    <node resource-id="com.mihoyo.hyperion:id/numView" bounds="[2365,2086][1260,2143]" />
+                                                  </node>
+                                                </node>
+                                                <node resource-id="com.mihoyo.hyperion:id/dividerView" bounds="[1260,2189][1260,2191]" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[1260,2191][1260,2520]" clickable="true">
+                                            <node bounds="[1260,2191][1260,2520]">
+                                              <node resource-id="com.mihoyo.hyperion:id/mMixPostCardHeader" bounds="[1260,2191][1260,2331]">
+                                                <node bounds="[1260,2191][1260,2331]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/mPostCard1TvAvatar" bounds="[1316,2219][1260,2317]" clickable="true">
+                                                    <node bounds="[1327,2230][1260,2306]">
+                                                      <node bounds="[1327,2230][1260,2306]" />
+                                                    </node>
+                                                    <node bounds="[1316,2219][1260,2317]" />
+                                                    <node bounds="[1372,2275][1260,2306]" />
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/nameLayout" bounds="[1428,2240][1260,2297]">
+                                                    <node resource-id="com.mihoyo.hyperion:id/mPostCard1TvName" bounds="[1428,2240][1260,2297]" clickable="true" />
+                                                    <node resource-id="com.mihoyo.hyperion:id/mPostCard1TvLevel" bounds="[1526,2247][1260,2289]" clickable="true" />
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/mIvOptions" bounds="[2359,2219][1260,2317]" clickable="true" />
+                                                </node>
+                                              </node>
+                                              <node resource-id="com.mihoyo.hyperion:id/mMixPostCardIvContent" bounds="[1260,2331][1260,2520]">
+                                                <node bounds="[1260,2331][1260,2520]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/mPostCardTvTitle" bounds="[1316,2331][1260,2397]" />
+                                                  <node resource-id="com.mihoyo.hyperion:id/contentLayout" bounds="[1316,2425][1260,2520]">
+                                                    <node bounds="[1316,2425][1260,2520]">
+                                                      <node bounds="[1316,2425][1260,2425]" />
+                                                      <node bounds="[1316,2425][1260,2520]">
+                                                        <node resource-id="com.mihoyo.hyperion:id/cardImageIv1" bounds="[1316,2425][1260,2520]" clickable="true">
+                                                          <node bounds="[1316,2425][1260,2520]" />
+                                                          <node bounds="[1316,2784][1260,2520]">
+                                                            <node bounds="[1675,2784][1260,2520]" />
+                                                          </node>
+                                                        </node>
+                                                        <node resource-id="com.mihoyo.hyperion:id/cardImageIv2" bounds="[1703,2425][1260,2520]" clickable="true">
+                                                          <node bounds="[1703,2425][1260,2520]" />
+                                                          <node bounds="[1703,2784][1260,2520]">
+                                                            <node bounds="[2062,2784][1260,2520]" />
+                                                          </node>
+                                                        </node>
+                                                        <node resource-id="com.mihoyo.hyperion:id/cardImageIv3" bounds="[2090,2425][1260,2520]" clickable="true">
+                                                          <node bounds="[2090,2425][1260,2520]" />
+                                                          <node bounds="[2090,2731][1260,2520]">
+                                                            <node bounds="[2334,2731][1260,2520]">
+                                                              <node bounds="[2344,2731][1260,2520]">
+                                                                <node bounds="[2358,2736][1260,2520]" />
+                                                                <node bounds="[2407,2734][1260,2520]" />
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                      <node bounds="[1316,2728][1260,2520]">
+                                                        <node bounds="[2274,2731][1260,2520]">
+                                                          <node bounds="[2274,2731][1260,2520]" />
+                                                          <node bounds="[2366,2731][1260,2520]">
+                                                            <node bounds="[2380,2736][1260,2520]" />
+                                                            <node bounds="[2429,2734][1260,2520]" />
+                                                          </node>
+                                                        </node>
+                                                        <node bounds="[2345,2728][1260,2520]" />
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                              </node>
+                                              <node resource-id="com.mihoyo.hyperion:id/mMixPostCardBottomView" bounds="[1260,2798][1260,2520]">
+                                                <node resource-id="com.mihoyo.hyperion:id/commentCountTv" bounds="[2060,2833][1260,2520]" clickable="true" />
+                                                <node resource-id="com.mihoyo.hyperion:id/likeBtn" bounds="[2275,2798][1260,2520]" clickable="true">
+                                                  <node bounds="[2289,2819][1260,2520]">
+                                                    <node resource-id="com.mihoyo.hyperion:id/iconGroup" bounds="[2289,2819][1260,2520]">
+                                                      <node resource-id="com.mihoyo.hyperion:id/iconView" bounds="[2303,2833][1260,2520]" />
+                                                    </node>
+                                                    <node resource-id="com.mihoyo.hyperion:id/numView" bounds="[2373,2832][1260,2520]" />
+                                                  </node>
+                                                </node>
+                                                <node resource-id="com.mihoyo.hyperion:id/dividerView" bounds="[1260,2935][1260,2520]" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                          <node bounds="[1260,2937][1260,2520]" clickable="true">
+                                            <node bounds="[1260,2937][1260,2520]">
+                                              <node resource-id="com.mihoyo.hyperion:id/mMixPostCardHeader" bounds="[1260,2937][1260,2520]">
+                                                <node bounds="[1260,2937][1260,2520]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/mPostCard1TvAvatar" bounds="[1316,2965][1260,2520]" clickable="true">
+                                                    <node bounds="[1327,2976][1260,2520]">
+                                                      <node bounds="[1327,2976][1260,2520]" />
+                                                    </node>
+                                                    <node bounds="[1316,2965][1260,2520]" />
+                                                    <node bounds="[1372,3021][1260,2520]" />
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/nameLayout" bounds="[1428,2986][1260,2520]">
+                                                    <node text="绝区零" resource-id="com.mihoyo.hyperion:id/mPostCard1TvName" bounds="[1428,2986][1260,2520]" clickable="true" />
+                                                    <node resource-id="com.mihoyo.hyperion:id/mPostCard1TvLevel" bounds="[1568,2993][1260,2520]" clickable="true" />
+                                                  </node>
+                                                  <node resource-id="com.mihoyo.hyperion:id/mIvOptions" bounds="[2359,2965][1260,2520]" clickable="true" />
+                                                </node>
+                                              </node>
+                                              <node resource-id="com.mihoyo.hyperion:id/mMixPostCardIvContent" bounds="[1260,3077][1260,2520]">
+                                                <node bounds="[1260,3077][1260,2520]">
+                                                  <node resource-id="com.mihoyo.hyperion:id/mPostCardTvTitle" bounds="[1316,3077][1260,2520]" />
+                                                  <node resource-id="com.mihoyo.hyperion:id/mPostCardTvContent" bounds="[1316,3155][1260,2520]" />
+                                                  <node resource-id="com.mihoyo.hyperion:id/contentLayout" bounds="[1316,3249][1260,2520]">
+                                                    <node bounds="[1316,3249][1260,2520]">
+                                                      <node bounds="[1316,3249][1260,2520]" />
+                                                      <node bounds="[1316,3249][1260,2520]">
+                                                        <node resource-id="com.mihoyo.hyperion:id/cardImageIv1" bounds="[1316,3249][1260,2520]" clickable="true">
+                                                          <node bounds="[1316,3249][1260,2520]" />
+                                                          <node bounds="[1316,3608][1260,2520]">
+                                                            <node bounds="[1675,3608][1260,2520]" />
+                                                          </node>
+                                                        </node>
+                                                        <node resource-id="com.mihoyo.hyperion:id/cardImageIv2" bounds="[1703,3249][1260,2520]" clickable="true">
+                                                          <node bounds="[1703,3249][1260,2520]" />
+                                                          <node bounds="[1703,3608][1260,2520]">
+                                                            <node bounds="[2062,3608][1260,2520]" />
+                                                          </node>
+                                                        </node>
+                                                        <node resource-id="com.mihoyo.hyperion:id/cardImageIv3" bounds="[2090,3249][1260,2520]" clickable="true">
+                                                          <node bounds="[2090,3249][1260,2520]" />
+                                                          <node bounds="[2090,3555][1260,2520]">
+                                                            <node bounds="[2334,3555][1260,2520]">
+                                                              <node bounds="[2344,3555][1260,2520]">
+                                                                <node bounds="[2358,3560][1260,2520]" />
+                                                                <node bounds="[2407,3558][1260,2520]" />
+                                                              </node>
+                                                            </node>
+                                                          </node>
+                                                        </node>
+                                                      </node>
+                                                      <node bounds="[1316,3552][1260,2520]">
+                                                        <node bounds="[2274,3555][1260,2520]">
+                                                          <node bounds="[2274,3555][1260,2520]" />
+                                                          <node bounds="[2366,3555][1260,2520]">
+                                                            <node bounds="[2380,3560][1260,2520]" />
+                                                            <node bounds="[2429,3558][1260,2520]" />
+                                                          </node>
+                                                        </node>
+                                                        <node bounds="[2345,3552][1260,2520]" />
+                                                      </node>
+                                                    </node>
+                                                  </node>
+                                                </node>
+                                              </node>
+                                              <node resource-id="com.mihoyo.hyperion:id/mMixPostCardBottomView" bounds="[1260,3622][1260,2520]">
+                                                <node resource-id="com.mihoyo.hyperion:id/commentCountTv" bounds="[2068,3657][1260,2520]" clickable="true" />
+                                                <node resource-id="com.mihoyo.hyperion:id/likeBtn" bounds="[2282,3622][1260,2520]" clickable="true">
+                                                  <node bounds="[2296,3643][1260,2520]">
+                                                    <node resource-id="com.mihoyo.hyperion:id/iconGroup" bounds="[2296,3643][1260,2520]">
+                                                      <node resource-id="com.mihoyo.hyperion:id/iconView" bounds="[2310,3657][1260,2520]" />
+                                                    </node>
+                                                    <node resource-id="com.mihoyo.hyperion:id/numView" bounds="[2380,3656][1260,2520]" />
+                                                  </node>
+                                                </node>
+                                                <node resource-id="com.mihoyo.hyperion:id/dividerView" bounds="[1260,3759][1260,2520]" />
+                                              </node>
+                                            </node>
+                                          </node>
+                                        </node>
+                                      </node>
+                                      <node bounds="[2520,984][1260,2520]">
+                                        <node bounds="[2520,984][1260,2520]">
+                                          <node resource-id="com.mihoyo.hyperion:id/rootLayout" bounds="[2520,984][1260,984]">
+                                            <node resource-id="com.mihoyo.hyperion:id/spaceView" bounds="[2520,984][1260,984]" />
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node bounds="[2520,0][1260,2520]">
+                          <node bounds="[2520,0][1260,2520]">
+                            <node bounds="[2520,0][1260,0]" />
+                            <node bounds="[2520,0][1260,1050]" />
+                            <node bounds="[2520,0][1260,497]" />
+                            <node bounds="[2520,144][1260,2520]">
+                              <node bounds="[2520,144][1260,2520]">
+                                <node resource-id="com.mihoyo.hyperion:id/mAppBar" bounds="[2520,144][1260,960]">
+                                  <node resource-id="com.mihoyo.hyperion:id/mFreeAreaPlaceHolder" bounds="[2520,144][1260,484]" />
+                                  <node resource-id="com.mihoyo.hyperion:id/mSnapLayout" bounds="[2520,484][1260,645]" />
+                                  <node resource-id="com.mihoyo.hyperion:id/mTabLayoutHost" bounds="[2520,806][1260,960]">
+                                    <node bounds="[2520,813][1260,960]">
+                                      <node resource-id="com.mihoyo.hyperion:id/mTabLayout" bounds="[2520,813][1260,960]">
+                                        <node bounds="[2520,813][1260,960]" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/mGoldenPart" bounds="[2520,491][1260,736]" />
+                                <node resource-id="com.mihoyo.hyperion:id/officialLayout" bounds="[2576,697][1260,809]">
+                                  <node resource-id="com.mihoyo.hyperion:id/mOfficialMarqueeTv" bounds="[2611,753][1260,753]">
+                                    <node bounds="[2611,753][1260,753]">
+                                      <node resource-id="com.mihoyo.hyperion:id/viewFlipper" bounds="[2611,753][1260,753]" />
+                                    </node>
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/officialAllTv" bounds="[3569,697][1260,809]" />
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/mSwipeRefresh" bounds="[2520,960][1260,2520]">
+                                  <node bounds="[3060,960][1260,940]">
+                                    <node bounds="[3060,960][1260,940]" />
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/mDiscussVpScrollHost" bounds="[2520,960][1260,2520]">
+                                    <node resource-id="com.mihoyo.hyperion:id/mViewPager" bounds="[2520,960][1260,2520]" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node resource-id="com.mihoyo.hyperion:id/mHomePageHeaderLl" bounds="[0,144][1260,333]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomePageTagLayout" bounds="[0,144][980,333]">
+                      <node bounds="[35,144][980,333]">
+                        <node bounds="[35,144][290,333]" clickable="true">
+                          <node text="原神" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[75,144][227,333]" />
+                        </node>
+                        <node bounds="[267,144][562,333]" clickable="true">
+                          <node text="绝区零" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[320,144][509,333]" />
+                        </node>
+                        <node bounds="[562,144][857,333]" clickable="true">
+                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[615,144][804,333]" />
+                        </node>
+                      </node>
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/homeHeaderShadow" bounds="[969,155][983,322]" />
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeChannelSettingLayout" bounds="[983,144][1134,333]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeChannelSetting" bounds="[983,172][1134,305]" clickable="true" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeSearchIv" bounds="[1134,175][1260,301]" clickable="true" />
+                  </node>
+                </node>
+              </node>
+              <node resource-id="com.mihoyo.hyperion:id/ll_bottom_button" bounds="[0,2478][1260,2709]">
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageRbHome" bounds="[0,2478][262,2667]" clickable="true">
+                  <node bounds="[26,2478][236,2667]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeTabIconSlot" bounds="[82,2499][180,2597]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnIv" bounds="[82,2499][180,2597]" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mSmallDotContainer" bounds="[166,2485][215,2534]" />
+                    <node text="首页" resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnTvName" bounds="[96,2608][166,2649]" />
+                  </node>
+                </node>
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageRbDynamic" bounds="[262,2478][524,2667]" clickable="true">
+                  <node bounds="[288,2478][498,2667]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeTabIconSlot" bounds="[344,2499][442,2597]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnIv" bounds="[344,2499][442,2597]" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mSmallDotContainer" bounds="[428,2485][477,2534]">
+                      <node resource-id="com.mihoyo.hyperion:id/mSmallDot" bounds="[442,2499][463,2520]" />
+                    </node>
+                    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnTvName" bounds="[358,2608][428,2649]" />
+                  </node>
+                </node>
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageIvPost" bounds="[559,2502][699,2642]" clickable="true" />
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageRbMessage" bounds="[734,2478][996,2667]" clickable="true">
+                  <node bounds="[760,2478][970,2667]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeTabIconSlot" bounds="[816,2499][914,2597]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnIv" bounds="[816,2499][914,2597]" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mSmallDotContainer" bounds="[900,2485][949,2534]" />
+                    <node resource-id="com.mihoyo.hyperion:id/mTextDot" bounds="[914,2492][970,2548]" />
+                    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnTvName" bounds="[830,2608][900,2649]" />
+                  </node>
+                </node>
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageRbMe" bounds="[996,2478][1258,2667]" clickable="true">
+                  <node bounds="[1022,2478][1232,2667]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeTabIconSlot" bounds="[1078,2499][1176,2597]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnIv" bounds="[1078,2499][1176,2597]" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mSmallDotContainer" bounds="[1162,2485][1211,2534]" />
+                    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnTvName" bounds="[1092,2608][1162,2649]" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node resource-id="com.mihoyo.hyperion:id/statusbarutil_translucent_view" bounds="[0,0][1260,144]" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,2709][1260,2772]" />
+  </node>
+</hierarchy>

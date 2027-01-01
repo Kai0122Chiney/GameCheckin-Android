@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node text="签到福利" bounds="[111,388][207,424]" />
+  <node text="更新福利" bounds="[392,388][488,424]" />
+  <node text="活动战绩" bounds="[673,388][769,424]" />
+  <node text="卫戍战绩" bounds="[954,388][1050,424]" />
+  <node text="卫戍攻略" bounds="[1235,388][1331,424]" />
+  <node text="版区" bounds="[232,82][312,131]" />
+</hierarchy>

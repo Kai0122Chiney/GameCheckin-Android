@@ -1,0 +1,7 @@
+* -text
+*.png binary
+*.jpg binary
+*.jar binary
+tests/fixtures/** linguist-generated
+app/src/main/assets/licenses/** linguist-vendored
+app/src/main/assets/scene-ocr/characters.json linguist-generated

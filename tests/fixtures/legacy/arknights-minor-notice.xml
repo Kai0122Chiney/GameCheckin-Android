@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node enabled="true" bounds="[0,0][1440,2560]">
+    <node enabled="true" bounds="[0,0][1440,2560]">
+      <node resource-id="android:id/content" enabled="true" bounds="[0,0][1440,2560]">
+        <node enabled="true" bounds="[0,0][1440,2560]">
+          <node enabled="true" bounds="[0,0][1440,2560]">
+            <node enabled="true" bounds="[0,0][1440,2560]" />
+            <node enabled="true" bounds="[0,1729][1440,2560]">
+              <node enabled="true" bounds="[18,1729][1422,1992]" />
+              <node enabled="true" bounds="[63,1992][1377,2105]">
+                <node text="未成年人模式" enabled="true" bounds="[600,2019][840,2078]" />
+              </node>
+              <node enabled="true" bounds="[18,2096][1422,2204]">
+                <node text="为呵护未成年人健康成长，森空岛推出未成年人模式。未成年人模式将优化未成年人使用环境，请监护人主动选择，设置监护密码后指导使用。" enabled="true" bounds="[63,2105][1377,2195]" />
+              </node>
+              <node clickable="true" enabled="true" bounds="[18,2216][1422,2324]">
+                <node text="开启未成年人模式" enabled="true" bounds="[588,2249][820,2290]" />
+              </node>
+              <node enabled="true" bounds="[63,2335][1377,2452]">
+                <node clickable="true" enabled="true" bounds="[326,2335][1114,2452]">
+                  <node text="我知道了" enabled="true" bounds="[648,2367][792,2421]" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

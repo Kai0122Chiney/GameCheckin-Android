@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node text="米游社原神每日签到" bounds="[417,294][869,371]" />
+    <node bounds="[132,440][533,520]">
+      <node text="GS_TEST60级天空岛" bounds="[132,440][462,520]" />
+      <node bounds="[477,453][533,507]" />
+    </node>
+    <node text="10月已累计签到" bounds="[154,847][514,908]" />
+    <node text="6" bounds="[495,760][545,830]" />
+  </node>
+</hierarchy>

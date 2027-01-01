@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,3168]">
+    <node bounds="[0,0][1440,3096]">
+      <node bounds="[0,0][1440,3096]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" bounds="[0,0][1440,3096]">
+          <node resource-id="android:id/content" bounds="[0,0][1440,3096]">
+            <node bounds="[0,0][1440,3096]">
+              <node resource-id="com.kurogame.kjq:id/top_frame" bounds="[0,0][1440,3096]" />
+              <node resource-id="com.kurogame.kjq:id/rl_title" bounds="[0,169][1440,338]">
+                <node resource-id="com.kurogame.kjq:id/btn_close" bounds="[61,169][153,338]" clickable="true" />
+                <node resource-id="com.kurogame.kjq:id/btn_close_anyway" bounds="[230,169][322,338]" clickable="true" />
+                <node text="签到奖励" resource-id="com.kurogame.kjq:id/tv_text" bounds="[346,207][1094,299]" />
+                <node resource-id="com.kurogame.kjq:id/iv_more" bounds="[1287,169][1379,338]" clickable="true" />
+              </node>
+              <node bounds="[0,338][1440,3096]">
+                <node bounds="[0,338][1440,3096]">
+                  <node bounds="[0,338][1440,3096]">
+                    <node bounds="[32,338][232,442]" />
+                    <node text="网页无法打开" bounds="[32,462][1408,574]" />
+                    <node bounds="[32,650][1408,882]">
+                      <node bounds="[32,650][180,730]" />
+                      <node bounds="[32,650][1440,882]" />
+                      <node bounds="[608,802][1332,882]" />
+                    </node>
+                    <node text="net::ERR_ADDRESS_UNREACHABLE" bounds="[32,942][1408,1018]" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,3096][1440,3168]" />
+  </node>
+</hierarchy>

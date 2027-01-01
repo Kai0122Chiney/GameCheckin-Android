@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,2560]">
+    <node bounds="[0,0][1440,2560]">
+      <node bounds="[0,0][1440,2560]">
+        <node resource-id="com.hypergryph.skland:id/action_bar_root" bounds="[0,0][1440,2560]">
+          <node resource-id="android:id/content" bounds="[0,0][1440,2560]">
+            <node bounds="[0,0][1440,2560]">
+              <node bounds="[0,0][1440,2560]">
+                <node bounds="[0,0][1440,2560]">
+                  <node bounds="[0,376][1440,2184]" />
+                  <node bounds="[450,2164][990,2398]" />
+                  <node bounds="[585,2432][855,2540]" />
+                </node>
+                <node bounds="[0,0][1440,2560]" />
+                <node bounds="[1274,115][1404,223]" clickable="true">
+                  <node text="跳过 5" bounds="[1301,149][1377,189]" />
+                </node>
+                <node bounds="[434,1886][1006,2138]" clickable="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

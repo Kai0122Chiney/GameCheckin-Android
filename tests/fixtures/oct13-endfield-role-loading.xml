@@ -1,0 +1,321 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,2560]">
+    <node bounds="[0,0][1440,2560]">
+      <node bounds="[0,0][1440,2560]">
+        <node resource-id="com.hypergryph.skland:id/action_bar_root" bounds="[0,0][1440,2560]">
+          <node resource-id="android:id/content" bounds="[0,0][1440,2560]">
+            <node resource-id="com.hypergryph.skland:id/nav_host_fragment" bounds="[0,0][1440,2560]">
+              <node resource-id="com.hypergryph.skland:id/nav_host_fragment" bounds="[0,0][1440,2560]">
+                <node resource-id="com.hypergryph.skland:id/rootFl" bounds="[0,0][1440,2560]">
+                  <node bounds="[0,0][1440,2560]">
+                    <node bounds="[0,0][1440,2560]">
+                      <node bounds="[0,0][1440,2560]">
+                        <node resource-id="com.hypergryph.skland:id/webViewContainer" bounds="[0,0][1440,2560]">
+                          <node bounds="[0,0][1440,2560]">
+                            <node bounds="[0,0][1440,2560]">
+                              <node text="《明日方舟：终末地》每日签到工具" bounds="[0,0][1440,2562]">
+                                <node bounds="[0,0][1440,2562]">
+                                  <node resource-id="before" bounds="[0,0][1440,0]" />
+                                  <node resource-id="root" clickable="true" bounds="[0,0][1440,2562]">
+                                    <node bounds="[0,0][1440,2562]">
+                                      <node bounds="[0,0][1440,2562]" />
+                                      <node bounds="[0,0][1440,2562]" />
+                                      <node bounds="[0,0][1440,2502]">
+                                        <node bounds="[0,0][1440,218]">
+                                          <node bounds="[0,92][141,177]">
+                                            <node clickable="true" bounds="[58,92][141,177]" />
+                                          </node>
+                                          <node bounds="[0,94][1440,175]">
+                                            <node bounds="[164,94][1275,175]">
+                                              <node text="《明日方舟：终末地》每日签到工具" bounds="[245,99][1194,171]" />
+                                            </node>
+                                          </node>
+                                          <node bounds="[1298,92][1440,177]">
+                                            <node clickable="true" bounds="[1298,92][1381,177]" />
+                                          </node>
+                                        </node>
+                                        <node bounds="[0,0][1440,2502]">
+                                          <node bounds="[0,0][1440,2502]" />
+                                          <node bounds="[0,0][1440,2562]">
+                                            <node bounds="[58,1482][297,1557]" />
+                                            <node clickable="true" bounds="[308,1489][371,1550]" />
+                                            <node bounds="[396,1485][488,1552]" />
+                                            <node clickable="true" bounds="[1077,1491][1381,1548]">
+                                              <node bounds="[1077,1491][1257,1548]" />
+                                              <node bounds="[1269,1496][1381,1543]">
+                                                <node bounds="[1323,1500][1379,1539]" />
+                                              </node>
+                                            </node>
+                                            <node bounds="[58,1597][1381,1734]">
+                                              <node bounds="[101,1626][1102,1705]">
+                                                <node bounds="[101,1626][1102,1705]">
+                                                  <node bounds="[101,1626][549,1705]" />
+                                                </node>
+                                              </node>
+                                              <node clickable="true" bounds="[1143,1624][1226,1707]" />
+                                              <node clickable="true" bounds="[1253,1624][1338,1707]" />
+                                            </node>
+                                            <node resource-id="background-container" bounds="[58,1730][1381,2562]">
+                                              <node bounds="[58,1730][1381,2562]" />
+                                              <node clickable="true" bounds="[101,1775][384,2133]">
+                                                <node bounds="[101,1775][384,2058]">
+                                                  <node bounds="[101,1775][384,2058]" />
+                                                  <node resource-id="completed-overlay" bounds="[101,1775][384,2058]">
+                                                    <node bounds="[101,1775][384,2058]" />
+                                                  </node>
+                                                  <node bounds="[101,1984][384,2058]" />
+                                                </node>
+                                                <node bounds="[101,2056][384,2133]" />
+                                              </node>
+                                              <node clickable="true" bounds="[418,1775][702,2133]">
+                                                <node bounds="[418,1775][702,2058]">
+                                                  <node bounds="[418,1775][702,2058]" />
+                                                  <node resource-id="completed-overlay" bounds="[418,1775][702,2058]">
+                                                    <node bounds="[418,1775][702,2058]" />
+                                                  </node>
+                                                  <node bounds="[418,1984][702,2058]" />
+                                                </node>
+                                                <node bounds="[418,2056][702,2133]" />
+                                              </node>
+                                              <node clickable="true" bounds="[738,1775][1021,2133]">
+                                                <node bounds="[738,1775][1021,2058]">
+                                                  <node bounds="[738,1775][1021,2058]" />
+                                                  <node resource-id="completed-overlay" bounds="[738,1775][1021,2058]">
+                                                    <node bounds="[738,1775][1021,2058]" />
+                                                  </node>
+                                                  <node bounds="[738,1984][1021,2058]" />
+                                                </node>
+                                                <node bounds="[738,2056][1021,2133]" />
+                                              </node>
+                                              <node clickable="true" bounds="[1055,1775][1338,2133]">
+                                                <node bounds="[1055,1775][1338,2058]">
+                                                  <node bounds="[1055,1775][1338,2058]" />
+                                                  <node resource-id="completed-overlay" bounds="[1055,1775][1338,2058]">
+                                                    <node bounds="[1055,1775][1338,2058]" />
+                                                  </node>
+                                                  <node bounds="[1055,1984][1338,2058]" />
+                                                </node>
+                                                <node bounds="[1055,2056][1338,2133]" />
+                                              </node>
+                                              <node clickable="true" bounds="[101,2166][384,2524]">
+                                                <node bounds="[101,2166][384,2450]">
+                                                  <node bounds="[101,2166][384,2450]" />
+                                                  <node resource-id="completed-overlay" bounds="[101,2166][384,2450]">
+                                                    <node bounds="[101,2166][384,2450]" />
+                                                  </node>
+                                                  <node resource-id="lottie-container" bounds="[101,2166][384,2450]">
+                                                    <node bounds="[101,2166][384,2450]" />
+                                                  </node>
+                                                  <node bounds="[101,2376][384,2450]" />
+                                                </node>
+                                                <node bounds="[101,2448][384,2524]" />
+                                              </node>
+                                              <node clickable="true" bounds="[418,2166][702,2524]">
+                                                <node bounds="[418,2166][702,2450]">
+                                                  <node bounds="[418,2166][702,2450]" />
+                                                  <node bounds="[418,2376][702,2450]" />
+                                                </node>
+                                                <node bounds="[418,2448][702,2524]" />
+                                              </node>
+                                              <node clickable="true" bounds="[738,2166][1021,2524]">
+                                                <node bounds="[738,2166][1021,2450]">
+                                                  <node bounds="[738,2166][1021,2450]" />
+                                                  <node bounds="[738,2376][1021,2450]" />
+                                                </node>
+                                                <node bounds="[738,2448][1021,2524]" />
+                                              </node>
+                                              <node clickable="true" bounds="[1055,2166][1338,2524]">
+                                                <node bounds="[1055,2166][1338,2450]">
+                                                  <node bounds="[1055,2166][1338,2450]" />
+                                                  <node bounds="[1055,2376][1338,2450]" />
+                                                </node>
+                                                <node bounds="[1055,2448][1338,2524]" />
+                                              </node>
+                                              <node clickable="true" bounds="[101,2558][384,2562]">
+                                                <node bounds="[101,2558][384,2562]">
+                                                  <node bounds="[101,2558][384,2562]" />
+                                                  <node bounds="[101,2767][384,2562]" />
+                                                </node>
+                                                <node bounds="[101,2839][384,2562]" />
+                                              </node>
+                                              <node clickable="true" bounds="[418,2558][702,2562]">
+                                                <node bounds="[418,2558][702,2562]">
+                                                  <node bounds="[418,2558][702,2562]" />
+                                                  <node bounds="[418,2767][702,2562]" />
+                                                </node>
+                                                <node bounds="[418,2839][702,2562]" />
+                                              </node>
+                                              <node clickable="true" bounds="[738,2558][1021,2562]">
+                                                <node bounds="[738,2558][1021,2562]">
+                                                  <node bounds="[738,2558][1021,2562]" />
+                                                  <node bounds="[738,2767][1021,2562]" />
+                                                </node>
+                                                <node bounds="[738,2839][1021,2562]" />
+                                              </node>
+                                              <node clickable="true" bounds="[1055,2558][1338,2562]">
+                                                <node bounds="[1055,2558][1338,2562]">
+                                                  <node bounds="[1055,2558][1338,2562]" />
+                                                  <node bounds="[1055,2767][1338,2562]" />
+                                                </node>
+                                                <node bounds="[1055,2839][1338,2562]" />
+                                              </node>
+                                              <node clickable="true" bounds="[58,2994][1381,2562]">
+                                                <node bounds="[540,2988][832,2562]" />
+                                                <node bounds="[837,2994][900,2562]" />
+                                              </node>
+                                            </node>
+                                            <node bounds="[58,3150][1381,2562]">
+                                              <node bounds="[101,3177][312,2562]" />
+                                              <node clickable="true" bounds="[1143,3174][1226,2562]" />
+                                              <node clickable="true" bounds="[1253,3174][1338,2562]" />
+                                            </node>
+                                            <node bounds="[101,3325][1338,2562]">
+                                              <node bounds="[-1131,3325][105,2562]">
+                                                <node clickable="true" bounds="[-1131,3325][-301,2562]">
+                                                  <node bounds="[-924,3341][-346,2562]" />
+                                                  <node bounds="[-924,3411][-346,2562]" />
+                                                </node>
+                                                <node clickable="true" bounds="[-193,3354][105,2562]">
+                                                  <node bounds="[-148,3375][60,2562]">
+                                                    <node bounds="[-119,3377][29,2562]" />
+                                                  </node>
+                                                </node>
+                                                <node clickable="true" bounds="[101,3325][798,2562]">
+                                                  <node bounds="[308,3341][756,2562]" />
+                                                  <node bounds="[308,3411][756,2562]" />
+                                                </node>
+                                                <node clickable="true" bounds="[1039,3354][1338,2562]">
+                                                  <node bounds="[1084,3375][1293,2562]">
+                                                    <node bounds="[1138,3377][1239,2562]" />
+                                                  </node>
+                                                </node>
+                                                <node clickable="true" bounds="[101,3546][1044,2562]">
+                                                  <node bounds="[308,3564][999,2562]" />
+                                                  <node bounds="[308,3631][999,2562]" />
+                                                </node>
+                                                <node clickable="true" bounds="[1039,3577][1338,2562]">
+                                                  <node bounds="[1084,3597][1293,2562]">
+                                                    <node bounds="[1138,3600][1239,2562]" />
+                                                  </node>
+                                                </node>
+                                                <node clickable="true" bounds="[101,3768][720,2562]">
+                                                  <node bounds="[308,3784][675,2562]" />
+                                                  <node bounds="[308,3854][675,2562]" />
+                                                </node>
+                                                <node clickable="true" bounds="[1039,3798][1338,2562]">
+                                                  <node bounds="[1084,3818][1293,2562]">
+                                                    <node bounds="[1113,3820][1264,2562]" />
+                                                  </node>
+                                                </node>
+                                                <node clickable="true" bounds="[101,3989][1044,2562]">
+                                                  <node bounds="[308,4005][999,2562]" />
+                                                  <node bounds="[308,4074][999,2562]" />
+                                                </node>
+                                                <node clickable="true" bounds="[1039,4020][1338,2562]">
+                                                  <node bounds="[1084,4041][1293,2562]">
+                                                    <node bounds="[1113,4041][1264,2562]" />
+                                                  </node>
+                                                </node>
+                                                <node clickable="true" bounds="[1334,3325][2164,2562]">
+                                                  <node bounds="[1541,3341][2121,2562]" />
+                                                  <node bounds="[1541,3411][2121,2562]" />
+                                                </node>
+                                                <node clickable="true" bounds="[2272,3354][2571,2562]">
+                                                  <node bounds="[2317,3375][2526,2562]">
+                                                    <node bounds="[2349,3377][2497,2562]" />
+                                                  </node>
+                                                </node>
+                                              </node>
+                                            </node>
+                                            <node bounds="[58,4241][1381,2562]">
+                                              <node bounds="[101,4270][312,2562]" />
+                                            </node>
+                                            <node clickable="true" bounds="[101,4419][1338,2562]">
+                                              <node bounds="[677,4419][1338,2562]" />
+                                              <node bounds="[677,4558][1338,2562]" />
+                                              <node clickable="true" bounds="[677,4628][1338,2562]">
+                                                <node bounds="[751,4659][1039,2562]" />
+                                              </node>
+                                            </node>
+                                            <node clickable="true" bounds="[101,4761][1338,2562]">
+                                              <node bounds="[677,4761][1338,2562]" />
+                                              <node bounds="[677,4900][1338,2562]" />
+                                              <node clickable="true" bounds="[677,4972][1338,2562]">
+                                                <node bounds="[751,5004][1039,2562]" />
+                                              </node>
+                                            </node>
+                                            <node clickable="true" bounds="[101,5105][1338,2562]">
+                                              <node bounds="[677,5105][1338,2562]" />
+                                              <node bounds="[677,5244][1338,2562]" />
+                                              <node clickable="true" bounds="[677,5316][1338,2562]">
+                                                <node bounds="[751,5346][1098,2562]" />
+                                              </node>
+                                            </node>
+                                            <node clickable="true" bounds="[101,5449][1338,2562]">
+                                              <node bounds="[677,5449][1338,2562]" />
+                                              <node bounds="[677,5589][1338,2562]" />
+                                              <node clickable="true" bounds="[677,5658][1338,2562]">
+                                                <node bounds="[751,5690][1039,2562]" />
+                                              </node>
+                                            </node>
+                                            <node clickable="true" bounds="[101,5823][1338,2562]" />
+                                          </node>
+                                        </node>
+                                        <node bounds="[0,2499][1440,2499]" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                  <node resource-id="after" bounds="[0,2560][1440,2560]" />
+                                  <node resource-id="sk-styled-root" clickable="true" bounds="[0,2560][1440,2560]" />
+                                  <node resource-id="_HG_DIALOG_ROOT" bounds="[0,0][1440,2562]">
+                                    <node bounds="[0,0][1440,2562]">
+                                      <node clickable="true" bounds="[0,0][1440,2562]" />
+                                      <node bounds="[0,1712][1440,2562]">
+                                        <node text="选择角色" bounds="[663,1712][776,1795]" />
+                                        <node clickable="true" bounds="[1242,1712][1323,1795]" />
+                                        <node clickable="true" bounds="[1336,1712][1417,1795]" />
+                                        <node bounds="[0,1793][1440,2562]">
+                                          <node bounds="[0,1793][1440,2562]">
+                                            <node bounds="[0,1793][1440,2427]">
+                                              <node bounds="[0,1793][1440,2427]">
+                                                <node clickable="true" bounds="[0,1793][1440,2427]">
+                                                  <node bounds="[0,1793][1440,2427]">
+                                                    <node bounds="[486,1937][954,2234]">
+                                                      <node text="示例内容" bounds="[486,1937][954,2236]" />
+                                                    </node>
+                                                    <node text="示例内容" bounds="[594,2263][846,2283]" />
+                                                  </node>
+                                                </node>
+                                              </node>
+                                              <node bounds="[1419,1824][1431,2394]">
+                                                <node clickable="true" bounds="[1419,1824][1431,1824]" />
+                                              </node>
+                                            </node>
+                                            <node text="示例内容" clickable="true" bounds="[411,2445][1028,2542]" />
+                                          </node>
+                                          <node bounds="[0,1793][1440,2562]">
+                                            <node bounds="[657,2085][783,2214]" />
+                                            <node text="正在加载，请稍后" bounds="[443,2236][996,2270]" />
+                                          </node>
+                                        </node>
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

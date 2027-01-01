@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node text="《鸣潮》每日签到工具" bounds="[0,0][1440,2562]" />
+  <node text="《鸣潮》每日签到工具" bounds="[414,236][1032,308]" />
+  <node text="签到提醒" bounds="[1046,400][1233,459]" />
+  <node bounds="[877,1512][1374,1624]">
+    <node bounds="[877,1514][1237,1622]" clickable="true" />
+    <node bounds="[1264,1512][1374,1624]" clickable="true" />
+  </node>
+  <node text="12月累计签到 5 天" bounds="[132,1860][641,1935]" />
+</hierarchy>

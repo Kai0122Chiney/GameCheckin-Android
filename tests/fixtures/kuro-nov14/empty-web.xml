@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,3168]">
+    <node bounds="[0,0][1440,3096]">
+      <node bounds="[0,0][1440,3096]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" bounds="[0,0][1440,3096]">
+          <node resource-id="android:id/content" bounds="[0,0][1440,3096]">
+            <node bounds="[0,0][1440,3096]">
+              <node resource-id="com.kurogame.kjq:id/top_frame" bounds="[0,0][1440,3096]" />
+              <node bounds="[0,0][1440,3096]">
+                <node resource-id="com.kurogame.kjq:id/webView" bounds="[0,0][1440,3096]" clickable="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,3096][1440,3168]" />
+  </node>
+</hierarchy>

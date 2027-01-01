@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[33,0][1293,2772]">
+    <node bounds="[33,0][1293,2772]">
+      <node bounds="[33,0][1293,2772]">
+        <node resource-id="com.mihoyo.hyperion:id/action_bar_root" bounds="[33,0][1293,2772]">
+          <node resource-id="android:id/content" bounds="[33,0][1293,2772]">
+            <node resource-id="com.mihoyo.hyperion:id/rootLayout" bounds="[33,0][1293,2772]">
+              <node resource-id="com.mihoyo.hyperion:id/statusBarView" bounds="[33,0][1293,144]" />
+              <node resource-id="com.mihoyo.hyperion:id/webViewContainer" bounds="[33,144][1293,2709]">
+                <node bounds="[33,144][1293,2709]" clickable="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[33,2709][1293,2772]" />
+  </node>
+</hierarchy>

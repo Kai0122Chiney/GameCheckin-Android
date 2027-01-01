@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node text="观测枢" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[24,524][132,573]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[180,524][252,573]" />
+  <node text="官方" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[300,524][372,573]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[420,524][492,573]" />
+  <node text="攻略" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[540,524][612,573]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[660,524][768,573]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[816,524][885,573]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mTabLayoutTabTvTitle" bounds="[933,524][1005,573]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[109,313][217,350]" />
+  <node text="签到福利" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[364,313][472,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[606,313][741,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[874,313][982,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[1129,313][1237,350]" />
+  <node text="新版本资讯" resource-id="com.mihoyo.hyperion:id/navigatorItemTv" bounds="[1371,313][1440,350]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[0,54][-776,175]" />
+  <node text="崩坏：星穹铁道" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[0,54][-421,175]" />
+  <node text="绝区零" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[0,54][-230,175]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[0,54][-39,175]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[29,54][234,175]" />
+  <node text="崩坏：因缘精灵" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[302,54][589,175]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[657,54][821,175]" />
+  <node text="原神" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[881,54][979,175]" />
+  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[1039,54][1226,175]" />
+  <node resource-id="com.mihoyo.hyperion:id/mHomeChannelSetting" clickable="true" bounds="[1262,71][1359,157]" />
+</hierarchy>

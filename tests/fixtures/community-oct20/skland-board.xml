@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node enabled="true" bounds="[0,0][1440,2560]">
+    <node enabled="true" bounds="[0,0][1440,2560]">
+      <node enabled="true" bounds="[0,0][1440,2560]">
+        <node resource-id="com.hypergryph.skland:id/action_bar_root" enabled="true" bounds="[0,0][1440,2560]">
+          <node resource-id="android:id/content" enabled="true" bounds="[0,0][1440,2560]">
+            <node resource-id="com.hypergryph.skland:id/nav_host_fragment" enabled="true" bounds="[0,0][1440,2560]">
+              <node resource-id="com.hypergryph.skland:id/nav_host_fragment" enabled="true" bounds="[0,0][1440,2560]">
+                <node resource-id="com.hypergryph.skland:id/containerPageRoot" enabled="true" bounds="[0,0][1440,2560]">
+                  <node resource-id="com.hypergryph.skland:id/floatViewContainer" enabled="true" bounds="[0,0][1440,2560]" />
+                  <node resource-id="com.hypergryph.skland:id/mainChrome" enabled="true" bounds="[0,0][1440,2560]">
+                    <node resource-id="com.hypergryph.skland:id/container_page" enabled="true" bounds="[0,0][1440,2560]">
+                      <node enabled="true" bounds="[0,0][1440,2560]">
+                        <node enabled="true" bounds="[0,0][1440,2560]">
+                          <node enabled="true" bounds="[0,0][1440,2560]">
+                            <node enabled="true" bounds="[0,0][1440,2560]">
+                              <node enabled="true" bounds="[0,0][1440,257]" />
+                              <node enabled="true" bounds="[0,162][1440,2560]">
+                                <node enabled="true" bounds="[0,156][1440,257]">
+                                  <node enabled="true" bounds="[0,162][1259,257]">
+                                    <node enabled="true" bounds="[0,156][18,257]" />
+                                    <node clickable="true" enabled="true" bounds="[18,163][113,257]">
+                                      <node enabled="true" bounds="[18,163][113,257]">
+                                        <node enabled="true" bounds="[18,163][113,257]">
+                                          <node enabled="true" bounds="[36,171][108,243]" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                    <node clickable="true" enabled="true" bounds="[113,163][208,257]">
+                                      <node enabled="true" bounds="[113,163][208,257]">
+                                        <node enabled="true" bounds="[113,163][208,257]">
+                                          <node enabled="true" bounds="[131,171][203,243]" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                    <node clickable="true" enabled="true" bounds="[208,163][316,257]" />
+                                  </node>
+                                  <node clickable="true" enabled="true" bounds="[1277,153][1408,257]" />
+                                </node>
+                                <node enabled="true" bounds="[0,257][1440,2560]">
+                                  <node enabled="true" bounds="[0,266][1440,2560]">
+                                    <node enabled="true" bounds="[41,472][1399,541]">
+                                      <node clickable="true" enabled="true" bounds="[41,453][171,559]">
+                                        <node enabled="true" bounds="[52,453][160,559]">
+                                          <node enabled="true" bounds="[23,453][131,559]">
+                                            <node enabled="true" bounds="[23,453][131,559]">
+                                              <node enabled="true" bounds="[59,489][95,525]" />
+                                            </node>
+                                          </node>
+                                          <node text="示例内容" enabled="true" bounds="[95,486][153,527]" />
+                                        </node>
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[171,453][293,559]">
+                                        <node enabled="true" bounds="[178,453][286,559]">
+                                          <node text="论坛" enabled="true" bounds="[203,486][261,527]" />
+                                        </node>
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[293,453][415,559]">
+                                        <node enabled="true" bounds="[300,453][408,559]">
+                                          <node text="官方" enabled="true" bounds="[325,486][383,527]" />
+                                        </node>
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[415,453][537,559]">
+                                        <node enabled="true" bounds="[422,453][530,559]">
+                                          <node text="攻略" enabled="true" bounds="[447,486][505,527]" />
+                                        </node>
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[537,453][659,559]">
+                                        <node enabled="true" bounds="[544,453][652,559]">
+                                          <node text="互助" enabled="true" bounds="[569,486][627,527]" />
+                                        </node>
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[659,453][781,559]">
+                                        <node enabled="true" bounds="[666,453][774,559]">
+                                          <node text="同人" enabled="true" bounds="[691,486][749,527]" />
+                                        </node>
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[781,453][901,559]">
+                                        <node enabled="true" bounds="[787,453][895,559]">
+                                          <node text="示例内容" enabled="true" bounds="[813,486][869,527]" />
+                                        </node>
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[901,453][1049,559]">
+                                        <node enabled="true" bounds="[933,453][1049,559]">
+                                          <node text="示例内容" enabled="true" bounds="[933,486][1049,527]" />
+                                        </node>
+                                      </node>
+                                    </node>
+                                    <node enabled="true" bounds="[18,293][1422,424]">
+                                      <node clickable="true" enabled="true" bounds="[27,293][290,424]">
+                                        <node enabled="true" bounds="[105,280][213,388]">
+                                          <node enabled="true" bounds="[105,280][213,388]">
+                                            <node enabled="true" bounds="[105,280][213,388]">
+                                              <node enabled="true" bounds="[118,293][199,374]" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                        <node text="签到福利" enabled="true" bounds="[111,388][207,424]" />
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[308,293][571,424]">
+                                        <node enabled="true" bounds="[386,280][494,388]">
+                                          <node enabled="true" bounds="[386,280][494,388]">
+                                            <node enabled="true" bounds="[386,280][494,388]">
+                                              <node enabled="true" bounds="[399,293][480,374]" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                        <node text="活动战绩" enabled="true" bounds="[392,388][488,424]" />
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[589,293][852,424]">
+                                        <node enabled="true" bounds="[667,280][775,388]">
+                                          <node enabled="true" bounds="[667,280][775,388]">
+                                            <node enabled="true" bounds="[667,280][775,388]">
+                                              <node enabled="true" bounds="[680,293][761,374]" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                        <node text="工具箱" enabled="true" bounds="[685,388][757,424]" />
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[870,293][1133,424]">
+                                        <node enabled="true" bounds="[948,280][1056,388]">
+                                          <node enabled="true" bounds="[948,280][1056,388]">
+                                            <node enabled="true" bounds="[948,280][1056,388]">
+                                              <node enabled="true" bounds="[961,293][1042,374]" />
+                                            </node>
+                                          </node>
+                                          <node enabled="true" bounds="[993,239][1101,343]" />
+                                        </node>
+                                        <node text="限时任务" enabled="true" bounds="[954,388][1050,424]" />
+                                      </node>
+                                      <node clickable="true" enabled="true" bounds="[1151,293][1414,424]">
+                                        <node enabled="true" bounds="[1229,280][1337,388]">
+                                          <node enabled="true" bounds="[1229,280][1337,388]">
+                                            <node enabled="true" bounds="[1229,280][1337,388]">
+                                              <node enabled="true" bounds="[1242,293][1323,374]" />
+                                            </node>
+                                          </node>
+                                        </node>
+                                        <node text="集成战略" enabled="true" bounds="[1235,388][1331,424]" />
+                                      </node>
+                                    </node>
+                                    <node enabled="true" bounds="[666,388][774,496]" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                            <node enabled="true" bounds="[36,79][1287,138]">
+                              <node clickable="true" enabled="true" bounds="[13,55][111,163]">
+                                <node text="示例内容" enabled="true" bounds="[36,91][98,129]" />
+                              </node>
+                              <node clickable="true" enabled="true" bounds="[111,55][218,163]">
+                                <node text="示例内容" enabled="true" bounds="[134,91][196,129]" />
+                              </node>
+                              <node clickable="true" enabled="true" bounds="[218,55][326,163]">
+                                <node text="版区" enabled="true" bounds="[232,82][312,131]" />
+                              </node>
+                            </node>
+                            <node clickable="true" enabled="true" bounds="[1310,54][1418,162]" />
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                    <node resource-id="com.hypergryph.skland:id/creatorTaskBubbleHost" enabled="true" bounds="[0,0][1440,2560]" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

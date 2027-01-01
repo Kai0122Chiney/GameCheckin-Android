@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[12,5][1268,2705]">
+    <node bounds="[12,5][1268,2705]">
+      <node resource-id="android:id/content" bounds="[12,5][1268,2705]">
+        <node bounds="[12,5][1268,2705]" clickable="true">
+          <node bounds="[12,1692][1268,2705]" clickable="true">
+            <node bounds="[12,1692][1268,2705]">
+              <node text="青少年模式" bounds="[12,1766][1268,1852]" />
+              <node bounds="[12,1906][1268,1908]" />
+              <node text="为了更好的保护未成年人的健康成长，监护人可主动选择开启库街区青少年模式。开启后部分功能将受到使用限制。" bounds="[66,1989][1214,2161]" />
+              <node resource-id="com.kurogame.kjq:id/open" bounds="[396,2161][883,2296]" clickable="true">
+                <node text="开启青少年模式" bounds="[477,2242][756,2296]" />
+                <node bounds="[756,2245][803,2292]" />
+              </node>
+              <node text="我知道了" resource-id="com.kurogame.kjq:id/bt_agree" bounds="[66,2404][1214,2564]" clickable="true" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node text="《明日方舟：终末地》每日签到工具" bounds="[200,170][1020,245]" />
+    <node text="EF_TEST" bounds="[50,1295][280,1361]" />
+    <node text="本月已累计签到4天" bounds="[87,1420][490,1480]" />
+    <node bounds="[49,1512][1211,2710]">
+      <node bounds="[87,1554][339,1865]">
+        <node text="第1天" bounds="[87,1799][339,1865]" />
+      </node>
+      <node bounds="[367,1554][616,1865]">
+        <node text="第2天" bounds="[367,1799][616,1865]" />
+      </node>
+      <node bounds="[644,1554][892,1865]">
+        <node text="第3天" bounds="[644,1799][892,1865]" />
+      </node>
+      <node bounds="[920,1554][1172,1865]">
+        <node text="第4天" bounds="[920,1799][1172,1865]" />
+      </node>
+      <node bounds="[87,1897][339,2208]">
+        <node text="第5天" bounds="[87,2142][339,2208]" />
+      </node>
+      <node bounds="[367,1897][616,2208]">
+        <node text="第6天" bounds="[367,2142][616,2208]" />
+      </node>
+      <node bounds="[644,1897][892,2208]">
+        <node text="第7天" bounds="[644,2142][892,2208]" />
+      </node>
+      <node bounds="[920,1897][1172,2208]">
+        <node text="第8天" bounds="[920,2142][1172,2208]" />
+      </node>
+      <node bounds="[87,2236][339,2551]">
+        <node text="第9天" bounds="[87,2485][339,2551]" />
+      </node>
+      <node bounds="[367,2236][616,2551]">
+        <node text="第10天" bounds="[367,2485][616,2551]" />
+      </node>
+      <node bounds="[644,2236][892,2551]">
+        <node text="第11天" bounds="[644,2485][892,2551]" />
+      </node>
+      <node bounds="[920,2236][1172,2551]">
+        <node text="第12天" bounds="[920,2485][1172,2551]" />
+      </node>
+    </node>
+  </node>
+</hierarchy>

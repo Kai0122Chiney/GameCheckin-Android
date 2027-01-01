@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[123,1043][1317,2217]">
+    <node bounds="[123,1043][1317,2217]">
+      <node resource-id="android:id/content" bounds="[123,1043][1317,2217]">
+        <node bounds="[123,1043][1317,2217]">
+          <node bounds="[123,1043][1317,2217]">
+            <node bounds="[123,1043][1317,1677]">
+              <node resource-id="com.kurogame.kjq:id/bg" bounds="[123,1043][1317,1677]" />
+              <node text="3.5.0" resource-id="com.kurogame.kjq:id/tv_verName" bounds="[242,1450][384,1531]" />
+            </node>
+            <node bounds="[123,1677][1317,2102]">
+              <node text="修复了一些已知问题" resource-id="com.kurogame.kjq:id/tv_context" bounds="[215,1677][1225,1749]" clickable="true" />
+              <node bounds="[215,1826][1225,2010]">
+                <node resource-id="com.kurogame.kjq:id/start_main" bounds="[215,1826][1225,2010]">
+                  <node text="暂不更新" resource-id="com.kurogame.kjq:id/btn_nodown" bounds="[215,1826][691,2010]" clickable="true" />
+                  <node text="立即更新" resource-id="com.kurogame.kjq:id/btn_todowan" bounds="[749,1826][1225,2010]" clickable="true" />
+                </node>
+              </node>
+              <node bounds="[123,2010][127,2102]" />
+            </node>
+            <node bounds="[123,2102][127,2217]" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

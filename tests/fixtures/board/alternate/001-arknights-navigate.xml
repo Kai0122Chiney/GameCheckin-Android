@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1080,2378]">
+    <node bounds="[0,0][1272,2800]">
+      <node resource-id="android:id/content" bounds="[0,0][1272,2800]">
+        <node bounds="[0,0][1272,2800]">
+          <node bounds="[0,0][1272,2800]">
+            <node bounds="[0,0][1272,2800]" />
+            <node bounds="[0,1254][1272,2800]">
+              <node bounds="[28,1254][1243,1677]" />
+              <node bounds="[99,1705][1173,1852]">
+                <node text="森空岛版本更新" bounds="[418,1733][855,1825]" />
+                <node text="v 2.2.0" bounds="[890,1758][997,1802]" />
+              </node>
+              <node bounds="[28,1852][1243,2272]">
+                <node text="示例内容" bounds="[99,1852][1173,2272]" />
+              </node>
+              <node bounds="[99,2356][1173,2652]">
+                <node bounds="[314,2356][958,2539]" clickable="true">
+                  <node bounds="[314,2356][958,2539]" />
+                  <node bounds="[923,2370][958,2443]" />
+                  <node text="立即升级" bounds="[526,2409][748,2487]" />
+                </node>
+                <node text="下次再说" bounds="[552,2540][719,2707]" clickable="true" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

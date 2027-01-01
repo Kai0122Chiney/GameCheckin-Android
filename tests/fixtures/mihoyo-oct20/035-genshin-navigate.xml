@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node bounds="[0,0][1260,2709]">
+      <node bounds="[0,0][1260,2709]">
+        <node resource-id="com.mihoyo.hyperion:id/action_bar_root" bounds="[0,0][1260,2709]">
+          <node resource-id="android:id/content" bounds="[0,0][1260,2709]">
+            <node resource-id="com.mihoyo.hyperion:id/mHomeAcRoot" bounds="[0,0][1260,2709]">
+              <node resource-id="com.mihoyo.hyperion:id/mHomeAcContent" bounds="[0,0][1260,2520]">
+                <node bounds="[0,0][1260,2520]">
+                  <node resource-id="com.mihoyo.hyperion:id/mHomePageContentLl" bounds="[0,0][1260,2520]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomePageViewPager" bounds="[0,0][1260,2520]">
+                      <node bounds="[0,0][1260,2520]">
+                        <node bounds="[0,0][1260,2520]">
+                          <node bounds="[0,0][1260,2520]">
+                            <node bounds="[0,0][1260,0]" />
+                            <node bounds="[0,0][1260,1050]" />
+                            <node bounds="[0,0][1260,497]" />
+                            <node bounds="[0,144][1260,2520]">
+                              <node bounds="[0,144][1260,2520]" clickable="true">
+                                <node resource-id="com.mihoyo.hyperion:id/mCommonPageStatusViewLoading" bounds="[385,1122][875,1543]">
+                                  <node bounds="[385,1122][875,1543]">
+                                    <node bounds="[385,1122][875,1543]">
+                                      <node resource-id="com.mihoyo.hyperion:id/mGlobalLoadingPbLoading" bounds="[465,1122][795,1452]" />
+                                      <node text="加载中" resource-id="com.mihoyo.hyperion:id/mGlobalLoadingTextView" bounds="[385,1477][875,1543]" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node bounds="[1260,0][1260,2520]">
+                          <node bounds="[1260,0][1260,2520]">
+                            <node bounds="[1260,0][1260,0]" />
+                            <node bounds="[1260,0][1260,1050]" />
+                            <node bounds="[1260,0][1260,497]" />
+                            <node bounds="[1260,144][1260,2520]">
+                              <node bounds="[1260,144][1260,2520]" clickable="true">
+                                <node resource-id="com.mihoyo.hyperion:id/mCommonPageStatusViewLoading" bounds="[1645,1122][1260,1543]">
+                                  <node bounds="[1645,1122][1260,1543]">
+                                    <node bounds="[1645,1122][1260,1543]">
+                                      <node resource-id="com.mihoyo.hyperion:id/mGlobalLoadingPbLoading" bounds="[1725,1122][1260,1452]" />
+                                      <node text="加载中" resource-id="com.mihoyo.hyperion:id/mGlobalLoadingTextView" bounds="[1645,1477][1260,1543]" />
+                                    </node>
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                        <node bounds="[2520,0][1260,2520]">
+                          <node bounds="[2520,0][1260,2520]">
+                            <node bounds="[2520,0][1260,0]" />
+                            <node bounds="[2520,0][1260,1050]" />
+                            <node bounds="[2520,0][1260,497]" />
+                            <node bounds="[2520,144][1260,2520]">
+                              <node bounds="[2520,144][1260,2520]">
+                                <node resource-id="com.mihoyo.hyperion:id/mAppBar" bounds="[2520,144][1260,960]">
+                                  <node resource-id="com.mihoyo.hyperion:id/mFreeAreaPlaceHolder" bounds="[2520,144][1260,484]" />
+                                  <node resource-id="com.mihoyo.hyperion:id/mSnapLayout" bounds="[2520,484][1260,645]" />
+                                  <node resource-id="com.mihoyo.hyperion:id/mTabLayoutHost" bounds="[2520,806][1260,960]">
+                                    <node bounds="[2520,813][1260,960]">
+                                      <node resource-id="com.mihoyo.hyperion:id/mTabLayout" bounds="[2520,813][1260,960]">
+                                        <node bounds="[2520,813][1260,960]" />
+                                      </node>
+                                    </node>
+                                  </node>
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/mGoldenPart" bounds="[2520,491][1260,736]" />
+                                <node resource-id="com.mihoyo.hyperion:id/officialLayout" bounds="[2576,697][1260,809]">
+                                  <node resource-id="com.mihoyo.hyperion:id/mOfficialMarqueeTv" bounds="[2611,753][1260,753]">
+                                    <node bounds="[2611,753][1260,753]">
+                                      <node resource-id="com.mihoyo.hyperion:id/viewFlipper" bounds="[2611,753][1260,753]" />
+                                    </node>
+                                  </node>
+                                  <node text="示例内容" resource-id="com.mihoyo.hyperion:id/officialAllTv" bounds="[3569,697][1260,809]" />
+                                </node>
+                                <node resource-id="com.mihoyo.hyperion:id/mSwipeRefresh" bounds="[2520,960][1260,2520]">
+                                  <node bounds="[3060,960][1260,940]">
+                                    <node bounds="[3060,960][1260,940]" />
+                                  </node>
+                                  <node resource-id="com.mihoyo.hyperion:id/mDiscussVpScrollHost" bounds="[2520,960][1260,2520]">
+                                    <node resource-id="com.mihoyo.hyperion:id/mViewPager" bounds="[2520,960][1260,2520]" />
+                                  </node>
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node resource-id="com.mihoyo.hyperion:id/mHomePageHeaderLl" bounds="[0,144][1260,333]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomePageTagLayout" bounds="[0,144][980,333]">
+                      <node bounds="[35,144][980,333]">
+                        <node bounds="[35,144][290,333]" clickable="true">
+                          <node text="原神" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[75,144][227,333]" />
+                        </node>
+                        <node bounds="[267,144][562,333]" clickable="true">
+                          <node text="绝区零" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[320,144][509,333]" />
+                        </node>
+                        <node bounds="[562,144][857,333]" clickable="true">
+                          <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabItemTvTitle" bounds="[615,144][804,333]" />
+                        </node>
+                      </node>
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/homeHeaderShadow" bounds="[969,155][983,322]" />
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeChannelSettingLayout" bounds="[983,144][1134,333]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeChannelSetting" bounds="[983,172][1134,305]" clickable="true" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeSearchIv" bounds="[1134,175][1260,301]" clickable="true" />
+                  </node>
+                </node>
+              </node>
+              <node resource-id="com.mihoyo.hyperion:id/ll_bottom_button" bounds="[0,2478][1260,2709]">
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageRbHome" bounds="[0,2478][262,2667]" clickable="true">
+                  <node bounds="[26,2478][236,2667]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeTabIconSlot" bounds="[82,2499][180,2597]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnIv" bounds="[82,2499][180,2597]" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mSmallDotContainer" bounds="[166,2485][215,2534]" />
+                    <node text="首页" resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnTvName" bounds="[96,2608][166,2649]" />
+                  </node>
+                </node>
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageRbDynamic" bounds="[262,2478][524,2667]" clickable="true">
+                  <node bounds="[288,2478][498,2667]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeTabIconSlot" bounds="[344,2499][442,2597]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnIv" bounds="[344,2499][442,2597]" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mSmallDotContainer" bounds="[428,2485][477,2534]" />
+                    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnTvName" bounds="[358,2608][428,2649]" />
+                  </node>
+                </node>
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageIvPost" bounds="[559,2502][699,2642]" clickable="true" />
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageRbMessage" bounds="[734,2478][996,2667]" clickable="true">
+                  <node bounds="[760,2478][970,2667]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeTabIconSlot" bounds="[816,2499][914,2597]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnIv" bounds="[816,2499][914,2597]" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mSmallDotContainer" bounds="[900,2485][949,2534]" />
+                    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnTvName" bounds="[830,2608][900,2649]" />
+                  </node>
+                </node>
+                <node resource-id="com.mihoyo.hyperion:id/mHomePageRbMe" bounds="[996,2478][1258,2667]" clickable="true">
+                  <node bounds="[1022,2478][1232,2667]">
+                    <node resource-id="com.mihoyo.hyperion:id/mHomeTabIconSlot" bounds="[1078,2499][1176,2597]">
+                      <node resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnIv" bounds="[1078,2499][1176,2597]" />
+                    </node>
+                    <node resource-id="com.mihoyo.hyperion:id/mSmallDotContainer" bounds="[1162,2485][1211,2534]" />
+                    <node text="示例内容" resource-id="com.mihoyo.hyperion:id/mHomeTabRadioBtnTvName" bounds="[1092,2608][1162,2649]" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node resource-id="com.mihoyo.hyperion:id/statusbarutil_translucent_view" bounds="[0,0][1260,144]" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,2709][1260,2772]" />
+  </node>
+</hierarchy>

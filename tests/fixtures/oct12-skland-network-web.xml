@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node bounds="[0,0][1260,2772]">
+      <node bounds="[0,0][1260,2772]">
+        <node resource-id="com.hypergryph.skland:id/action_bar_root" bounds="[0,0][1260,2772]">
+          <node resource-id="android:id/content" bounds="[0,0][1260,2772]">
+            <node resource-id="com.hypergryph.skland:id/nav_host_fragment" bounds="[0,0][1260,2772]">
+              <node resource-id="com.hypergryph.skland:id/nav_host_fragment" bounds="[0,0][1260,2772]">
+                <node resource-id="com.hypergryph.skland:id/rootFl" bounds="[0,0][1260,2772]">
+                  <node bounds="[0,0][1260,2709]">
+                    <node bounds="[0,0][1260,2709]">
+                      <node bounds="[0,0][1260,2709]">
+                        <node resource-id="com.hypergryph.skland:id/webViewContainer" bounds="[0,0][1260,2709]">
+                          <node bounds="[0,0][1260,2709]">
+                            <node bounds="[0,0][1260,2709]" clickable="true" />
+                          </node>
+                        </node>
+                      </node>
+                      <node resource-id="com.hypergryph.skland:id/bottomProgressBar" bounds="[0,2695][1260,2709]" />
+                    </node>
+                  </node>
+                  <node resource-id="com.hypergryph.skland:id/errorView" bounds="[0,0][1260,2709]">
+                    <node resource-id="com.hypergryph.skland:id/errorState" bounds="[385,780][875,1243]">
+                      <node bounds="[385,780][875,1165]" />
+                      <node text="网络连接错误" bounds="[504,1186][756,1243]" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

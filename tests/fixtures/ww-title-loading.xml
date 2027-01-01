@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1260,2772]">
+    <node bounds="[0,0][1260,2709]">
+      <node bounds="[0,0][1260,2709]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" bounds="[0,0][1260,2709]">
+          <node resource-id="android:id/content" bounds="[0,0][1260,2709]">
+            <node bounds="[0,0][1260,2709]">
+              <node resource-id="com.kurogame.kjq:id/top_frame" bounds="[0,0][1260,2709]" />
+              <node resource-id="com.kurogame.kjq:id/rl_title" bounds="[0,148][1260,296]">
+                <node resource-id="com.kurogame.kjq:id/btn_close" bounds="[54,148][135,296]" clickable="true" />
+                <node resource-id="com.kurogame.kjq:id/btn_close_anyway" bounds="[202,148][283,296]" clickable="true" />
+                <node text="《鸣潮》每日签到工具" resource-id="com.kurogame.kjq:id/tv_text" bounds="[302,182][958,262]" />
+                <node resource-id="com.kurogame.kjq:id/iv_more" bounds="[1125,148][1206,296]" clickable="true" />
+              </node>
+              <node bounds="[0,296][1260,2709]">
+                <node bounds="[0,296][1260,2709]">
+                  <node bounds="[0,296][1261,2704]">
+                    <node resource-id="app" bounds="[0,296][1261,2704]">
+                      <node bounds="[0,296][1261,2704]">
+                        <node bounds="[0,296][1261,296]" />
+                        <node bounds="[0,296][1261,2704]">
+                          <node bounds="[0,296][1261,2704]" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,2709][1260,2772]" />
+  </node>
+</hierarchy>

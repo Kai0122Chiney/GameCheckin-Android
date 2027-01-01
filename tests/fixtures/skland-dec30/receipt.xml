@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,2560]">
+    <node text="AK_WINTER_TEST" bounds="[100,680][873,745]" />
+    <node text="角色区服：官服" bounds="[100,753][873,815]" />
+    <node bounds="[144,642][1296,2078]">
+      <node text="奖励会有一定延迟，请前往游戏内邮件查收签到奖励。" bounds="[205,682][1235,755]" />
+      <node bounds="[205,772][1235,2033]">
+        <node text="活动" bounds="[443,843][535,900]" />
+        <node text="2026-12-30" bounds="[990,845][1188,898]" />
+        <node text="日常" bounds="[443,1089][535,1147]" />
+        <node text="2026-12-30" bounds="[990,1091][1188,1144]" />
+        <node text="活动" bounds="[443,1335][535,1392]" />
+        <node text="2026-12-29" bounds="[990,1337][1188,1390]" />
+        <node text="日常" bounds="[443,1580][535,1637]" />
+        <node text="2026-12-29" bounds="[990,1582][1188,1635]" />
+      </node>
+    </node>
+  </node>
+</hierarchy>

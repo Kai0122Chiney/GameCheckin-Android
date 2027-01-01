@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node enabled="true" bounds="[0,0][1440,2560]">
+    <node enabled="true" bounds="[0,0][1440,2560]">
+      <node resource-id="android:id/content" enabled="true" bounds="[0,0][1440,2560]">
+        <node clickable="true" enabled="true" bounds="[0,0][1440,2560]">
+          <node clickable="true" enabled="true" bounds="[0,756][1440,2560]">
+            <node enabled="true" bounds="[0,756][1440,2560]">
+              <node enabled="true" bounds="[0,756][1440,2560]">
+                <node resource-id="com.kurogame.kjq:id/rl_title" enabled="true" bounds="[0,756][1440,1002]">
+                  <node text="选择角色" resource-id="com.kurogame.kjq:id/tv_text" enabled="true" bounds="[582,833][858,925]" />
+                  <node resource-id="com.kurogame.kjq:id/btn_close" clickable="true" enabled="true" bounds="[1287,794][1379,963]" />
+                </node>
+                <node resource-id="com.kurogame.kjq:id/center" enabled="true" bounds="[0,1002][1440,2381]">
+                  <node resource-id="com.kurogame.kjq:id/recycle" enabled="true" bounds="[0,1002][1440,2381]">
+                    <node clickable="true" enabled="true" bounds="[0,1002][1440,1259]">
+                      <node enabled="true" bounds="[61,1050][371,1211]">
+                        <node text="DEMO_PGR" resource-id="com.kurogame.kjq:id/tv_server_name" enabled="true" bounds="[61,1050][244,1134]" />
+                        <node text="星火服" resource-id="com.kurogame.kjq:id/desc" enabled="true" bounds="[61,1134][199,1211]" />
+                      </node>
+                      <node resource-id="com.kurogame.kjq:id/check_box" enabled="true" bounds="[1318,1100][1379,1161]" />
+                    </node>
+                  </node>
+                </node>
+                <node resource-id="com.kurogame.kjq:id/divider" enabled="true" bounds="[0,2381][1440,2383]" />
+                <node resource-id="com.kurogame.kjq:id/go_bind" clickable="true" enabled="true" bounds="[0,2383][1440,2560]">
+                  <node enabled="true" bounds="[0,2470][570,2472]" />
+                  <node text="示例内容" enabled="true" bounds="[570,2440][800,2502]" />
+                  <node resource-id="com.kurogame.kjq:id/iv_choose_down" enabled="true" bounds="[815,2444][869,2498]" />
+                  <node enabled="true" bounds="[869,2470][1440,2472]" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</hierarchy>

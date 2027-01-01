@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,3120]">
+    <node bounds="[0,0][1440,3067]">
+      <node bounds="[0,0][1440,3067]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" bounds="[0,0][1440,3067]">
+          <node resource-id="android:id/content" bounds="[0,0][1440,3067]">
+            <node bounds="[0,0][1440,3067]">
+              <node resource-id="com.kurogame.kjq:id/top_frame" bounds="[0,0][1440,3067]" />
+              <node bounds="[0,0][1440,3067]">
+                <node bounds="[0,0][1440,3067]">
+                  <node bounds="[0,0][1440,3068]">
+                    <node resource-id="app" bounds="[0,0][1440,3068]">
+                      <node bounds="[0,0][1440,3068]">
+                        <node bounds="[0,0][1440,0]" />
+                        <node bounds="[0,0][1440,385]">
+                          <node bounds="[77,206][1365,339]">
+                            <node bounds="[77,231][157,311]" />
+                            <node text="《战双帕弥什》每日签到" bounds="[402,234][1046,311]" />
+                            <node bounds="[1291,234][1365,308]" />
+                          </node>
+                        </node>
+                        <node bounds="[0,0][1440,1711]">
+                          <node bounds="[59,381][1382,476]">
+                            <node text="SAMSUNG_TEST" bounds="[59,381][444,476]" />
+                            <node bounds="[1057,388][1382,469]">
+                              <node text="签到提醒" bounds="[1057,399][1235,458]" />
+                              <node bounds="[1242,385][1382,465]">
+                                <node bounds="[1242,388][1361,462]" clickable="true">
+                                  <node bounds="[1249,395][1312,455]" />
+                                </node>
+                              </node>
+                            </node>
+                          </node>
+                          <node bounds="[878,1512][1375,1624]">
+                            <node bounds="[878,1512][1239,1620]" />
+                            <node bounds="[1263,1512][1375,1624]" />
+                          </node>
+                        </node>
+                        <node bounds="[56,1778][1382,3068]">
+                          <node text="10月累计签到 1 天" bounds="[133,1858][623,1932]" />
+                          <node bounds="[1053,1848][1305,1942]" />
+                          <node text="(漏签6天)" bounds="[133,1977][357,2044]" />
+                          <node text="补签仅可获得每日签到奖励" bounds="[819,1984][1305,2037]" />
+                          <node bounds="[56,1918][1382,3068]">
+                            <node bounds="[122,2068][1302,3068]">
+                              <node bounds="[126,2117][388,2478]">
+                                <node bounds="[126,2117][388,2401]">
+                                  <node text="示例内容" bounds="[217,2338][374,2383]" />
+                                </node>
+                                <node text="第1天" bounds="[126,2394][388,2478]" />
+                                <node bounds="[126,2117][388,2478]" />
+                              </node>
+                              <node bounds="[430,2117][693,2478]">
+                                <node bounds="[430,2117][693,2401]">
+                                  <node text="示例内容" bounds="[609,2338][675,2383]" />
+                                </node>
+                                <node text="第2天" bounds="[430,2394][693,2478]" />
+                              </node>
+                              <node bounds="[735,2117][994,2478]">
+                                <node bounds="[735,2117][994,2401]">
+                                  <node text="示例内容" bounds="[931,2338][980,2383]" />
+                                </node>
+                                <node text="第3天" bounds="[735,2394][994,2478]" />
+                              </node>
+                              <node bounds="[1036,2117][1298,2478]">
+                                <node bounds="[1036,2117][1298,2401]">
+                                  <node text="示例内容" bounds="[1214,2338][1281,2383]" />
+                                </node>
+                                <node text="第4天" bounds="[1036,2394][1298,2478]" />
+                              </node>
+                              <node bounds="[126,2520][388,2880]">
+                                <node bounds="[126,2520][388,2803]">
+                                  <node text="示例内容" bounds="[325,2737][374,2786]" />
+                                </node>
+                                <node text="第5天" bounds="[126,2800][388,2880]" />
+                              </node>
+                              <node bounds="[430,2520][693,2880]">
+                                <node bounds="[430,2520][693,2803]">
+                                  <node text="示例内容" bounds="[630,2737][675,2786]" />
+                                </node>
+                                <node text="第6天" bounds="[430,2800][693,2880]" />
+                              </node>
+                              <node bounds="[735,2520][994,2880]">
+                                <node bounds="[735,2520][994,2803]">
+                                  <node text="示例内容" bounds="[931,2737][980,2786]" />
+                                </node>
+                                <node text="第7天" bounds="[735,2800][994,2880]" />
+                              </node>
+                              <node bounds="[1036,2520][1298,2880]">
+                                <node bounds="[1036,2520][1298,2803]">
+                                  <node text="示例内容" bounds="[1127,2737][1281,2786]" />
+                                </node>
+                                <node text="第8天" bounds="[1036,2800][1298,2880]" />
+                              </node>
+                              <node bounds="[126,2922][388,3068]">
+                                <node bounds="[126,2922][388,3068]">
+                                  <node text="示例内容" bounds="[304,3068][374,3068]" />
+                                </node>
+                                <node text="第9天" bounds="[126,3068][388,3068]" />
+                              </node>
+                              <node bounds="[430,2922][693,3068]">
+                                <node bounds="[430,2922][693,3068]">
+                                  <node text="示例内容" bounds="[609,3068][675,3068]" />
+                                </node>
+                                <node text="第10天" bounds="[430,3068][693,3068]" />
+                              </node>
+                              <node bounds="[735,2922][994,3068]">
+                                <node bounds="[735,2922][994,3068]">
+                                  <node text="示例内容" bounds="[931,3068][980,3068]" />
+                                </node>
+                                <node text="第11天" bounds="[735,3068][994,3068]" />
+                              </node>
+                              <node bounds="[1036,2922][1298,3068]">
+                                <node bounds="[1036,2922][1298,3068]">
+                                  <node text="示例内容" bounds="[1235,3068][1281,3068]" />
+                                </node>
+                                <node text="第12天" bounds="[1036,3068][1298,3068]" />
+                              </node>
+                            </node>
+                          </node>
+                          <node bounds="[56,3068][1382,3068]">
+                            <node text="展开查看更多" bounds="[56,3068][1382,3068]" />
+                          </node>
+                        </node>
+                        <node bounds="[56,3068][1382,3068]">
+                          <node bounds="[56,3068][1382,3068]">
+                            <node bounds="[56,3068][1382,3068]">
+                              <node bounds="[143,3068][1284,3068]">
+                                <node bounds="[143,3068][301,3068]" />
+                                <node bounds="[297,3068][1039,3068]">
+                                  <node text="示例内容" bounds="[343,3068][924,3068]" />
+                                  <node text="示例内容" bounds="[343,3068][924,3068]" />
+                                </node>
+                                <node bounds="[1036,3068][1284,3068]" />
+                              </node>
+                              <node bounds="[143,3068][1284,3068]">
+                                <node bounds="[143,3068][301,3068]" />
+                                <node bounds="[297,3068][1039,3068]">
+                                  <node text="战双帕弥什" bounds="[343,3068][924,3068]" />
+                                  <node text="示例内容" bounds="[343,3068][924,3068]" />
+                                </node>
+                                <node bounds="[1036,3068][1284,3068]" />
+                              </node>
+                            </node>
+                          </node>
+                          <node bounds="[56,3068][1382,3068]" />
+                        </node>
+                      </node>
+                      <node bounds="[0,0][1440,3068]">
+                        <node bounds="[0,0][1440,3068]">
+                          <node bounds="[28,588][1410,2481]">
+                            <node text="领取记录" bounds="[588,787][854,871]" />
+                            <node bounds="[178,990][1260,2324]">
+                              <node text="奖励内容发放状态" bounds="[182,994][1260,1151]" />
+                              <node bounds="[182,1148][1260,1347]">
+                                <node text="示例内容" bounds="[402,1186][829,1249]" />
+                                <node text="2026-10-07 15:06:03" bounds="[402,1249][829,1305]" />
+                                <node text="发送中" bounds="[1053,1218][1260,1274]" />
+                              </node>
+                            </node>
+                          </node>
+                          <node bounds="[640,2492][798,2649]" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,3067][1440,3120]" />
+  </node>
+</hierarchy>

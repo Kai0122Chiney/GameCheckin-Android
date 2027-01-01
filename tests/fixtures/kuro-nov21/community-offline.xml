@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,3168]">
+    <node bounds="[0,0][1440,3096]">
+      <node bounds="[0,0][1440,3096]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" bounds="[0,0][1440,3096]">
+          <node resource-id="android:id/content" bounds="[0,0][1440,3096]">
+            <node bounds="[0,0][1440,3096]">
+              <node resource-id="com.kurogame.kjq:id/no_net_back" bounds="[23,169][192,338]" clickable="true" />
+              <node bounds="[0,1077][1440,2018]">
+                <node resource-id="com.kurogame.kjq:id/top_img" bounds="[346,1077][1095,1722]" />
+                <node text="网络出问题啦~" resource-id="com.kurogame.kjq:id/error_tv" bounds="[517,1722][923,1803]" />
+                <node text="重试" resource-id="com.kurogame.kjq:id/rv_refresh" bounds="[405,1864][1035,2018]" clickable="true" />
+              </node>
+            </node>
+            <node bounds="[0,0][1440,3096]">
+              <node resource-id="com.kurogame.kjq:id/drawerLayout" bounds="[0,0][1440,3096]">
+                <node resource-id="com.kurogame.kjq:id/content" bounds="[0,0][1440,3096]">
+                  <node resource-id="com.kurogame.kjq:id/frameLayout" bounds="[0,0][1440,3096]" />
+                  <node resource-id="com.kurogame.kjq:id/top_fr" bounds="[0,0][1440,3096]" />
+                  <node bounds="[0,0][1440,3096]">
+                    <node resource-id="com.kurogame.kjq:id/bottom_bg" bounds="[0,2712][1440,3096]" />
+                    <node resource-id="com.kurogame.kjq:id/bottom_top_padding" bounds="[0,2712][1440,2761]" />
+                    <node resource-id="com.kurogame.kjq:id/tab_click_area" bounds="[0,2761][1440,3096]" />
+                    <node resource-id="com.kurogame.kjq:id/pager_bottom_tab_new" bounds="[0,2761][1440,3018]" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,3096][1440,3168]" />
+  </node>
+</hierarchy>

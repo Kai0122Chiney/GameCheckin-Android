@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hierarchy>
+  <node bounds="[0,0][1440,3168]">
+    <node bounds="[0,0][1440,3096]">
+      <node bounds="[0,0][1440,3096]">
+        <node resource-id="com.kurogame.kjq:id/action_bar_root" bounds="[0,0][1440,3096]">
+          <node resource-id="android:id/content" bounds="[0,0][1440,3096]">
+            <node bounds="[0,0][1440,3096]">
+              <node bounds="[0,0][1440,2720]" />
+              <node resource-id="com.kurogame.kjq:id/rl_bg" bounds="[0,0][1440,2581]">
+                <node resource-id="com.kurogame.kjq:id/iv_screen" bounds="[0,0][1440,2581]" clickable="true" />
+                <node text="跳过 1s" resource-id="com.kurogame.kjq:id/jump" bounds="[1063,246][1363,384]" clickable="true" />
+                <node text="示例内容" resource-id="com.kurogame.kjq:id/more_btn" bounds="[169,2262][1271,2462]" clickable="true" />
+                <node bounds="[1148,2339][1332,2523]" />
+              </node>
+              <node resource-id="com.kurogame.kjq:id/iv_kuro_splash_bottom" bounds="[457,2720][983,2904]" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node resource-id="android:id/navigationBarBackground" bounds="[0,3096][1440,3168]" />
+  </node>
+</hierarchy>
