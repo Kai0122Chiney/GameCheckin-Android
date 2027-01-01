@@ -2,10 +2,10 @@
 
 本文件为读取本仓库的 AI Agent（Codex、Claude Code、Gemini、Antigravity、Cursor 等）与后续维护者提供最短路径的上下文、命令、架构地图、稳定性红线与已知阻塞说明。
 
-## 1. 项目状态与停止维护背景
+## 1. 项目状态与维护背景
 
-- **当前与最终归档版本**：`0.18.4-preview`（`versionCode 66`，包名 `com.local.gamecheckin`，Java 17，`minSdk 30`，`compileSdk / targetSdk 36`）。
-- **原作者为何停止维护**：作者个人主力机（vivo）升级至 **OriginOS 7（Android 17）** 及 **`com.vivo.safecenter 7.5.1.5`** 后，系统安全中心对非内置白名单应用的无障碍服务实施动态摘除策略，导致本应用无法在作者手机上持续稳定工作。
+- **当前版本**：`0.18.4-preview`（`versionCode 66`，包名 `com.local.gamecheckin`，Java 17，`minSdk 30`，`compileSdk / targetSdk 36`）。
+- **维护状态（暂缓更新 · 停止真机测试）**：由于作者个人主力机（vivo）升级至 **OriginOS 7（Android 17）** 及 **`com.vivo.safecenter 7.5.1.5`** 后，系统安全中心对非内置白名单应用的无障碍服务实施动态摘除策略，原作者不再继续进行手机真机测试或保证真机兼容；项目目前暂缓维护，未来原作者仍可能不定期仅面向 Android 模拟器环境继续迭代后续版本，同时全部代码公开供社区自由接手。
 - **接手前必读**：如果你计划排查或修复 vivo / OriginOS 上的无障碍自动关闭问题，**务必先完整阅读 [docs/VIVO_ORIGINOS_SECURITY_BLOCKER.md](docs/VIVO_ORIGINOS_SECURITY_BLOCKER.md)**。已通过 8 组 USB 实机隔离探针排除全部 App 侧代码、清单、权限、截屏标志与电池白名单因素，避免重复投入无效尝试。
 - **适合继续开发的场景**：非 vivo 机型、未引入同类非白名单摘除策略的 Android 11–16 ROM、Android 模拟器环境，或后续 Fork 自行适配官方社区新版本页面与新游戏。
 
@@ -87,7 +87,7 @@ python tools/build_debug.py           # Windows 直调 SDK（需 JAVA_HOME 与 A
 
 ## 6. 相关文档索引
 
-- [README.md](README.md)：项目总览、停更归档声明、构建与使用说明
+- [README.md](README.md)：项目总览、维护状态说明、构建与使用说明
 - [docs/VIVO_ORIGINOS_SECURITY_BLOCKER.md](docs/VIVO_ORIGINOS_SECURITY_BLOCKER.md)：vivo OriginOS 7 / Android 17 安全阻碍完整 8 组实验实证报告
 - [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)：0.18.4 变更详情、构建路线与回归测试说明
 - [docs/FAQ.md](docs/FAQ.md)：常见使用与排障问答

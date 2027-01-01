@@ -1,10 +1,10 @@
-# 开发与验证 · 0.18.4-preview（最终归档版）
+# 开发与验证 · 0.18.4-preview
 
 [首页](../README.md) · [AI Agent 接手指南](../AGENTS.md) · [vivo 安全阻碍报告](VIVO_ORIGINOS_SECURITY_BLOCKER.md) · [更新日志](../CHANGELOG.md) · [Android Manifest](../app/src/main/AndroidManifest.xml)
 
 包名为 `com.local.gamecheckin`，`versionCode` 为 `66`，`versionName` 为 `0.18.4-preview`。采用原生 Java 17，`minSdk 30`，`compileSdk / targetSdk 36`。下文的类都在 [com.local.gamecheckin](../app/src/main/java/com/local/gamecheckin/) 中。
 
-> **归档说明**：`0.18.4-preview` 是原作者在决定停止个人维护前完成的最终优化与收官版本（停止原因见 [vivo OriginOS 7 安全阻碍报告](VIVO_ORIGINOS_SECURITY_BLOCKER.md)）。代码与测试已整理完毕，供后续开发者和 AI Agent 直接接手。
+> **维护状态说明**：受作者个人 vivo 手机升级 OriginOS 7 安全策略影响（详见 [vivo OriginOS 7 安全阻碍报告](VIVO_ORIGINOS_SECURITY_BLOCKER.md)），本项目当前暂缓更新并停止真机测试；未来仍可能不定期继续维护面向 Android 模拟器的后续版本，源码与测试保持公开供社区接手。
 
 ## 一次任务会经过哪些环节
 
@@ -29,7 +29,8 @@
    - `TemplateMatcher`：移除无调用方的 `atScale(...)`。
    - `MihoyoFlow`：移除无调用方的 `ROLE_SERVER` 常量与 `genshinBoard(Frame)` 方法。
    - `ActivityLaunch`：移除未使用的 `android.os.Bundle` 导入。
-4. **文档与接手资料完善**：新增根目录 [AGENTS.md](../AGENTS.md) 与 [vivo OriginOS 7 安全阻碍报告](VIVO_ORIGINOS_SECURITY_BLOCKER.md)，同步更新使用说明、排障问答与版本日志。
+4. **重绘星夜主题自适应应用图标**：将旧版静态 `ic_checkin.xml` 升级为与首页 `Twilight` 卡片视觉统一的 Android 自适应矢量图标（`ic_checkin.xml` + `ic_checkin_bg.xml` + `ic_checkin_fg.xml` + `ic_checkin_mono.xml`），保留紫蓝星夜渐变、层叠山影、暖月四芒星与圆角对勾，并兼容 Android 13+ Material You 单色主题图标。
+5. **文档与接手资料完善**：新增根目录 [AGENTS.md](../AGENTS.md) 与 [vivo OriginOS 7 安全阻碍报告](VIVO_ORIGINOS_SECURITY_BLOCKER.md)，同步更新使用说明、排障问答与版本日志。
 
 ## 0.18.3 保留的关键适配说明
 
@@ -58,7 +59,7 @@
 
 ### Android 12 模拟器成品验证边界（0.18.4-preview）
 
-- `0.18.4-preview`（`versionCode 66`）已完成离线构建（内嵌 67 份 Java/XML 源码逐字节一致，`javac -Xlint:all,-serial,-processing` 零逻辑/未检查警告）以及专用 Android 12 模拟器成品检验，覆盖安装启动、无障碍服务绑定、主界面渲染与多套原生 Android 仪器测试（状态、任务隔离、主线程派发、隐私导出、页面证据与外观、月历、提醒、`:ocr` 独立进程 ONNX Runtime 1.25.1 + LocalOcr 备用接续）。
+- `0.18.4-preview`（`versionCode 66`）已完成离线构建（内嵌 70 份 Java/XML 源码逐字节一致，`javac -Xlint:all,-serial,-processing` 零逻辑/未检查警告）以及专用 Android 12 模拟器成品检验，覆盖安装启动、无障碍服务绑定、星夜自适应图标与主界面渲染，以及多套原生 Android 仪器测试（状态、任务隔离、主线程派发、隐私导出、页面证据与外观、月历、提醒、`:ocr` 独立进程 ONNX Runtime 1.25.1 + LocalOcr 备用接续）。
 - `0.18.4-preview` **未在 vivo 真机安装或执行新一天真实首领**（vivo OriginOS 7 阻塞原因已另见专门技术报告），公开源码的跨机型实跑与社区后续改版适配由社区接手者按需自行验证。
 
 ## 新增页面适配时

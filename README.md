@@ -5,21 +5,21 @@
 **勾选要玩的游戏，轻点一次，回来看今天领到了什么。**
 
 ![版本](https://img.shields.io/badge/preview-0.18.4-6155D9)
-![状态](https://img.shields.io/badge/status-archived%20%E5%81%9C%E6%AD%A2%E7%BB%B4%E6%8A%A4-B45309)
+![维护状态](https://img.shields.io/badge/%E7%BB%B4%E6%8A%A4%E7%8A%B6%E6%80%81-%E6%9A%82%E7%BC%93%E6%9B%B4%E6%96%B0%20%C2%B7%20%E5%81%9C%E6%AD%A2%E7%9C%9F%E6%9C%BA%E6%B5%8B%E8%AF%95-B45309)
 ![Android](https://img.shields.io/badge/Android-11%2B-277A62)
 ![Java](https://img.shields.io/badge/Java-17-364766)
 
-[停更声明与安全阻碍](docs/VIVO_ORIGINOS_SECURITY_BLOCKER.md) · [AI Agent 接手指南](AGENTS.md) · [从源码构建](#从源码构建) · [常见问题](docs/FAQ.md) · [更新日志](CHANGELOG.md)
+[维护说明与安全阻碍](docs/VIVO_ORIGINOS_SECURITY_BLOCKER.md) · [AI Agent 接手指南](AGENTS.md) · [从源码构建](#从源码构建) · [常见问题](docs/FAQ.md) · [更新日志](CHANGELOG.md)
 
 </div>
 
 > [!IMPORTANT]
-> **项目归档与停止维护声明（2027-01-02）**
+> **项目维护状态说明（2027-01-02）**
 >
-> **`0.18.4-preview`（`versionCode 66`）为原作者发布的最终收官版本，原作者已停止继续维护本 Android 项目。**
+> **本项目当前处于暂缓更新状态，原作者不再进行真机测试，也不再承诺手机真机兼容性；后续仍可能不定期仅面向 Android 模拟器环境继续维护并迭代版本号。**
 >
-> - **放弃原因**：作者个人主力机（vivo）升级至 **OriginOS 7（Android 17）** 及 **`com.vivo.safecenter 7.5.1.5`** 后，系统安全中心对非内置白名单应用的无障碍服务实施动态摘除策略——返回桌面或进入系统设置后在 `11ms–1s` 内强制关闭无障碍开关，离开受保护界面约 `8s` 后才临时写回，且在被摘除状态下重启设备会永久关闭。经 8 组 USB 实机隔离对照实验证实，该限制属于系统级非白名单策略，与本应用代码、权限或无障碍配置无关，在合规 Android 应用侧无法根治。完整实证过程与排查结论见 **[vivo OriginOS 7 安全阻碍技术报告](docs/VIVO_ORIGINOS_SECURITY_BLOCKER.md)**。
-> - **开源交接**：本项目在 `0.18.4-preview` 已完成已知问题修复、死代码清理与 Android 12 模拟器回归验证。全部源码、离线回归测试、构建脚本、稳定性设计约束与实机排查记录均完整公开，欢迎在**其他品牌设备、未受该策略影响的 ROM 或模拟器环境**上有需求的用户自由 Fork、自行构建或继续开发维护。
+> - **暂停真机维护的原因**：作者个人主力机（vivo）升级至 **OriginOS 7（Android 17）** 及 **`com.vivo.safecenter 7.5.1.5`** 后，系统安全中心对非内置白名单应用的无障碍服务实施动态摘除策略——返回桌面或进入系统设置后在 `11ms–1s` 内强制关闭无障碍开关，离开受保护界面约 `8s` 后才临时写回，且在被摘除状态下重启设备会永久关闭。经 8 组 USB 实机隔离对照实验证实，该限制属于系统级非白名单策略，与本应用代码、权限或无障碍配置无关，在合规 Android 应用侧无法根治。完整实证过程与排查结论见 **[vivo OriginOS 7 安全阻碍技术报告](docs/VIVO_ORIGINOS_SECURITY_BLOCKER.md)**。
+> - **源码公开与后续协作**：`0.18.4-preview` 已完成已知问题修复、星夜主题自适应图标重绘、死代码清理与 Android 12 模拟器回归验证。全部源码、离线回归测试、构建脚本、稳定性设计约束与实机排查记录均完整公开，欢迎在**其他品牌设备、未受该策略影响的 ROM 或模拟器环境**上有需求的用户自由 Fork、自行构建或接手开发。
 > - **给 AI Agent 接手开发者**：如果你使用 AI 编程助手（Codex、Claude Code、Gemini、Antigravity、Cursor 等）阅读并接手本仓库，请先阅读根目录的 **[AGENTS.md](AGENTS.md)** 与 **[开发与验证](docs/DEVELOPMENT.md)**，可直接在无设备环境下运行全部 358 项离线回归并快速理解架构与安全红线。
 
 ---

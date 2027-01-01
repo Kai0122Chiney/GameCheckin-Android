@@ -1,1 +1,6 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48"><path android:fillColor="#233A53" android:pathData="M8,2h32a6,6 0,0 1,6 6v32a6,6 0,0 1,-6 6h-32a6,6 0,0 1,-6 -6v-32a6,6 0,0 1,6 -6"/><path android:fillColor="#15B6AD" android:pathData="M12,24l8,8l17,-17l-3,-3l-14,14l-5,-5z"/></vector>
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_checkin_bg"/>
+    <foreground android:drawable="@drawable/ic_checkin_fg"/>
+    <monochrome android:drawable="@drawable/ic_checkin_mono"/>
+</adaptive-icon>
