@@ -324,7 +324,6 @@ public class MainActivity extends Activity {
         }catch(Exception e){toast("未读取到角色，请重试");}
     }
     private void start(boolean recheck){start(recheck,false,false);}
-    private void start(boolean recheck,boolean acknowledged){start(recheck,acknowledged,false);}
     private void start(boolean recheck,boolean acknowledged,boolean continuing){
         if(!editable())return;String[] games=continuing?TaskContinuation.remaining(this):recheck?Store.verificationGames(this):Store.selectedGames(this);
         if(games.length==0){toast(continuing?"没有可继续的游戏，请重新选择后签到":recheck?"所选游戏今日均已确认，无需核验":"请先选择游戏");update();return;}
@@ -417,7 +416,6 @@ public class MainActivity extends Activity {
         progressCount.setText(total==0?"今日签到":completed==total?"今日已完成":"已确认  "+completed+" / "+total);
         outcome.setVisibility(busy||feedback!=null?View.VISIBLE:View.GONE);
         outcomeIcon.invalidate();
-        String latestLog=Store.displayLog(this);boolean diagnosticLog=latestLog.contains("自检：")||latestLog.contains("自检失败：");
         String mode=task.optString("mode");recordTitle.setText(busy?"任务进行中":mode.equals("diagnostic")?"最近操作 · 兼容性自检":mode.equals("roles")?"最近操作 · 读取角色":feedback==null?"最近运行":(mode.equals("verify")?"核验结果 · ":"签到结果 · ")+feedback.title);
         String at=task.optString("ended_at");recordDetail.setText(mode.equals("diagnostic")?"检查结果见下方运行记录":feedback==null?"日志与截图保存在本机":feedback.detail+(at.length()>=16?" · "+at.substring(11,16):""));
         if(resumed&&!busy&&!sharing&&feedback!=null&&feedback.terminal&&!feedback.key.equals(Store.prefs(this).getString("feedback_seen",""))&&roleDialog==null&&updatesDialog==null&&resultDialog==null&&disclosureDialog==null&&shareConsentDialog==null&&privacyDialog==null&&appearanceDialog==null&&startDialog==null)showTaskResult(feedback);

@@ -8,7 +8,7 @@ final class MihoyoFlow {
     static final String TITLE="米游社原神每日签到";
     static final String GAME_TAB="com.mihoyo.hyperion:id/mHomeTabItemTvTitle",TOOL="com.mihoyo.hyperion:id/navigatorItemTv";
     static final Pattern HEADER=Pattern.compile("(.+?)(\\d{1,2})级(天空岛|世界树)");
-    static final Pattern ROLE_UID=Pattern.compile("UID\\s*([0-9]{5,})"),ROLE_SERVER=Pattern.compile("(天空岛|世界树)[.·。]\\d{1,2}级");
+    static final Pattern ROLE_UID=Pattern.compile("UID\\s*([0-9]{5,})");
     final PhoneDevice d;final boolean verifyOnly,discoverOnly,previousConfirmed;final String role,game;final MihoyoGame profile;final Waiter.Clock clock;final UiActions actions;final HomeScroll homeScroll;final long deadline;final PageObserver observer;
     boolean identityChecked,submitted;int backs,communityResets;
     MihoyoFlow(PhoneDevice d,boolean verify,boolean discover){this(d,Store.GS,verify,discover,Waiter.REAL);}
@@ -275,7 +275,6 @@ final class MihoyoFlow {
     static Frame.Node control(Frame f,boolean receipt)throws Exception{return control(f,receipt,MihoyoGame.GENSHIN);}
     static int count(Frame f,String date)throws Exception{return count(f,date,MihoyoGame.GENSHIN);}
     static boolean readRecord(Frame f,String date)throws Exception{return readRecord(f,date,MihoyoGame.GENSHIN);}
-    static boolean genshinBoard(Frame f){return gameBoard(f,MihoyoGame.GENSHIN);}
     static boolean scrolledHeader(Frame f){return scrolledHeader(f,MihoyoGame.GENSHIN);}
     static boolean loadingWeb(Frame f){return loadingWeb(f,MihoyoGame.GENSHIN);}
 }

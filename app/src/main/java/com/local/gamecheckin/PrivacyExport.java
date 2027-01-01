@@ -16,7 +16,7 @@ final class PrivacyExport implements DiagnosticZip.ExportFilter {
     private static final int TEXT_LIMIT=4*1024*1024;
     private final Map<String,String> identities=new LinkedHashMap<>(),unknown=new LinkedHashMap<>();
     private final Map<String,Integer> filenames=new LinkedHashMap<>();
-    private static final String GAME="(?:wuthering|punishing|arknights|endfield|genshin|zenless)",PHASE="(?:navigate|home|roles|role-selected|identity-stable|role-stable|role-loading|prompt-closed|record|record-loading|record-closed|record-top|leaving-game|monthly|reward|success-closed|claim-response|after-claim-wait-[0-9]{1,3})";
+    private static final String GAME="(?:wuthering|punishing|arknights|endfield|genshin|zenless)",PHASE="(?:navigate|home|roles|role-selected|identity-stable|role-stable|role-loading|prompt-closed|update-closed|manual-wait|web-controls|record|record-locate|record-stable|record-loading|record-closed|record-top|leaving-game|monthly|reward|claim-stable|success-closed|claim-response|visual-target|visual-check|visual-reminder-closed|visual-update-closed|after-claim-wait-[0-9]{1,3})";
     private final Map<String,Integer> sequence=new HashMap<>();
     private Pattern identifierPattern;private int identifierCount=-1;
     private final List<String> phrases=new ArrayList<>();
@@ -73,7 +73,7 @@ final class PrivacyExport implements DiagnosticZip.ExportFilter {
         if(key.equals("status")&&Arrays.asList("success","pending","submitted","failed","unclaimed","stopped","running","finished","incomplete","unknown").contains(s))return s;
         if(key.equals("mode")&&Arrays.asList("checkin","verify","roles","diagnostic").contains(s))return s;
         if((key.equals("game")||key.equals("games"))&&Arrays.asList(Store.GAMES).contains(s))return s;
-        if(key.equals("tag")&&s.matches(GAME+"-"+PHASE))return s;
+        if(key.equals("tag")&&(s.matches(GAME+"-"+PHASE)||s.equals("home-scroll-check")))return s;
         if(key.equals("package")&&(Store.officialPackage(s)||s.equals("com.local.gamecheckin")))return s;
         if(key.equals("privacy_mode")&&Arrays.asList("redacted-v1","original").contains(s))return s;
         if(key.equals("foreground"))return Store.officialPackage(s)||s.equals("com.local.gamecheckin")?s:s.toLowerCase(Locale.ROOT).contains("launcher")?"launcher":"[其他应用]";
@@ -115,6 +115,6 @@ final class PrivacyExport implements DiagnosticZip.ExportFilter {
             return (input.getName().endsWith(".json")?json(new JSONObject(data)):log(data)).getBytes(StandardCharsets.UTF_8);
         }catch(Exception e){return null;} // Fail closed for this evidence file; never emit its original bytes.
     }
-    @Override public String entryName(File input){String name=input.getName();if(name.equals("run.log")||name.equals("diagnostic.png")||name.matches("[0-9]{3}-"+GAME+"-"+PHASE+"\\.(png|xml|json)")||name.matches(GAME+"-error(?:-screen)?\\.(png|xml|json|txt)"))return name;int dot=name.lastIndexOf('.');String stem=input.getAbsolutePath().substring(0,input.getAbsolutePath().lastIndexOf('.'));int n=filenames.computeIfAbsent(stem,k->filenames.size()+1);return "hidden-file-"+n+name.substring(dot);}
+    @Override public String entryName(File input){String name=input.getName();if(name.equals("run.log")||name.equals("diagnostic.png")||name.matches("[0-9]{3}-(?:"+GAME+"-"+PHASE+"|home-scroll-check)\\.(png|xml|json)")||name.matches(GAME+"-error(?:-screen)?\\.(png|xml|json|txt)"))return name;int dot=name.lastIndexOf('.');String stem=input.getAbsolutePath().substring(0,input.getAbsolutePath().lastIndexOf('.'));int n=filenames.computeIfAbsent(stem,k->filenames.size()+1);return "hidden-file-"+n+name.substring(dot);}
     @Override public String notes(){return "去隐私模式 v1：角色、UID 和非固定页面文字替换为匿名标签；截图替换为页面结构图，不含原始像素。保留设备型号、版本、步骤、时间和控件位置。无法安全处理的文件已省略；原始本地记录未修改。";}
 }

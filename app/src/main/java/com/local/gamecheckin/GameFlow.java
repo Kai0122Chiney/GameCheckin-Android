@@ -17,15 +17,7 @@ final class GameFlow {
     GameFlow(PhoneDevice d,String game,boolean verifyOnly,boolean discoverOnly,Waiter.Clock clock){this.clock=clock;actions=new UiActions(d,clock);homeScroll=new HomeScroll(d,clock,actions);this.discoverOnly=discoverOnly;this.d=d;this.game=game;this.verifyOnly=verifyOnly;role=d.roles.get(game);bindingIdentity=kuro()?d.bindingIdentity(game):"";submitted=d.wasSubmitted(game);previousConfirmed=d.wasConfirmed(game);deadline=clock.now()+240000;observer=new PageObserver(d,game,clock,deadline);}
     void log(String s){d.service.log(Store.label(game)+"："+s);}
     Frame rawFrame(String tag)throws Exception{if(clock.now()>deadline)throw new Exception("本游戏检查超时，请查看本地记录");if(prefetched!=null){Frame f=prefetched;prefetched=null;return f;}return d.snapshot(game+"-"+tag);}
-    long nextSplashLog;int adSkips,communityNotices,webRestarts,webCacheResets;boolean kuroWebExpected;
-    static boolean emptyKuroWeb(Frame f){
-        if(!"com.kurogame.kjq".equals(f.pkg)||f.sensitive()||f.agreement())return false;
-        List<Frame.Node> web=f.find(null,"com.kurogame.kjq:id/webView",true);
-        if(web.size()!=1||f.find(null,"com.kurogame.kjq:id/top_frame",true).size()!=1||web.get(0).rect.width()<f.width*.5||web.get(0).rect.height()<f.height*.4)return false;
-        for(Frame.Node n:f.nodes)if(f.visible(n)&&(!n.text.isEmpty()||!n.desc.isEmpty())){
-            if(!n.id.equals("com.kurogame.kjq:id/tv_text")||!Arrays.asList("签到奖励","每日补给","《鸣潮》每日签到工具","《战双帕弥什》每日签到").contains(n.text)||!n.desc.isEmpty())return false;
-        }return true;
-    }
+    long nextSplashLog;int communityNotices,webRestarts,webCacheResets;boolean kuroWebExpected;
     Frame cleanFrame(Frame input)throws Exception{
         if(kuro()&&input.manualMakeup()){
             long until=Math.min(deadline,clock.now()+30000);
@@ -345,7 +337,7 @@ final class GameFlow {
         else{List<Frame.Node> markers=f.find("本月已累计签到",null,false);if(markers.size()==1){Frame.Node marker=markers.get(0);List<Frame.Node> digits=new ArrayList<>();for(Frame.Node n:f.nodes)if(n.text.matches("\\d+")&&n.rect.left>=marker.rect.right-2&&n.rect.left<f.width*.65&&Math.abs(n.rect.top-marker.rect.top)<Math.max(6,f.height*6/1600))digits.add(n);digits.sort(Comparator.comparingInt(n->n.rect.left));StringBuilder value=new StringBuilder();for(Frame.Node n:digits)value.append(n.text);if(value.length()>0)return RewardDay.count(d.date,Integer.parseInt(value.toString()));}}
         throw new Exception("月累计签到无法读取，停止领取");
     }
-    double[] recordRegion(){if(!end())throw new IllegalStateException("文字记录入口使用控件或 OCR 识别");return end()?new double[]{.65,.1,1,.85}:new double[]{0,.08,.85,.38};}
+    double[] recordRegion(){if(!end())throw new IllegalStateException("文字记录入口使用控件或 OCR 识别");return new double[]{.65,.1,1,.85};}
     String recordName(){if(!end())throw new IllegalStateException("文字记录入口使用控件或 OCR 识别");return "endfield-record.png";}
     Frame waitReceipt(Frame f)throws Exception{
         for(long end=clock.now()+45000;clock.now()<end;){if(receipt(f)){boolean dates=false;for(Frame.Node n:f.nodes)if(n.text.matches("\\d{4}-\\d{2}-\\d{2}( \\d{2}:\\d{2}:\\d{2})?")){dates=true;break;}if(dates||f.has("暂无"))return f;}log("等待领取记录加载");clock.sleep(1500);f=frame("record-loading");}

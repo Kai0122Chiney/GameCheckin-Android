@@ -8,7 +8,6 @@ final class TemplateMatcher {
         boolean icon=name.equals("endfield-icon.png")||name.equals("arknights-icon.png");
         return prepared(c,frame,name,region,threshold,icon?new double[]{1,.75,.9,1.15,1.3,1.5,1.7,1.9}:new double[]{1});
     }
-    static double[] atScale(Context c,Frame frame,String name,double[] region,double threshold,double scale)throws Exception{return prepared(c,frame,name,region,threshold,new double[]{scale});}
     static double[] prepared(Context c,Frame frame,String name,double[] region,double threshold,double[] scales)throws Exception{
         if(frame.image==null||frame.width<=0||frame.height<=0)throw new Exception("页面截图已过期，请重新识别");
         if(region==null||region.length!=4)throw new Exception("图片识别范围无效");

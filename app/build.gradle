@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 android {
     namespace 'com.local.gamecheckin'
     compileSdk 36
-    defaultConfig { applicationId 'com.local.gamecheckin'; minSdk 30; targetSdk 36; versionCode 65; versionName '0.18.3-preview' }
+    defaultConfig { applicationId 'com.local.gamecheckin'; minSdk 30; targetSdk 36; versionCode 66; versionName '0.18.4-preview' }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
 dependencies { implementation files('../third_party/ocr/tesseract4android-4.9.0.aar', '../third_party/scene-ocr/onnxruntime-android-1.25.1.aar') }

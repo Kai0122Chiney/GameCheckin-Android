@@ -195,6 +195,29 @@ test("Dec06 native Skland board recognizes both Arknights tools and refuses ambi
  Frame.Node peer=board.find("卫戍攻略",null,true).get(0);peer.rect.top+=200;
  check(!ak.arknightsBoard(board));
 });
+test("Skland 2.6+ Arknights tools row is recognized by CommunityPage and rejects feed or ambiguous pages",()->{
+ Frame board=phoneFile("skland-dec06/arknights-tools.xml");board.pkg=Store.pkg(Store.AK);
+ board.width=1440;board.height=2560;
+ check(Store.AK.equals(CommunityPage.current(board)));
+ RunOrder order=new RunOrder();order.configure(new String[]{Store.EF,Store.AK},Store.EF,false);
+ fails(RunOrder.Switch.class,()->order.inspect(board));
+ // Feed text below the top tool area or on a different row must not identify the board.
+ Frame misaligned=phoneFile("skland-dec06/arknights-tools.xml");misaligned.pkg=Store.pkg(Store.AK);
+ misaligned.width=1440;misaligned.height=2560;
+ misaligned.find("卫戍攻略",null,true).get(0).rect.top+=200;
+ check(CommunityPage.current(misaligned)==null);
+ Frame feed=phoneFile("skland-dec06/arknights-tools.xml");feed.pkg=Store.pkg(Store.AK);
+ feed.width=1440;feed.height=2560;
+ for(Frame.Node n:feed.nodes)if(!n.text.equals("版区")){n.rect.top+=1200;n.rect.bottom+=1200;}
+ check(CommunityPage.current(feed)==null);
+ // Conflicting Endfield markers remain ambiguous and must return null.
+ Frame ambiguous=phoneFile("skland-dec06/arknights-tools.xml");ambiguous.pkg=Store.pkg(Store.AK);
+ ambiguous.width=1440;ambiguous.height=2560;
+ Frame.Node ef1=new Frame.Node();ef1.text="每日签到";ef1.rect.left=100;ef1.rect.top=500;ef1.rect.right=200;ef1.rect.bottom=540;
+ Frame.Node ef2=new Frame.Node();ef2.text="游戏数据";ef2.rect.left=300;ef2.rect.top=500;ef2.rect.right=400;ef2.rect.bottom=540;
+ ambiguous.nodes.add(ef1);ambiguous.nodes.add(ef2);
+ check(CommunityPage.current(ambiguous)==null);
+});
 test("Dec06 a blank screenshot cannot interrupt bounded waiting for native WebView controls",()->{
  Frame loading=nov14("empty-web"),ready=file("wuthering-today-record.xml");
  PhoneDevice d=new PhoneDevice(loading,ready){
@@ -551,8 +574,8 @@ test("Nov14 submitted state survives failed DOM recovery",()->{Frame[] frames=ne
 test("Nov14 cancellation during DOM wait does not refresh or reopen later",()->{PhoneDevice d=new PhoneDevice(nov14("empty-web"));Clock c=new Clock(){public void sleep(long n){super.sleep(n);d.cancelled=true;}};GameFlow g=new GameFlow(d,Store.WW,false,false,c);fails(Exception.class,()->g.frame("test"));check(c.ms==1000&&d.cacheResets==1&&d.taps==0&&d.reopens==0);});
 test("Nov14 foreground leaving while waiting propagates without navigation",()->{PhoneDevice d=new PhoneDevice(nov14("empty-web"),null);d.lostTo="com.example.private";Clock c=new Clock();fails(Unavailable.class,()->new GameFlow(d,Store.WW,false,false,c).frame("test"));check(d.reopens==0&&d.backs==0&&d.taps==0);});
 test("Nov14 slow snapshot cannot produce late ready success",()->{Frame blank=nov14("empty-web"),ready=file("wuthering-today-record.xml");Clock c=new Clock();PhoneDevice d=new PhoneDevice(){int reads;@Override Frame snapshot(String tag){if(reads++==0)return blank;c.ms+=61000;return ready;}};fails(GameFlow.NavigationNotReady.class,()->new GameFlow(d,Store.WW,false,false,c).frame("test"));check(d.rewards==0&&d.reopens==0);});
-test("Nov14 wrong app arbitrary content and sensitive pages are not empty DOM",()->{Frame f=nov14("empty-web");f.pkg="com.example.private";check(!GameFlow.emptyKuroWeb(f));f.pkg=Store.pkg(Store.WW);f.find(null,"com.kurogame.kjq:id/webView",true).get(0).text="未知活动";check(!GameFlow.emptyKuroWeb(f));f.find(null,"com.kurogame.kjq:id/webView",true).get(0).text="请输入验证码";check(!GameFlow.emptyKuroWeb(f));});
-test("Nov14 readable wrong game header cannot authorize empty-DOM recovery",()->{Frame f=nov14("loading-game-title");f.find(null,"com.kurogame.kjq:id/tv_text",true).get(0).text="陌生活动";check(!GameFlow.emptyKuroWeb(f));});
+test("Nov14 wrong app arbitrary content and sensitive pages are not empty DOM",()->{Frame f=nov14("empty-web");f.pkg="com.example.private";check(!PageObserver.emptyWeb(f,true));f.pkg=Store.pkg(Store.WW);f.find(null,"com.kurogame.kjq:id/webView",true).get(0).text="未知活动";check(!PageObserver.emptyWeb(f,true));f.find(null,"com.kurogame.kjq:id/webView",true).get(0).text="请输入验证码";check(!PageObserver.emptyWeb(f,true));});
+test("Nov14 readable wrong game header cannot authorize empty-DOM recovery",()->{Frame f=nov14("loading-game-title");f.find(null,"com.kurogame.kjq:id/tv_text",true).get(0).text="陌生活动";check(!PageObserver.emptyWeb(f,true));});
 test("Nov14 ordinary ready page adds no cache reset or waiting",()->{Frame f=file("wuthering-today-record.xml");PhoneDevice d=new PhoneDevice(f);Clock c=new Clock();check(new GameFlow(d,Store.WW,false,false,c).frame("test")==f);check(c.ms==0&&d.cacheResets==0);});
 test("Nov14 native popup ad close requires live popup markers",()->{Frame f=xml("<hierarchy><node resource-id='com.kurogame.kjq:id/rect_main' bounds='[100,200][800,1000]'/><node resource-id='com.kurogame.kjq:id/image' bounds='[110,210][790,990]'/><node resource-id='com.kurogame.kjq:id/close' bounds='[700,200][780,280]'/></hierarchy>");f.pkg=Store.pkg(Store.WW);check(UiActions.kuroAdClose(f)!=null);f.find(null,"com.kurogame.kjq:id/image",true).get(0).rect.bottom=0;check(UiActions.kuroAdClose(f)==null);});
 test("Nov14 native popup ad close refuses a changed dispatch page",()->{Frame f=xml("<hierarchy><node resource-id='com.kurogame.kjq:id/rect_main' bounds='[100,200][800,1000]'/><node resource-id='com.kurogame.kjq:id/image' bounds='[110,210][790,990]'/><node resource-id='com.kurogame.kjq:id/close' bounds='[700,200][780,280]'/></hierarchy>");f.pkg=Store.pkg(Store.WW);Frame home=xml("<hierarchy/>");home.pkg=f.pkg;PhoneDevice d=new PhoneDevice(){@Override boolean tapStable(Frame a,Frame.Node n,Target r)throws Exception{Frame.Node current=r.locate(home);if(current!=null)tap(home,current);return current!=null;}};check(!new UiActions(d,new Clock()).tap(f,UiActions.kuroAdClose(f),UiActions::kuroAdClose));check(d.taps==0);});

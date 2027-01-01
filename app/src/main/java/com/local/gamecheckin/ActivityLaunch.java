@@ -5,7 +5,6 @@ import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Build;
-import android.os.Bundle;
 
 /** Explicit opt-in required for PendingIntent activity launches on Android 14+.
  * Only used for the three known official Apps and this assistant's own Activity.
